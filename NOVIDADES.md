@@ -18,3 +18,6 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - QA usa motor diferente do Builder, para quem testa não ser o mesmo motor que construiu.
 - Ponteiros do Claude Code em `90_SYSTEM/personas/claude-agents/` (o Victor copia para `.claude/agents/`).
 - Ritual de sessão aprovado: registro de sessões, skills `/iniciar` e `/encerrar` (em `90_SYSTEM/protocol/claude-skills/`, o Victor copia para `.claude/skills/`) e prompts de início e encerramento para Gemini e ChatGPT. Inatividade de 7 dias pede briefing completo.
+- 8 templates em `90_SYSTEM/templates/`: ITEM, LOG, briefing, BRD (opcional), PRD, design, tasks, case (com semáforo).
+- Fonte da verdade de agents e skills: `90_SYSTEM`. A `.claude/` é espelho; sincronizar com `90_SYSTEM/protocol/sincronizar-claude.ps1`.
+- Push: feito pelo Victor ou pelo Claude Code local.
