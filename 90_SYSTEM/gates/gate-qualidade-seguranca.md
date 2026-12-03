@@ -1,0 +1,19 @@
+---
+id: gate-qualidade-seguranca
+tipo: gate
+status: aprovado
+atualizado: 2026-12-03
+---
+
+# Gate de qualidade e segurança
+
+- **Quando:** Go-live, antes de publicar qualquer coisa que rode para outras pessoas.
+- **Quem prepara:** QA e Guardião de Segurança, cada um com seu relatório.
+- **Checklist:**
+  - [ ] Relatório de QA: testes passando, critérios de aceite ok, tela confere com o Figma
+  - [ ] Relatório de segurança: nenhum segredo no repo, dependências sem vulnerabilidade crítica, dados pessoais tratados (LGPD)
+  - [ ] Checklist de go-live (deploy, variáveis de ambiente, rollback)
+- **Regra:** vulnerabilidade crítica bloqueia. Não existe "aprovado com ressalva" em segurança.
+- **Perguntas ao Victor:** autoriza publicar?
+
+Regras gerais (resultados possíveis e registro): [README.md](README.md)

@@ -21,3 +21,4 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - 8 templates em `90_SYSTEM/templates/`: ITEM, LOG, briefing, BRD (opcional), PRD, design, tasks, case (com semáforo).
 - Fonte da verdade de agents e skills: `90_SYSTEM`. A `.claude/` é espelho; sincronizar com `90_SYSTEM/protocol/sincronizar-claude.ps1`.
 - Push: feito pelo Victor ou pelo Claude Code local.
+- Gates aprovados em `90_SYSTEM/gates/`: Gate 0 (briefing), 1 (PRD), 2a (wireframe), 2b (UI final), 3 (POC), qualidade e segurança, publicação. Resultados possíveis: aprovado, ajustar, parar aqui, subir o nível, descartar. Segurança não aprova com ressalva.
