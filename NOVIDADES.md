@@ -17,3 +17,4 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - 8 personas do núcleo criadas em `90_SYSTEM/personas/`, com motores equilibrados: Claude (Orquestrador, Agilista, Builder), Gemini (Curador), ChatGPT/Codex (Estrategista, Guardião de Segurança, QA), Figma (Designer).
 - QA usa motor diferente do Builder, para quem testa não ser o mesmo motor que construiu.
 - Ponteiros do Claude Code em `90_SYSTEM/personas/claude-agents/` (o Victor copia para `.claude/agents/`).
+- Ritual de sessão aprovado: registro de sessões, skills `/iniciar` e `/encerrar` (em `90_SYSTEM/protocol/claude-skills/`, o Victor copia para `.claude/skills/`) e prompts de início e encerramento para Gemini e ChatGPT. Inatividade de 7 dias pede briefing completo.

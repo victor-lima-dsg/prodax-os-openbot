@@ -1,0 +1,14 @@
+---
+id: registro-sessoes
+tipo: registro
+status: aprovado
+atualizado: 2026-12-03
+---
+
+# Registro de sessões
+
+Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona para saber de onde ler o `NOVIDADES.md`. Sem sessão há mais de 7 dias: briefing completo, com releitura do `AGENTS.md`.
+
+| Data | Persona | Motor | Item | Resumo |
+|---|---|---|---|---|
+| 2026-12-03 | Orquestrador | Claude | Fase 1 | Criou o repo, a constituição v1.0, as 8 personas e o ritual de sessão |
