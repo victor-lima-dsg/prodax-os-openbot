@@ -1,0 +1,20 @@
+# Segredos
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+secrets/
+
+# Configuração local de editores
+.obsidian/
+.vscode/
+.idea/
+
+# Configuração local do Claude
+.claude/settings.local.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
