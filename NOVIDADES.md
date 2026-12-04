@@ -22,3 +22,7 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Fonte da verdade de agents e skills: `90_SYSTEM`. A `.claude/` é espelho; sincronizar com `90_SYSTEM/protocol/sincronizar-claude.ps1`.
 - Push: feito pelo Victor ou pelo Claude Code local.
 - Gates aprovados em `90_SYSTEM/gates/`: Gate 0 (briefing), 1 (PRD), 2a (wireframe), 2b (UI final), 3 (POC), qualidade e segurança, publicação. Resultados possíveis: aprovado, ajustar, parar aqui, subir o nível, descartar. Segurança não aprova com ressalva.
+- Posicionamento: a Prodax é consultoria de gestão e design de produto (mais gestão de lojas virtuais). Código para cliente externo travado por enquanto; ponta a ponta só em projetos internos.
+- Playbook de briefing v1.0 em `90_SYSTEM/playbooks/briefing.md`: quatro perguntas de entrada (serviço, situação, escopo, contexto), consulta à Lib, roteiro do serviço, item filho, crítica.
+- Catálogo fechado em `90_SYSTEM/playbooks/catalogo.md`; fora dele, abre um chamado (`90_SYSTEM/templates/chamado.md`).
+- Roteiros dos pilotos: curso novo, site e vídeo. Lacunas do cérebro em `01_LEARN/03_lib/LACUNAS.md`.
