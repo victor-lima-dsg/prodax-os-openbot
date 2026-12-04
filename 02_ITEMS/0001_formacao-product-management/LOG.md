@@ -64,3 +64,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** as cinco ideias de melhoria da nota do módulo 2 (aplicar agora nos templates ou guardar para o refino no fim da formação).
 - **Arquivos tocados:** 02_Modulo_02_product-market-fit.md, LOG.md, STATUS.md.
 - **Próximo passo:** extrair o módulo 3 (Discovery) em sessão nova, com o mesmo método.
+
+### 2026-12-03 · Orquestrador · Claude
+- **Feito:** o Victor decidiu guardar as cinco ideias de melhoria da nota do módulo 2 para decidir no fim da extração da formação, junto com o refino na Lib. Skills `/prodax-iniciar` e `/prodax-encerrar` criadas para conversas no claude.ai, com cópia em `90_SYSTEM/protocol/claude-ai-skills/`.
+- **Falta:** módulos 3 a 6; no fim, refino na Lib e decisão sobre as ideias de melhoria acumuladas.
+- **Decisões pendentes do Victor:** nenhuma agora. Ideias guardadas para o fim da formação: (1) bloco "4 riscos" no template de PRD; (2) formato padrão de hipótese no briefing; (3) checklist de experimento em seis passos na etapa POC; (4) prompts de pesquisa de mercado e Deep Research como playbook do Curador; (5) pergunta de north star no Gate 0 dos itens N4.
+- **Arquivos tocados:** LOG.md, NOVIDADES.md, 90_SYSTEM/protocol/claude-ai-skills/.
+- **Próximo passo:** extrair o módulo 3 (Discovery) em conversa nova, aberta com `/prodax-iniciar`.

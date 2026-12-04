@@ -32,3 +32,5 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Plano de extração da Lib em `01_LEARN/00_PLANO_EXTRACAO.md` (PM3 e Stack, em três ondas).
 - Roteiro curso-novo v2.1: entregável só quando o curso sugerir cases ou exercícios; o Curador lista e avalia para portfólio e divulgação, e o Victor decide.
 - Commits: a IA cria o commit ao fim de cada entrega e passa ao Victor o comando de push (complementa F47).
+- Skills `/prodax-iniciar` e `/prodax-encerrar` para conversas no claude.ai (leem o repo pelo computador do Victor). Cópia em `90_SYSTEM/protocol/claude-ai-skills/`. O `/iniciar` e o `/encerrar` do repo continuam valendo no Claude Code local.
+- Ideias de melhoria sugeridas pelos módulos de um curso ficam guardadas no LOG do item e são decididas no fim da extração, junto com o refino na Lib.

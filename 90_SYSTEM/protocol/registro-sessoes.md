@@ -12,3 +12,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | Data | Persona | Motor | Item | Resumo |
 |---|---|---|---|---|
 | 2026-12-03 | Orquestrador | Claude | Fase 1 | Criou o repo, a constituição v1.0, as 8 personas e o ritual de sessão |
+| 2026-12-03 | Curador | Claude | 0001 | Extraiu o módulo 2 da Formação PM (nota aprovada); criou as skills prodax-iniciar e prodax-encerrar |
