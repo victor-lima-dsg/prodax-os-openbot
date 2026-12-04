@@ -79,3 +79,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** revisão da nota. Cinco ideias de melhoria novas na nota (pergunta de problema por trás no briefing, árvore de oportunidades no PRD, linha de aceite e sacrifício no checklist da POC, playbook de protótipo com IA, playbook de entrevista com CSD); sugestão do Curador: somar às ideias guardadas para o fim da formação. Sobreposição provável com "Formação Product Discovery" e "Técnicas de Pesquisa" do plano de extração.
 - **Arquivos tocados:** 01_ingest (38 arquivos .md e 1 JSON fora do Git), LOG.md, STATUS.md.
 - **Próximo passo:** depois da revisão, extrair o módulo 4 (Dados e Analytics) com o mesmo método.
+
+### 2026-12-03 · Curador · Claude
+- **Feito:** o Victor mandou prosseguir. Módulo 4 (Dados e Analytics) extraído: 21 aulas em 6 seções, cerca de 35 mil palavras, em `01_LEARN/01_ingest/pm3-formacao-product-management/M04_dados-e-analytics/`. O teste ficou de fora. A nota do módulo 4 ainda não foi escrita (sessão encerrada perto de 60% do contexto, com ok do Victor).
+- **Como:** mesmo método do módulo 3 (`/course/mod4-cpm-dadosanalytics`, seções por `section/<id>/tasks`, `.formattedText` por `fetch`, JSON baixado com ok do Victor). JSON em `_bruto/` (fora do Git). Módulo com 96% na plataforma; nenhuma aula marcada. A seção 6 é a parte 2 do desafio SalaryNow.
+- **Falta:** escrever a nota `04_Modulo_04_dados-e-analytics.md` no formato aprovado; revisão das notas dos módulos 3 e 4 pelo Victor; módulos 5 e 6.
+- **Decisões pendentes do Victor:** revisão da nota do módulo 3 (status em-revisao). O "prosseguir" foi lido como seguir para o módulo 4, não como aprovação da nota.
+- **Arquivos tocados:** M04_dados-e-analytics (21 arquivos .md), LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** em conversa nova, ler as transcrições do módulo 4 e escrever a nota.
