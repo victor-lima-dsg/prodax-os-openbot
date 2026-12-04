@@ -34,3 +34,8 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Commits: a IA cria o commit ao fim de cada entrega e passa ao Victor o comando de push (complementa F47).
 - Skills `/prodax-iniciar` e `/prodax-encerrar` para conversas no claude.ai (leem o repo pelo computador do Victor). Cópia em `90_SYSTEM/protocol/claude-ai-skills/`. O `/iniciar` e o `/encerrar` do repo continuam valendo no Claude Code local.
 - Ideias de melhoria sugeridas pelos módulos de um curso ficam guardadas no LOG do item e são decididas no fim da extração, junto com o refino na Lib.
+
+## 2026-12-04
+
+- Template de nota da Lib aprovado: `90_SYSTEM/templates/lib.md` (guia de uso: em uma frase, quando usar, como usar, exemplos, armadilhas, onde entra no OS, modelos e prompts, fontes).
+- Lib de gestão de produto estruturada em 17 temas consolidados, com índice em `01_LEARN/03_lib/gestao-de-produto/00_INDICE.md`. Cursos novos completam esses arquivos; não criam outros sobre o mesmo assunto.
