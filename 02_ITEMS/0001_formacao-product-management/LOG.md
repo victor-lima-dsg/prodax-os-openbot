@@ -95,3 +95,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** revisão das duas notas. Cinco ideias de melhoria novas na nota do módulo 4 (bloco de métricas no PRD, template de documento de experimento, recorte do recorte e curadoria no Gate 0 de itens com IA, explicabilidade e custo no checklist do Guardião e do QA, regra de análise por hipótese do Curador); sugestão do Curador: somar às ideias guardadas para o fim da formação. Sobreposição provável com "Experimentação com Teste A/B", "Formação Product Analytics" e "Introdução à métricas digitais".
 - **Arquivos tocados:** 04_Modulo_04_dados-e-analytics.md, LOG.md, STATUS.md.
 - **Próximo passo:** extrair o módulo 5 (Estratégia e Liderança) com o mesmo método.
+
+### 2026-12-03 · Curador · Claude
+- **Feito:** o Victor aprovou as notas dos módulos 3 e 4 ("ok" sobre o item de revisão). Status das duas notas passou para aprovado.
+- **Falta:** módulos 5 e 6; no fim, refino na Lib e decisão sobre as ideias de melhoria acumuladas (cinco do módulo 2, cinco do módulo 3, cinco do módulo 4).
+- **Decisões pendentes do Victor:** nenhuma agora. O Victor decidiu somar as ideias dos módulos 3 e 4 às do módulo 2, para decidir no fim da formação. Módulo 3: (6) pergunta de problema ou oportunidade por trás no briefing; (7) árvore de oportunidades no PRD; (8) linha de aceite e sacrifício no checklist da POC; (9) playbook de protótipo com IA; (10) roteiro de entrevista com CSD como playbook do Estrategista. Módulo 4: (11) bloco de métricas no PRD (sucesso, restrição, explicativas, pós-rollout); (12) template de documento de experimento; (13) recorte do recorte, indicador e curadoria no Gate 0 de itens com IA; (14) explicabilidade e custo por interação no checklist do Guardião e do QA; (15) regra de análise por hipótese do Curador.
+- **Arquivos tocados:** 03_Modulo_03_discovery.md, 04_Modulo_04_dados-e-analytics.md, LOG.md, STATUS.md.
+- **Próximo passo:** extrair o módulo 5 (Estratégia e Liderança, `mod5-cpm-estrategialideranca`) com o mesmo método.
