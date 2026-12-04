@@ -17,8 +17,8 @@ A conversa envolver qualquer um dos tópicos: desenhar ou alterar telas; adicion
 
 ## Antes de codar
 
-1. Ler `.claude/rules/qualidade-codigo.md` (código limpo geral) e `.claude/rules/boas-praticas-frontend.md` (stack e UI).
-2. Para formulários, rotas de API e entrada não confiável, validar com **Zod** nas fronteiras cliente/servidor (regra de segurança adicional pode ser adicionada em `.claude/rules/` quando existir).
+1. Ler `.agents/rules/qualidade-codigo.md` (código limpo geral) e `.agents/rules/boas-praticas-frontend.md` (stack e UI).
+2. Para formulários, rotas de API e entrada não confiável, validar com **Zod** nas fronteiras cliente/servidor (regra de segurança adicional pode ser adicionada em `.agents/rules/` quando existir).
 
 ## Checklist de implementação
 
@@ -41,7 +41,7 @@ A conversa envolver qualquer um dos tópicos: desenhar ou alterar telas; adicion
 - Preferir Server Actions com `<form action={...}>` (ou `formAction` em botões).
 - Validar payloads com Zod na action ou no handler da rota.
 
-### Design (“Clean Architect”)
+### Design ("Clean Architect")
 
 - UI minimalista: fundos zinc escuro ou preto puro, bordas de 1px, texto alto contraste.
 - Sem brilhos neon pesados ou gradientes decorativos, salvo especificação explícita.
@@ -72,5 +72,5 @@ A conversa envolver qualquer um dos tópicos: desenhar ou alterar telas; adicion
 
 ## Referência mais profunda
 
-- Qualidade geral: `.claude/rules/qualidade-codigo.md`
-- Stack e estética: `.claude/rules/boas-praticas-frontend.md`
+- Qualidade geral: `.agents/rules/qualidade-codigo.md`
+- Stack e estética: `.agents/rules/boas-praticas-frontend.md`

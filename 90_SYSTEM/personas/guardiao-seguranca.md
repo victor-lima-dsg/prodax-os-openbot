@@ -2,11 +2,13 @@
 id: persona-guardiao-seguranca
 tipo: persona
 status: aprovado
-motor_sugerido: ChatGPT (Codex)
-motor_alternativo: Claude
+motor_sugerido: Codex
+modelo_tier: forte
+comando_cli: Write-Output "<prompt>" | codex exec -C <repo> --sandbox read-only --ephemeral -
+motor_alternativo: Claude Code (claude -p) ou Gemini CLI (sempre diferente do Builder)
 modo_padrao: code
 ativa: sim
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 ---
 
 # Guardião de Segurança
@@ -36,4 +38,4 @@ Gate de qualidade e segurança (parte de segurança); aprovação de conteúdo p
 90_SYSTEM/security.
 
 ## Regras
-Segue o AGENTS.md, inclusive o ritual de sessão. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

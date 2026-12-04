@@ -1,9 +1,9 @@
 ---
 id: prodax-os-constituicao
 tipo: constituicao
-versao: 1.1
+versao: 1.2
 status: aprovado
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 dono: Victor Lima
 ---
 
@@ -34,7 +34,7 @@ A pasta `90_SYSTEM/` é o núcleo: o manual da casa, com regras e moldes que val
 2. Atualize o `STATUS.md`.
 3. Se mudou regra, estrutura ou decisão geral, registre em `NOVIDADES.md`.
 
-Motores que rodam skills usam `/iniciar` e `/encerrar`. Motores que não rodam recebem o prompt de início padrão (`90_SYSTEM/protocol/prompt-inicio.md`).
+A sessão principal usa as skills universais `iniciar` e `encerrar` (`90_SYSTEM/skills/`, espelhadas em `.agents/skills/` e `.claude/skills/`). Tarefas delegadas pelo Orquestrador via CLI seguem o contrato da skill `delegar` e não rodam ritual de sessão nem alteram `STATUS.md`, `NOVIDADES.md` ou `registro-sessoes.md`. Os arquivos `90_SYSTEM/protocol/prompt-inicio.md` e `prompt-encerrar.md` ficam como contingência para chats web avulsos sem acesso ao terminal.
 
 ## 3. Regras de ouro
 
@@ -51,7 +51,7 @@ Motores que rodam skills usam `/iniciar` e `/encerrar`. Motores que não rodam r
 
 ## 4. Personas e motores
 
-O trabalho é feito por personas, não por marcas. Cada persona tem um motor sugerido e um alternativo. Se o sugerido não estiver disponível, o alternativo assume a partir dos arquivos de handoff e segue as mesmas regras.
+O trabalho é feito por personas, não por marcas. Cada persona define em `90_SYSTEM/personas/` seu `motor_sugerido`, `modelo_tier`, `comando_cli` e `motor_alternativo`. Se o sugerido não estiver disponível, o alternativo assume a partir dos arquivos de handoff e segue as mesmas regras. O Orquestrador (Gemini como recomendado, Claude como alternativo) despacha tarefas fechadas para outros motores via CLI usando a skill `delegar`, valida as entregas com o Victor e consolida o registro no repositório.
 
 | Persona | Papel |
 |---|---|

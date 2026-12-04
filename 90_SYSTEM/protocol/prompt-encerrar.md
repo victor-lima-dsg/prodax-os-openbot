@@ -5,9 +5,11 @@ status: aprovado
 atualizado: 2026-12-04
 ---
 
-# Prompt de encerramento (Gemini, ChatGPT e motores sem skills)
+# Prompt de encerramento (contingência para chat web avulso)
 
-Cole no fim da conversa. Depois cole o resultado nos arquivos (ou peça para o Claude gravar na próxima sessão).
+Uso apenas em **contingência (fallback)** para chats web avulsos sem acesso ao terminal ou CLI. No fluxo principal, o Orquestrador consolida o encerramento com `90_SYSTEM/skills/encerrar/SKILL.md`.
+
+Cole no fim da conversa e depois cole o resultado nos arquivos do repositório.
 
 ```
 Vamos encerrar. Gere, em Markdown, para eu colar nos arquivos:
@@ -17,7 +19,7 @@ Vamos encerrar. Gere, em Markdown, para eu colar nos arquivos:
 4. A linha do registro de sessões.
 5. O handoff da próxima sessão, olhando motor_sugerido e motor_alternativo da persona do próximo passo:
    - Próximo passo, com a persona e a IA de referência entre parênteses, e o aviso "Motor recomendado: X; outro motor vai pedir confirmação".
-   - Abertura no motor recomendado: se roda skill (Claude), o bloco do /prodax-iniciar; se não roda, a lista de arquivos para anexar, o prompt de início preenchido e este prompt de encerramento.
+   - Abertura no motor recomendado: se roda no fluxo principal, usar a skill `iniciar` ou `delegar`; só em chat web avulso usar a lista de arquivos para anexar, o prompt de início preenchido e este prompt de encerramento.
    - No fim, sempre, a abertura no motor alternativo, pela mesma regra.
 Sem travessão.
 ```

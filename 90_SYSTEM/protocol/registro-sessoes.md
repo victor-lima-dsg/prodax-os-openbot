@@ -2,7 +2,7 @@
 id: registro-sessoes
 tipo: registro
 status: aprovado
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 ---
 
 # Registro de sessões
@@ -35,3 +35,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Orquestrador | Claude | 0001 | Item 0001 encerrado em Portfólio e Lib (entregue) |
 | 2026-12-04 | Orquestrador | Claude | 0002 a 0009 | Ordem dos briefings aprovada: 0002, 0004, 0003, 0006, 0005, 0008, 0009, 0007 |
 | 2026-12-04 | Estrategista | Claude | 0002 | Briefing aprovado no Gate 0: oferta principal Product Design com apoio à gestão de produto, N1; regras de handoff e motor aplicadas no protocolo |
+| 2026-12-04 | Orquestrador | Gemini | Fase 1 | AGENTS.md v1.2, nova matriz de personas com delegação via CLI, skills universais (iniciar, encerrar, delegar), sincronizar-motores.ps1, arquivamento de claude-ai-skills e kit-sdd multi-IA |

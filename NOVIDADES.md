@@ -2,7 +2,7 @@
 id: prodax-os-novidades
 tipo: novidades
 status: aprovado
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 ---
 
 # NOVIDADES
@@ -51,3 +51,6 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Item 0001 (Formação Product Management, piloto 1) encerrado: primeiro curso completo do Learn até a Lib, com as melhorias de processo aplicadas no OS.
 - Ordem dos briefings dos itens vindos da Formação PM: 0002, 0004, 0003, 0006, 0005, 0008, 0009, 0007 (registrada no STATUS).
 - Handoff e motores: toda sugestão de próximo passo cita a persona com a IA de referência entre parênteses, por exemplo "Estrategista (ChatGPT)". Ao começar num motor que não é o sugerido da persona, a IA pergunta se o Victor tem certeza antes de continuar. O handoff mostra o motor recomendado, traz o prompt de início e o de encerramento preenchidos quando esse motor não roda skill, e termina sempre com a abertura no motor alternativo. Aplicado em `/iniciar`, `/encerrar`, `/prodax-iniciar`, `/prodax-encerrar`, `prompt-inicio.md` e `prompt-encerrar.md`.
+- **AGENTS.md v1.2 e orquestração multi-CLI:** Orquestrador passa para Gemini (Antigravity) como motor recomendado (Claude alternativo), Agilista para Gemini leve, Curador para Gemini CLI econômico, Estrategista, QA e Guardião para Codex (ChatGPT), Builder para Claude Code e Designer para IA do Figma com Codex para copy. Personas passam a declarar `modelo_tier` e `comando_cli`.
+- **Skills universais e espelho multi-IA:** fonte única das skills `iniciar`, `encerrar` e `delegar` criada em `90_SYSTEM/skills/`, com `sincronizar-motores.ps1` espelhando para `.agents/skills/` e `.claude/skills/`. `claude-ai-skills/` arquivada em `99_ARCHIVE/`; `prompt-inicio.md` e `prompt-encerrar.md` mantidos como contingência para chat web avulso.
+- **Kit SDD multi-IA:** `90_SYSTEM/kit-sdd/` adaptado para padrão agnóstico (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, pasta `agents/` e `sincronizar-oficina.ps1`), substituindo o acoplamento exclusivo a `.claude/`.

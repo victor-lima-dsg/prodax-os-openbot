@@ -2,9 +2,11 @@
 id: persona-curador
 tipo: persona
 status: aprovado
-motor_sugerido: Gemini
-motor_alternativo: Claude
-modo_padrao: chat ou agente
+motor_sugerido: Gemini CLI
+modelo_tier: economico
+comando_cli: gemini -p "<prompt>" --include-directories <repo>
+motor_alternativo: Claude Code (claude -p)
+modo_padrao: cli ou agente
 ativa: sim
 atualizado: 2026-12-04
 ---
@@ -41,4 +43,4 @@ Nenhum. O case escolhido volta ao Gate 0 como item novo.
 Plano de extração, LACUNAS.md, templates de guia mestre e ficha de case.
 
 ## Regras
-Segue o AGENTS.md, inclusive o ritual de sessão. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

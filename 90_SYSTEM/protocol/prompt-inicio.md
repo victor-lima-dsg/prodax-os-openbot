@@ -5,9 +5,11 @@ status: aprovado
 atualizado: 2026-12-04
 ---
 
-# Prompt de início (Gemini, ChatGPT e motores sem skills)
+# Prompt de início (contingência para chat web avulso)
 
-Cole no começo da conversa e anexe: `AGENTS.md`, `NOVIDADES.md`, `STATUS.md`, a definição da persona e, se houver item, `ITEM.md` e `LOG.md` (e o playbook ou roteiro que o LOG citar). O handoff do `/encerrar` ou do `/prodax-encerrar` traz este prompt já preenchido.
+Uso apenas em **contingência (fallback)** quando você abrir um chat web avulso sem acesso ao terminal ou CLI. No fluxo principal do Prodax OS, a sessão usa as skills universais em `90_SYSTEM/skills/` (`iniciar`, `encerrar` e `delegar`).
+
+Cole no começo da conversa e anexe: `AGENTS.md`, `NOVIDADES.md`, `STATUS.md`, a definição da persona e, se houver item, `ITEM.md` e `LOG.md` (e o playbook ou roteiro que o LOG citar).
 
 ```
 Você vai trabalhar no Prodax OS como a persona [PERSONA], no item [ID ou tarefa].

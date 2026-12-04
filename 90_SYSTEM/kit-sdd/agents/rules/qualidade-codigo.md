@@ -1,8 +1,8 @@
-<!-- Portado de .cursor/rules/qualidade-codigo.mdc (curso Cursor AI). Importado pelo CLAUDE.md. -->
+<!-- Regras universais de qualidade de codigo (agnóstico de motor). -->
 
 # Qualidade e código limpo (agnóstico de stack)
 
-Ao implementar ou refatorar código, seguir estes princípios. Para **UI, Next.js, Tailwind e componentes**, complementar com `.claude/rules/boas-praticas-frontend.md` quando existir.
+Ao implementar ou refatorar código, seguir estes princípios. Para **UI, Next.js, Tailwind e componentes**, complementar com `.agents/rules/boas-praticas-frontend.md` quando existir.
 
 ## Constantes em vez de números mágicos
 

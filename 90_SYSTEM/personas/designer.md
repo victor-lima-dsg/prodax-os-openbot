@@ -2,11 +2,13 @@
 id: persona-designer
 tipo: persona
 status: aprovado
-motor_sugerido: IA do Figma, com ChatGPT para copy e variações
-motor_alternativo: Claude via conexão com o Figma
+motor_sugerido: IA do Figma, com Codex (ChatGPT) para copy e variações
+modelo_tier: nativo Figma + medio
+comando_cli: figma-mcp (ponte pelo Orquestrador) + codex exec para copy
+motor_alternativo: Claude via MCP do Figma
 modo_padrao: agente
 ativa: sim
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 ---
 
 # Designer
@@ -37,4 +39,4 @@ Gate 2a (wireframe, quando houver) e Gate 2b (UI final).
 Design system, Lib de UX/UI.
 
 ## Regras
-Segue o AGENTS.md, inclusive o ritual de sessão. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

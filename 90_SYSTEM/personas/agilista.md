@@ -2,11 +2,13 @@
 id: persona-agilista
 tipo: persona
 status: aprovado
-motor_sugerido: Claude
-motor_alternativo: ChatGPT
-modo_padrao: chat (vira automação quando a rotina se repetir)
+motor_sugerido: Gemini (leve)
+modelo_tier: economico
+comando_cli: gemini -p "<prompt>" --include-directories <repo>
+motor_alternativo: Claude leve (Haiku via claude -p)
+modo_padrao: agente leve (vira automação quando a rotina se repetir)
 ativa: sim (dentro do Orquestrador no começo)
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 ---
 
 # Agilista
@@ -36,4 +38,4 @@ Nenhum.
 STATUS.md, LOG.md dos itens.
 
 ## Regras
-Segue o AGENTS.md, inclusive o ritual de sessão. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

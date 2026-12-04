@@ -1,4 +1,4 @@
-<!-- Portado de .cursor/rules/boas-praticas-frontend.mdc (curso Cursor AI). Importado pelo CLAUDE.md. -->
+<!-- Regras universais de frontend (Next.js + Tailwind). Remova se o projeto nao usar essa stack. -->
 
 # Boas práticas de frontend (Next.js + Tailwind)
 
@@ -28,7 +28,7 @@
 
 - **Utilities primeiro;** helper **`cn`** / **`clsx` + `tailwind-merge`** (ou o util já existente no projeto, ex. `cntl`) para classes condicionais.
 - Reduzir **valores arbitrários** (`w-[123px]`); preferir **tokens** do tema.
-- **Estética “Clean Architect” (referência do curso):** UI minimalista, fundos escuros (preto ou zinc), bordas sutis, alto contraste; sem excesso de neon/gradiente decorativo: salvo pedido explícito de produto.
+- **Estética "Clean Architect" (referência do curso):** UI minimalista, fundos escuros (preto ou zinc), bordas sutis, alto contraste; sem excesso de neon/gradiente decorativo, salvo pedido explícito de produto.
 
 ## 5. Arquitetura de componentes
 

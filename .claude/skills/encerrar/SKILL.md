@@ -1,12 +1,14 @@
 ---
 name: encerrar
-description: Ritual de fim de sessão do Prodax OS. Use quando a tarefa terminar, quando o contexto passar de 60%, quando o Victor disser "encerrar" ou antes de trocar de motor. Grava o handoff para qualquer motor retomar.
+description: Ritual de fim da sessão principal do Prodax OS. Use quando a tarefa terminar, quando o contexto passar de 60%, quando o Victor disser "encerrar" ou antes de trocar de conversa. Grava o estado no repositório e prepara o commit local.
 ---
 
-# /encerrar
+# encerrar
+
+Ritual de fechamento para a **sessão principal** (qualquer motor). Tarefas delegadas via CLI pelo Orquestrador não rodam esta skill: quem consolida `LOG.md`, `STATUS.md`, `registro-sessoes.md` e commit é o Orquestrador após validar a entrega com o Victor.
 
 ## Passos
-1. Se houver item, acrescente no fim do `LOG.md` do item:
+1. Se houver item, acrescente no fim do `LOG.md` do item (sem reescrever o histórico existente):
 
    ### AAAA-MM-DD · Persona · Motor
    - **Feito:** ...
@@ -15,17 +17,23 @@ description: Ritual de fim de sessão do Prodax OS. Use quando a tarefa terminar
    - **Arquivos tocados:** ...
    - **Próximo passo:** ...
 
-2. Atualize a linha do item no `STATUS.md` (etapa, persona, próxima ação, data).
-3. Se mudou regra, estrutura ou decisão geral, acrescente uma linha datada no `NOVIDADES.md`.
-4. Acrescente uma linha no `90_SYSTEM/protocol/registro-sessoes.md`.
-5. Se mudou alguma persona ou skill em `90_SYSTEM`, rode `90_SYSTEM/protocol/sincronizar-claude.ps1` (Claude Code local) ou peça ao Victor.
-6. Se houve mudança em arquivos versionados, prepare o commit. O push é feito pelo Victor ou pelo Claude Code local.
+2. Atualize a linha do item no `STATUS.md` (etapa, persona, próxima ação com `Persona (Motor)`, data).
+3. Se mudou regra, estrutura ou decisão geral, acrescente uma linha datada no `NOVIDADES.md` e atualize o `atualizado` do frontmatter.
+4. Acrescente uma linha no fim da tabela de `90_SYSTEM/protocol/registro-sessoes.md` e atualize o `atualizado` do frontmatter.
+5. Se mudou alguma persona ou skill em `90_SYSTEM/`, execute `powershell -File C:\RepoHub\prodax-os\90_SYSTEM\protocol\sincronizar-motores.ps1`.
+6. Confira que nenhum segredo, dado sensível ou pasta `_bruto/` entrou no staged e crie o commit local no repositório (nunca faça `git push`).
 
-## Saída
-1. Resumo de 3 linhas.
-2. O handoff da próxima sessão. Leia `motor_sugerido` e `motor_alternativo` da persona do próximo passo em `90_SYSTEM/personas/`:
-   - **Próximo passo:** <ação>, com <Persona> (<motor sugerido>).
-   - **Motor recomendado: <motor sugerido>.** Se a próxima sessão abrir em outro motor, ele pergunta se o Victor tem certeza antes de continuar.
-   - **Abertura no motor recomendado:** se ele roda skill (Claude Code ou Claude no claude.ai), o bloco do `/iniciar` ou do `/prodax-iniciar`. Se não roda (ChatGPT, Gemini, Codex, IA do Figma), a lista de arquivos para anexar, o prompt de `90_SYSTEM/protocol/prompt-inicio.md` preenchido e o prompt de `90_SYSTEM/protocol/prompt-encerrar.md`.
-   - **Alternativo (<motor alternativo>):** sempre no fim, pela mesma regra.
-3. A frase: "Handoff gravado. Abra a próxima sessão no motor recomendado."
+## Saída (curta e sem travessão)
+1. Resumo de até 3 linhas do que foi feito.
+2. Comando de push para o Victor rodar quando quiser:
+
+```powershell
+cd C:\RepoHub\prodax-os
+git push
+```
+
+3. Próximo passo e abertura da próxima sessão:
+   - Leia `motor_sugerido` e `motor_alternativo` da persona do próximo passo em `90_SYSTEM/personas/`.
+   - Informe: **Próximo passo:** `<ação>`, com `<Persona> (<motor_sugerido>)` (alternativo: `<motor_alternativo>`).
+   - Se a etapa seguinte for delegável via CLI pelo Orquestrador, indique que será despachada diretamente pela skill `delegar` na sessão principal (sem necessidade de abrir chat separado).
+   - Se o Victor optar por abrir uma sessão humana direta em chat web avulso sem acesso ao repositório, aponte `90_SYSTEM/protocol/prompt-inicio.md` e `90_SYSTEM/protocol/prompt-encerrar.md` como contingência.
