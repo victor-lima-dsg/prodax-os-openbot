@@ -102,3 +102,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma agora. O Victor decidiu somar as ideias dos módulos 3 e 4 às do módulo 2, para decidir no fim da formação. Módulo 3: (6) pergunta de problema ou oportunidade por trás no briefing; (7) árvore de oportunidades no PRD; (8) linha de aceite e sacrifício no checklist da POC; (9) playbook de protótipo com IA; (10) roteiro de entrevista com CSD como playbook do Estrategista. Módulo 4: (11) bloco de métricas no PRD (sucesso, restrição, explicativas, pós-rollout); (12) template de documento de experimento; (13) recorte do recorte, indicador e curadoria no Gate 0 de itens com IA; (14) explicabilidade e custo por interação no checklist do Guardião e do QA; (15) regra de análise por hipótese do Curador.
 - **Arquivos tocados:** 03_Modulo_03_discovery.md, 04_Modulo_04_dados-e-analytics.md, LOG.md, STATUS.md.
 - **Próximo passo:** extrair o módulo 5 (Estratégia e Liderança, `mod5-cpm-estrategialideranca`) com o mesmo método.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** ritual de início; módulo 5 (Estratégia e Liderança) mapeado pelo Chrome: 3 seções e 13 aulas (11 vídeos e 2 artigos), mais o teste de 10 questões, que fica de fora. Seção 1 Papel da Liderança de Produto (section/414, 5 aulas: tasks 1549, 2251, 1550, 1551, 2250); seção 2 Estratégia e a Visão do Produto (section/412, 4 aulas: 1542, 1543, 1544, 2249); seção 3 Roadmap de Produto (section/413, 4 aulas: 1545 a 1548). Módulo com 100% na plataforma. O texto das 13 aulas foi lido na aba (cerca de 150 mil caracteres), mas a extensão do Chrome desconectou antes do download do JSON e não voltou a conectar.
+- **Como:** mesmo método do módulo 4. O Victor deu ok para baixar `pm3_formacao-pm_mod5.json`; o download não chegou a acontecer.
+- **Falta:** extrair de novo as 13 aulas, baixar o JSON, gerar as transcrições em `M05_estrategia-e-lideranca/` e escrever a nota `05_Modulo_05_estrategia-e-lideranca.md`; depois, módulo 6 (`mod6-cpm-diadiaproduto`).
+- **Decisões pendentes do Victor:** nenhuma. Ideias de melhoria (15) seguem guardadas para o fim da formação.
+- **Arquivos tocados:** LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** em conversa nova, com o Chrome conectado, extrair o módulo 5 e escrever a nota.
