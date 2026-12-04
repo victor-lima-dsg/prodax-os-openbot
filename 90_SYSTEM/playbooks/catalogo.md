@@ -9,7 +9,7 @@ atualizado: 2026-12-03
 
 | Serviço | Para quem | Roteiro | Lib hoje |
 |---|---|---|---|
-| Curso novo | Interno | `curso-novo.md` | Forte |
+| Curso novo (só extração para a Lib) | Interno | `curso-novo.md` | Forte |
 | Gestão de produto | Externo e interno | a escrever | Média |
 | Design de produto | Externo e interno | a escrever (o `site.md` cobre o caso de site) | Boa |
 | Design de serviço | Externo e interno | a escrever | Forte |

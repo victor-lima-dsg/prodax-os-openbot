@@ -27,3 +27,6 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Catálogo fechado em `90_SYSTEM/playbooks/catalogo.md`; fora dele, abre um chamado (`90_SYSTEM/templates/chamado.md`).
 - Roteiros dos pilotos: curso novo, site e vídeo. Lacunas do cérebro em `01_LEARN/03_lib/LACUNAS.md`.
 - Kit SDD trazido do Vault para `90_SYSTEM/kit-sdd/`, ajustado para a oficina do Prodax OS: molde de todo repo de código (`/criar-prd`, `/gerar-tasks`, `/desenvolvimento`, rules, skill de front-end).
+- **AGENTS.md v1.1:** regras 9 (a Lib é a primeira fonte; faltou conteúdo, avisar e registrar lacuna) e 10 (sem repetição, sem excesso; de-para antes de criar).
+- Curso novo agora é só extração para a Lib: sem mentoria e sem avaliação; entregável opcional; pergunta se marca aulas como concluídas. Roteiro v2.0.
+- Plano de extração da Lib em `01_LEARN/00_PLANO_EXTRACAO.md` (PM3 e Stack, em três ondas).

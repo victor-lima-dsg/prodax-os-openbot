@@ -18,6 +18,8 @@ atualizado: 2026-12-03
 - Monta a ficha de case de cada curso
 - Organiza a Lib
 - Marca lacunas de fonte
+- Antes de gravar na Lib, faz de-para com o que já existe e completa em vez de duplicar
+- Segue o plano de extração (`01_LEARN/00_PLANO_EXTRACAO.md`) e evita extrair o mesmo conteúdo duas vezes
 - Faz pesquisa de mercado de apoio no Discovery
 
 ## Não faz
@@ -34,7 +36,7 @@ Itens das portas curso e solto.
 Nenhum. O case escolhido volta ao Gate 0 como item novo.
 
 ## Consulta
-Templates de guia mestre e ficha de case.
+Plano de extração, LACUNAS.md, templates de guia mestre e ficha de case.
 
 ## Regras
 Segue o AGENTS.md, inclusive o ritual de sessão. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

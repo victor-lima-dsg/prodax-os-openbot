@@ -1,7 +1,7 @@
 ---
 id: prodax-os-constituicao
 tipo: constituicao
-versao: 1.0
+versao: 1.1
 status: aprovado
 atualizado: 2026-12-03
 dono: Victor Lima
@@ -46,6 +46,8 @@ Motores que rodam skills usam `/iniciar` e `/encerrar`. Motores que não rodam r
 6. **Modelo forte para planejar, modelo mais barato para executar.**
 7. **Emperrou, troque de abordagem ou de motor.** Não insista no mesmo erro.
 8. **Tudo vira registro.** Decisão vai para o `LOG.md`; entrega vai para case; aprendizado vai para a Lib.
+9. **A Lib é a primeira fonte.** Antes de responder ou criar, consulte a Lib (`01_LEARN/03_lib`). Se não houver conteúdo, avise o Victor ("falta conhecimento sobre X"), registre em `01_LEARN/03_lib/LACUNAS.md` e só busque fora se ele pedir. Do que vier de fora, entra na Lib só o que for novo e necessário.
+10. **Sem repetição, sem excesso.** Antes de criar skill, playbook, template ou conteúdo, procure algo parecido. Se existir, faça um de-para e complete o que já existe em vez de criar outro. Só entra o que for útil para o processo.
 
 ## 4. Personas e motores
 

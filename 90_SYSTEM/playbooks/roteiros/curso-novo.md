@@ -2,32 +2,30 @@
 id: roteiro-curso-novo
 tipo: roteiro
 status: aprovado
+versao: 2.0
 atualizado: 2026-12-03
 ---
 
 # Roteiro: curso novo
 
-**Quando usar:** entrou um curso para estudar.
+**Quando usar:** entrou um curso para virar conteúdo da Lib. O objetivo é extrair conhecimento, não concluir o curso. Sem mentoria e sem avaliação.
+
+**Antes de perguntar:** conferir no `01_LEARN/00_PLANO_EXTRACAO.md` se o curso está na lista e se o conteúdo já não veio por outro curso ou formação.
 
 **Perguntas:**
-1. Nome do curso e plataforma.
-2. Link ou forma de acesso.
-3. Por que esse curso agora? O que você quer conseguir fazer depois dele?
-4. Profundidade: visão geral ou domínio?
-5. Prazo para terminar.
-6. O que você já sabe do assunto e o que não sabe.
+1. Qual curso e plataforma?
+2. Extrair tudo ou só alguns módulos?
+3. Marcar as aulas como concluídas na plataforma durante a extração? (sim ou não)
+4. Quer gerar um entregável a partir dele agora (case, skill, agente, ferramenta para o OS)? Opcional.
 
-**Forma de trabalho (regra fixa: todo curso fecha com mentoria, avaliação e entregável de validação):**
+**Forma de trabalho:**
 
 | Passo | Persona | Saída |
 |---|---|---|
-| 1. Extrair | Curador (skill curso-para-cerebro) | Transcrições, guia mestre, módulos em `01_LEARN/01_ingest` |
-| 2. Refinar | Curador | Frameworks, prompts, checklists e cases do curso em `03_lib` |
-| 3. Cruzar | Orquestrador | O que o curso preenche, repete ou contradiz na Lib e nas `LACUNAS.md` |
-| 4. Mentoria | Orquestrador com o Victor | Perguntas de fixação respondidas |
-| 5. Avaliação | Orquestrador com o Victor | O que ficou claro, o que revisar, nota de autoavaliação |
-| 6. Entregável de validação | Victor escolhe | Case, skill, agente ou ferramenta para o OS. Ficha em `01_LEARN/02_cases` |
-| 7. Novo item | Orquestrador | O entregável volta ao Gate 0 como item próprio, com o serviço certo |
+| 1. Extrair | Curador (skill curso-para-cerebro, pelo Chrome) | Transcrições, guia mestre, módulos em `01_LEARN/01_ingest` |
+| 2. Refinar com de-para | Curador | Frameworks, prompts, checklists e cases em `03_lib`, completando o que já existe em vez de duplicar |
+| 3. Cruzar | Orquestrador | O que o curso preenche nas `LACUNAS.md`; atualizar o status no plano de extração |
+| 4. Entregável (opcional) | Victor decide | Se sim, vira item novo no Gate 0, com o serviço certo |
 
-**Gates:** Gate 0 (este briefing) e o gate do item de validação. O curso em si não passa pelos gates 1 a 3.
+**Gates:** só o Gate 0 (este briefing). O curso não passa pelos gates 1 a 3.
 **Lib relacionada:** guias mestres dos outros cursos, `03_lib` por disciplina.

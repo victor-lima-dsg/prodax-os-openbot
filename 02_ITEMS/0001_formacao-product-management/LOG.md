@@ -1,0 +1,22 @@
+---
+id: 0001_formacao-product-management-log
+tipo: log
+status: ativo
+atualizado: 2026-12-03
+---
+
+# LOG: Formação Product Management (PM3)
+
+### 2026-12-03 · Orquestrador · Claude
+- **Feito:** item aberto como piloto 1. Quatro perguntas de entrada propostas (serviço curso-novo, situação novo, escopo estudo, contexto interno). Respostas 1 e 2 do roteiro: Formação Product Management da PM3 (6 módulos já concluídos na plataforma); acesso pelo Chrome, perfil principal, em pm3.com.br e plataforma.stack.com.br.
+- **Falta:** perguntas 3 a 6 do roteiro, briefing, Gate 0.
+- **Decisões pendentes do Victor:** confirmar as quatro perguntas de entrada.
+- **Arquivos tocados:** ITEM.md, LOG.md.
+- **Próximo passo:** pergunta 3 do roteiro.
+
+### 2026-12-03 · Orquestrador · Claude
+- **Feito:** Victor validou as quatro perguntas de entrada, motivo (transição para gestor de produto e base para a consultoria), profundidade (domínio) e prazo (2 semanas). Victor removeu mentoria e avaliação do roteiro de curso: curso agora é só extração para a Lib. Roteiro curso-novo v2.0. Catálogo da PM3 e da Stack analisado pelos títulos; plano de extração em ondas criado.
+- **Falta:** perguntas 2 e 4 do roteiro novo (extrair tudo? entregável opcional?). A pergunta 3 (marcar aulas) não se aplica: a formação já está 6/6 concluída.
+- **Decisões pendentes do Victor:** perguntas 2 e 4.
+- **Arquivos tocados:** ITEM.md, LOG.md, roteiro curso-novo, plano de extração, AGENTS.md v1.1, persona Curador.
+- **Próximo passo:** fechar o briefing e o Gate 0.
