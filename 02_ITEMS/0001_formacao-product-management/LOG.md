@@ -87,3 +87,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** revisão da nota do módulo 3 (status em-revisao). O "prosseguir" foi lido como seguir para o módulo 4, não como aprovação da nota.
 - **Arquivos tocados:** M04_dados-e-analytics (21 arquivos .md), LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** em conversa nova, ler as transcrições do módulo 4 e escrever a nota.
+
+### 2026-12-03 · Curador · Claude
+- **Feito:** nota do módulo 4 (Dados e Analytics) escrita em `04_Modulo_04_dados-e-analytics.md`, no formato aprovado, a partir das 21 transcrições já no repo (sem nova extração).
+- **Como:** leitura condensada das transcrições (headings e primeira frase de cada parágrafo), com busca pontual dos números e conclusões dos cases (Hotjar, Nubank, GetNinjas, Tempo, teste A/B). A seção 6 (SalaryNow parte 2) foi resumida a partir do texto da aula; o PDF não foi baixado. Nome do produto da Tempo padronizado em Zoe (a transcrição varia).
+- **Falta:** o Victor revisar as notas dos módulos 3 e 4 (ambas em-revisao). Depois, módulos 5 (`mod5-cpm-estrategialideranca`) e 6 (`mod6-cpm-diadiaproduto`), mesmo método.
+- **Decisões pendentes do Victor:** revisão das duas notas. Cinco ideias de melhoria novas na nota do módulo 4 (bloco de métricas no PRD, template de documento de experimento, recorte do recorte e curadoria no Gate 0 de itens com IA, explicabilidade e custo no checklist do Guardião e do QA, regra de análise por hipótese do Curador); sugestão do Curador: somar às ideias guardadas para o fim da formação. Sobreposição provável com "Experimentação com Teste A/B", "Formação Product Analytics" e "Introdução à métricas digitais".
+- **Arquivos tocados:** 04_Modulo_04_dados-e-analytics.md, LOG.md, STATUS.md.
+- **Próximo passo:** extrair o módulo 5 (Estratégia e Liderança) com o mesmo método.
