@@ -31,3 +31,4 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Curso novo agora é só extração para a Lib: sem mentoria e sem avaliação; entregável opcional; pergunta se marca aulas como concluídas. Roteiro v2.0.
 - Plano de extração da Lib em `01_LEARN/00_PLANO_EXTRACAO.md` (PM3 e Stack, em três ondas).
 - Roteiro curso-novo v2.1: entregável só quando o curso sugerir cases ou exercícios; o Curador lista e avalia para portfólio e divulgação, e o Victor decide.
+- Commits: a IA cria o commit ao fim de cada entrega e passa ao Victor o comando de push (complementa F47).

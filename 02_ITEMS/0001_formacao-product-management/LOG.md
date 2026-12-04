@@ -49,3 +49,18 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma.
 - **Arquivos tocados:** curso-novo.md, curador.md, nota do módulo 1, INBOX, LOG.md, STATUS.md.
 - **Próximo passo:** extrair o módulo 2 (Product Market Fit, `/course/mod2-cpm-productmarketfit`) com o mesmo método: ler as seções do módulo por `fetch`, pegar o `.formattedText` de cada aula, baixar o JSON, gerar os .md e a nota.
+
+### 2026-12-03 · Curador · Claude
+- **Feito:** módulo 2 (Product Market Fit) extraído: 33 aulas em 8 seções, cerca de 63 mil palavras, em `01_LEARN/01_ingest/pm3-formacao-product-management/M02_product-market-fit/`. Nota do módulo em `02_Modulo_02_product-market-fit.md`, no formato aprovado do módulo 1. O teste (11 questões) ficou de fora.
+- **Como:** mesmo método do módulo 1, pelo Chrome (perfil principal): lista das seções da página do módulo, `.formattedText` de cada aula por `fetch`, JSON baixado (com ok do Victor) e convertido em .md. JSON bruto em `_bruto/` (fora do Git). O módulo aparece com 95% na plataforma (duas aulas não marcadas); nenhuma aula foi marcada.
+- **Falta:** o Victor revisar a nota do módulo 2 (status em-revisao). Depois, módulos 3 a 6.
+- **Decisões pendentes do Victor:** cinco ideias de melhoria para o OS listadas na nota (bloco "4 riscos" no PRD, formato de hipótese no briefing, checklist de experimento na etapa POC, prompts de pesquisa como playbook do Curador, north star no Gate 0 dos itens N4). Cases sugeridos (desafio SalaryNow, pesquisa de mercado com IA, BMC da Prodax): Curador recomenda decidir o SalaryNow no fim da formação.
+- **Arquivos tocados:** 01_ingest (34 arquivos .md e 1 JSON fora do Git), LOG.md, STATUS.md.
+- **Próximo passo:** depois da revisão, extrair o módulo 3 (Discovery) com o mesmo método.
+
+### 2026-12-03 · Orquestrador · Claude
+- **Feito:** o Victor aprovou a nota do módulo 2 ("ok geral"). Status da nota passou para aprovado.
+- **Falta:** módulos 3 a 6; refino na Lib no fim da formação.
+- **Decisões pendentes do Victor:** as cinco ideias de melhoria da nota do módulo 2 (aplicar agora nos templates ou guardar para o refino no fim da formação).
+- **Arquivos tocados:** 02_Modulo_02_product-market-fit.md, LOG.md, STATUS.md.
+- **Próximo passo:** extrair o módulo 3 (Discovery) em sessão nova, com o mesmo método.
