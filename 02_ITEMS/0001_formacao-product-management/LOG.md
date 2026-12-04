@@ -154,3 +154,8 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovação de `priorizacao.md` e dos quatro temas do lote 2. Divergência registrada no tema 4: o M4 agrupa métricas em negócio, produto e engenharia, o M5 em internas, de usuário e de negócio; o texto mantém as duas.
 - **Arquivos tocados:** os quatro temas novos em `01_LEARN/03_lib/gestao-de-produto/`, 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** lote 3 do refino (temas 5 a 9: modelos de negócio e mercado; fits, riscos e experimentos; discovery; UX e jornada; dados, unit economics e NPS), em conversa nova.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor aprovou as pendências ("aprovada as pendências"): `priorizacao.md` e os temas 1 a 4 do lote 2 passaram para aprovado; índice atualizado. Mandou seguir para o próximo passo (lote 3) nesta mesma conversa.
+- **Arquivos tocados:** os cinco temas, 00_INDICE.md, LOG.md.
+- **Próximo passo:** lote 3 do refino (temas 5 a 9).

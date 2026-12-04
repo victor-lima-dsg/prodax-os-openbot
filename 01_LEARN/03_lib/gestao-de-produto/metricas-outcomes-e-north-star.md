@@ -3,7 +3,7 @@ id: lib-gp-metricas-outcomes-e-north-star
 tipo: lib
 disciplina: gestao-de-produto
 fontes: [pm3-fpm-m01-nota, pm3-fpm-m02-nota, pm3-fpm-m04-nota, pm3-fpm-m05-nota, pm3-fpm-m06-nota]
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 confidencialidade: amarelo
 ---
