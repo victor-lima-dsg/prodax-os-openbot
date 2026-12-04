@@ -243,3 +243,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** quais cases viram item novo no Gate 0; se faz o SalaryNow.
 - **Arquivos tocados:** cases-sugeridos.md (novo), seis modelos (status), 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** decisão do Victor sobre os cases; depois, decisão das 25 ideias de melhoria e encerramento do item 0001.
+
+### 2026-12-04 · Curador e Orquestrador · Claude
+- **Feito:** decisão do Victor sobre o passo 4: "Todos os cases viram item, o SalaryNow vamos descartar, não vamos fazer". Registrada em `cases-sugeridos.md` (aprovado). Como Orquestrador (passo 1 do playbook de briefing), criei oito itens na etapa entrada, com `ITEM.md`, `LOG.md` e linha no STATUS: 0002 BMC e proposta de valor da Prodax; 0003 VitaoStore como laboratório (fases a a e, num item só); 0004 roadmap do Prodax OS; 0005 diagnóstico de maturidade de produto (a ideia do INBOX foi arquivada com link para o item); 0006 kit de kickoff para clientes; 0007 assistente RAG sobre a Lib; 0008 landing de validação de ideia própria; 0009 protótipo com IA. Os exercícios do grupo 6 não viraram item. O SalaryNow saiu do escopo, de acordo com o não-objetivo de certificação do briefing.
+- **Falta no item 0001:** decisão das 25 ideias de melhoria; depois, encerrar o item (etapa Portfólio e Lib).
+- **Decisões pendentes do Victor:** as 25 ideias; a ordem dos briefings dos itens novos.
+- **Arquivos tocados:** cases-sugeridos.md, oito pastas novas em `02_ITEMS/`, ideia do INBOX, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** decisão das 25 ideias de melhoria (sessão do Orquestrador); briefings dos itens novos, um por conversa, com o Estrategista.

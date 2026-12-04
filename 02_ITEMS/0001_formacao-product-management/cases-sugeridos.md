@@ -1,7 +1,7 @@
 ---
 id: 0001_formacao-product-management-cases-sugeridos
 tipo: lista
-status: em-revisao
+status: aprovado
 persona: curador
 atualizado: 2026-12-04
 ---
@@ -72,4 +72,15 @@ Sobre o SalaryNow: só vale se o Victor quiser o certificado ou uma peça de PM 
 
 ## Decisão do Victor
 
-(a preencher)
+2026-12-04: todos os cases dos grupos 1 a 4 viram item; o desafio SalaryNow foi descartado ("vamos descartar, não vamos fazer"); os exercícios do grupo 6 não viram item.
+
+| Item | Case |
+|---|---|
+| [0002](../0002_bmc-proposta-de-valor-prodax/ITEM.md) | BMC e proposta de valor da Prodax |
+| [0003](../0003_vitaostore-laboratorio-de-produto/ITEM.md) | VitaoStore como laboratório (fases a a e) |
+| [0004](../0004_roadmap-prodax-os/ITEM.md) | Roadmap do Prodax OS por temas |
+| [0005](../0005_diagnostico-maturidade-produto/ITEM.md) | Diagnóstico de maturidade de produto |
+| [0006](../0006_kit-kickoff-clientes/ITEM.md) | Kit de kickoff para clientes |
+| [0007](../0007_assistente-rag-lib/ITEM.md) | Assistente RAG sobre a Lib |
+| [0008](../0008_landing-validacao-ideia/ITEM.md) | Landing de validação de ideia própria |
+| [0009](../0009_prototipo-com-ia/ITEM.md) | Protótipo com IA |

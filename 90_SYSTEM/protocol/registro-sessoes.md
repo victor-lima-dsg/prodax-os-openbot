@@ -30,3 +30,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Curador | Claude | 0001 | Cursos rápidos conferidos na PM3 (2 não extrair, 4 só seções novas) e 49 materiais de apoio baixados, em revisão |
 | 2026-12-04 | Curador | Claude | 0001 | Cursos rápidos e materiais aprovados; seis modelos da Lib completados com os materiais de apoio, em revisão |
 | 2026-12-04 | Curador | Claude | 0001 | Seis modelos aprovados; passo 4: lista consolidada de cases sugeridos, em revisão |
+| 2026-12-04 | Curador | Claude | 0001 | Cases decididos: oito itens novos (0002 a 0009) na etapa entrada; SalaryNow descartado |
