@@ -1,7 +1,7 @@
 ---
 id: 0001_formacao-product-management-briefing
 tipo: briefing
-status: rascunho
+status: aprovado
 atualizado: 2026-12-03
 ---
 
@@ -57,4 +57,4 @@ Prazo de 2 semanas. Transcrições fechadas de curso não vão a público (AGENT
 - Versão menor: extrair só o módulo 1 primeiro, validar o formato e seguir.
 
 ## Decisão do Victor (Gate 0)
-Pendente.
+Aprovado em 2026-12-03. Começar pelo módulo 1 como teste do formato.

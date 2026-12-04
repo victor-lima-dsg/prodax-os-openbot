@@ -27,3 +27,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** Gate 0.
 - **Arquivos tocados:** 00_briefing/briefing.md, roteiro curso-novo, LOG.md.
 - **Próximo passo:** Gate 0.
+
+### 2026-12-03 · Orquestrador · Claude
+- **Feito:** Gate 0 aprovado pelo Victor. Item passa para a etapa Learn, persona Curador.
+- **Falta:** extrair o módulo 1 e validar o formato.
+- **Decisões pendentes do Victor:** nenhuma.
+- **Arquivos tocados:** ITEM.md, briefing.md, LOG.md, STATUS.md.
+- **Próximo passo:** extração do módulo 1.

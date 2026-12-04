@@ -8,9 +8,9 @@ situacao: novo
 escopo: estudo
 contexto: interno
 status: ativo
-etapa: briefing
+etapa: learn
 nivel:
-persona_atual: estrategista
+persona_atual: curador
 cliente: interno
 repo_oficina:
 figma:
@@ -27,6 +27,7 @@ tags: [piloto, curso, product-management, pm3]
 ## Gates
 | Data | Gate | Decisão do Victor | Observação |
 |---|---|---|---|
+| 2026-12-03 | Gate 0 | Aprovado | Começar pelo módulo 1 como teste do formato |
 
 ## Links
 - Briefing: [00_briefing/briefing.md](00_briefing/briefing.md)
