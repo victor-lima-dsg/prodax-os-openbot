@@ -19,3 +19,5 @@ atualizado: 2026-12-04
 | 0007 Assistente RAG sobre a Lib do Prodax OS | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista | 2026-12-04 |
 | 0008 Landing de validação de ideia própria | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista | 2026-12-04 |
 | 0009 Protótipo com IA de uma oportunidade real | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista | 2026-12-04 |
+
+**Ordem dos briefings (decisão do Victor, 2026-12-04):** 0002, 0004, 0003, 0006, 0005, 0008, 0009, 0007. Um por conversa, com o Estrategista.

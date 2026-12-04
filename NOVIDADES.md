@@ -49,3 +49,4 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Gate 3 pede o documento de experimento (modelo de teste A/B da Lib) antes de rodar, com linha de aceite e nível de sacrifício. O gate de qualidade e segurança pede explicabilidade e custo por interação quando houver IA.
 - Curador: pesquisa de mercado pede fontes e opiniões divergentes; análise de dados termina com a decisão proposta.
 - Item 0001 (Formação Product Management, piloto 1) encerrado: primeiro curso completo do Learn até a Lib, com as melhorias de processo aplicadas no OS.
+- Ordem dos briefings dos itens vindos da Formação PM: 0002, 0004, 0003, 0006, 0005, 0008, 0009, 0007 (registrada no STATUS).
