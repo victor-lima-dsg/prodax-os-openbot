@@ -21,3 +21,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Curador | Claude | 0001 | Notas 5 e 6 aprovadas; refino na Lib iniciado: template, índice de 17 temas e tema modelo (priorização) |
 | 2026-12-04 | Curador | Claude | 0001 | Lote 2 do refino na Lib: temas 1 a 4 (papel do PM, ciclo de vida, cultura, métricas), em revisão |
 | 2026-12-04 | Curador | Claude | 0001 | Temas 1 a 4 e priorização aprovados; lote 3 do refino na Lib: temas 5 a 9 (negócio, fits e experimentos, discovery, UX, dados), em revisão |
+| 2026-12-04 | Curador | Claude | 0001 | Temas 5 a 9 aprovados (Lib com temas 1 a 9 e 13 aprovados); handoff para o lote 4 |
