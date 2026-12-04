@@ -212,3 +212,7 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovar os ajustes no plano; dizer se lembra quais são os 7 cursos rápidos (senão o Curador levanta na plataforma).
 - **Arquivos tocados:** 00_PLANO_EXTRACAO.md, NOVIDADES.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** sessão do Curador pelo Chrome (materiais de apoio e cursos rápidos); depois, passo 4 do roteiro e decisão das 25 ideias.
+
+### 2026-12-04 · Orquestrador · Claude
+- **Feito:** o Victor aprovou os ajustes no plano de extração ("Aprovado os ajustes"). Ele não lembra quais são os 7 cursos rápidos do briefing; o Curador levanta na plataforma.
+- **Próximo passo:** sessão do Curador pelo Chrome, em conversa nova: (1) levantar na PM3 os cursos rápidos cujas ementas repetem módulos da formação e marcar no plano como "não extrair"; (2) baixar os materiais de apoio citados nas notas dos módulos (slides, templates de PRD, press release, teste A/B, BMC, Lean Canvas, mapa de hipóteses, fluxo de RAG). Depois, passo 4 do roteiro e decisão das 25 ideias.
