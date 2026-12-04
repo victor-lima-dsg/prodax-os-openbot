@@ -126,3 +126,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** revisão das duas notas; se as ideias 16 a 20 (módulo 5) e 21 a 25 (módulo 6) entram junto com as 15 guardadas. Módulo 6: (21) tipo de trabalho no frontmatter do item ou da task; (22) checklist de prontidão do item antes de sair do Discovery; (23) pergunta de complexidade e incerteza no Gate 0; (24) bloco de buy-in no briefing de cliente; (25) assistente RAG sobre a Lib como item futuro do Builder. Sobreposição provável com cursos de agilidade, priorização, liderança, comunicação e IA para produto.
 - **Arquivos tocados:** M06_dia-a-dia-de-produto (57 arquivos .md), 06_Modulo_06_dia-a-dia-de-produto.md, LOG.md, STATUS.md, registro-sessoes.md; JSON em `_bruto/` fora do Git.
 - **Próximo passo:** o Victor revisar as notas dos módulos 5 e 6; depois, refino da formação na Lib e decisão sobre as 25 ideias.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor deu "ok geral" sobre as pendências: notas dos módulos 5 e 6 aprovadas (status passou para aprovado) e ideias de melhoria 16 a 25 somadas às 15 guardadas, para decidir no fim da formação (25 no total).
+- **Falta:** refino da formação na Lib e decisão sobre as 25 ideias.
+- **Decisões pendentes do Victor:** nenhuma agora.
+- **Arquivos tocados:** 05_Modulo_05_estrategia-e-lideranca.md, 06_Modulo_06_dia-a-dia-de-produto.md, LOG.md, STATUS.md.
+- **Próximo passo:** refino da Formação Product Management na Lib (`03_lib/gestao-de-produto/`), seguindo as propostas das notas dos módulos 1 a 6.

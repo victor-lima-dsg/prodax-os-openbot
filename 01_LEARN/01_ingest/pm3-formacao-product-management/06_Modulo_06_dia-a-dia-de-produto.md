@@ -1,7 +1,7 @@
 ---
 id: pm3-fpm-m06-nota
 tipo: nota-modulo
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 curso: Formação Product Management
 plataforma: PM3
