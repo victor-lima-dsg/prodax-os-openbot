@@ -104,7 +104,9 @@ No rollout, as métricas mudam (no case entraram o esforço unitário e a satisf
 | Clientes de gestão de produto | Árvore de métricas e escolha de north star como entrega de consultoria |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: ficha de métricas de iniciativa (sucesso, restrição, explicativas, pós-rollout); quadro de Log Frame; árvore de métricas em branco.
+- [Modelo: Ficha de métricas de iniciativa](modelos/ficha-de-metricas-de-iniciativa.md)
+
+Candidatos ainda não criados para `modelos/`: quadro de Log Frame; árvore de métricas em branco.
 
 ## Fontes
 - [Módulo 1: Área de Produto](../../01_ingest/pm3-formacao-product-management/01_Modulo_01_area-de-produto.md), seção 1 (Raphael Farinazzo: outputs x outcomes, Log Frame, árvore de métricas, Sharepay, RD Station, suporte interno).

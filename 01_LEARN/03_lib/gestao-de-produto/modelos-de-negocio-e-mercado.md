@@ -105,7 +105,10 @@ Marketplace entrega valor e cobra dos dois lados: oferta e demanda. Formas de ex
 | Clientes de lojas virtuais | Dinâmica de marketplace e canais; leitura do modelo de cobrança |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `prompts/`: pesquisa de mercado (com fontes e opiniões divergentes); agente gerador de BMC. Candidatos para `modelos/`: BMC e Lean Canvas em Markdown; canvas de proposta de valor.
+- [Prompt: Pesquisa de mercado](prompts/pesquisa-de-mercado.md)
+- [Prompt: Agente gerador de BMC](prompts/agente-gerador-de-bmc.md)
+
+Candidatos ainda não criados para `modelos/`: BMC e Lean Canvas em Markdown; canvas de proposta de valor.
 
 ## Fontes
 - [Módulo 2: Product Market Fit](../../01_ingest/pm3-formacao-product-management/02_Modulo_02_product-market-fit.md), seção 1 (modelos de negócio, pesquisa de mercado, pesquisa com IA, Soccer Punch), seção 2 (BMC, Lean Canvas, proposta de valor), seção 3 (BMC com IA) e seção 4 (marketplace).

@@ -106,7 +106,11 @@ Se só houver tempo para uma versão, fazer a que atende a maior parte da audiê
 | Clientes de gestão de produto | One-pager, OKR com T0 e alvo e roadmap por audiência como entregas de consultoria |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: one-pager de estratégia (diagnóstico, ponto de vista, plano, milestones), roteiro de entrevista com stakeholders (top 3), planilha de OKR com T0, alvo e responsável, template de roadmap por temas e outcomes com nível de confiança.
+- [Modelo: One-pager de estratégia](modelos/one-pager-de-estrategia.md)
+- [Modelo: Planilha de OKR](modelos/planilha-de-okr.md)
+- [Modelo: Roadmap por temas e outcomes](modelos/roadmap.md)
+
+Candidato ainda não criado para `modelos/`: roteiro de entrevista com stakeholders (top 3).
 
 ## Fontes
 - [Módulo 5: Estratégia e Liderança](../../01_ingest/pm3-formacao-product-management/05_Modulo_05_estrategia-e-lideranca.md), seção 1 (Joca Torres: visão, template, mapa de empatia e persona, OKR com T0 e alvo), seção 2 (Will Sertório: visão x estratégia, Rumelt adaptado, cases Revelo, passo a passo do one-pager, artigo de OKRs no dia a dia) e seção 3 (Marcell Almeida: roadmap, componentes, audiências, outcomes, case Nubank).

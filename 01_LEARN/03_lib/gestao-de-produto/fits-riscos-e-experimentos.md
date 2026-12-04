@@ -124,7 +124,10 @@ Boas práticas: tempo mínimo (em geral uma semana; mais se a métrica for reten
 | Victor, ideias próprias | Fake door ou landing de validação antes de construir |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: documento de experimento (serve a A/B e a POC: objetivo, hipótese, métricas, variações, amostra e duração, resultado, recomendação); apresentação de teste A/B; quadro dos quatro riscos por solução. Candidato para `prompts/`: Deep Research de empresa.
+- [Modelo: Documento de teste A/B](modelos/documento-de-teste-ab.md)
+- [Prompt: Deep Research de empresa](prompts/deep-research-de-empresa.md)
+
+Candidatos ainda não criados para `modelos/`: apresentação de teste A/B; quadro dos quatro riscos por solução. O documento de teste A/B serve de base ao documento de POC.
 
 ## Fontes
 - [Módulo 2: Product Market Fit](../../01_ingest/pm3-formacao-product-management/02_Modulo_02_product-market-fit.md), seção 5 (fits, medir PMF, O Boticário, Nubank PJ), seção 6 (quatro riscos, iFood, eduK, Gympass) e seção 7 (IA nos riscos, riscos novos, tipos de experimento, seis passos, Promptmetrix, PoC x protótipo x MVP).

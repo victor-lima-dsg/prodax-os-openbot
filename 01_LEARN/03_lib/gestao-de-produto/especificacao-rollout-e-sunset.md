@@ -93,7 +93,12 @@ Onde o sunset aparece no ciclo de vida (o abacaxi da matriz BCG) está em `produ
 | Clientes | Roteiro de lançamento e de sunset como entrega |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: press release e FAQ; PRD curto; user story com DoD; checklist de prontidão de demanda; roteiro de sunset.
+- [Modelo: Press release e FAQ](modelos/press-release-e-faq.md)
+- [Modelo: User story com DoD](modelos/user-story-com-dod.md)
+- [Modelo: Checklist de prontidão de demanda](modelos/checklist-de-prontidao-de-demanda.md)
+- [Modelo: Roteiro de sunset](modelos/roteiro-de-sunset.md)
+
+Candidato ainda não criado para `modelos/`: PRD curto.
 
 ## Fontes
 - [Módulo 6: Dia a dia de Produto](../../01_ingest/pm3-formacao-product-management/06_Modulo_06_dia-a-dia-de-produto.md), seção 5 (Raphael Farinazzo: release, working backwards, specs, pós-release, lançamento; artigos de user stories e de sunset).

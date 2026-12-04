@@ -83,7 +83,9 @@ Ordem dos filtros: estratégia, depois impacto (empresa e usuário), timing e ri
 | Clientes de gestão de produto | Priorização de backlog como entrega de consultoria |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: planilha de RICE com escala de 1 a 5, mapa de hipóteses, checklist de prontidão de demanda.
+- [Modelo: Checklist de prontidão de demanda](modelos/checklist-de-prontidao-de-demanda.md)
+
+Candidatos ainda não criados para `modelos/`: planilha de RICE com escala de 1 a 5; mapa de hipóteses.
 
 ## Fontes
 - [Módulo 6, seção 3: Técnicas de priorização](../../01_ingest/pm3-formacao-product-management/06_Modulo_06_dia-a-dia-de-produto.md) (Priscilla Lugão e Priscila Chagas): frameworks, exemplo único, boas práticas. Seção 4: case Logbit. Seção 2: complexidade x incerteza e tipos de trabalho (Raphael Donaire Albino).

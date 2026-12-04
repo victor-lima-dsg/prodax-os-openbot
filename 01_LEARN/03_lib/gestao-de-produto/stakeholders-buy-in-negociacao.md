@@ -105,7 +105,10 @@ Exercício para cada iniciativa: classificar a cor das áreas, o tipo de bloquei
 | Clientes de gestão de produto | Mapeamento de stakeholders e oficina de negociação como entregas |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: matriz RASCI; mapa poder x interesse; diagnóstico de buy-in (cor, bloqueio, clareza, relação, caminho); mapa da negociação.
+- [Modelo: Matriz RASCI](modelos/matriz-rasci.md)
+- [Modelo: Mapa da negociação](modelos/mapa-da-negociacao.md)
+
+Candidatos ainda não criados para `modelos/`: mapa poder x interesse; diagnóstico de buy-in (cor, bloqueio, clareza, relação, caminho).
 
 ## Fontes
 - [Módulo 5: Estratégia e Liderança](../../01_ingest/pm3-formacao-product-management/05_Modulo_05_estrategia-e-lideranca.md), seção 1 (Joca Torres: RASCI, poder x interesse).

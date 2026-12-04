@@ -81,7 +81,9 @@ Exemplo da aula: o roadmap está sob controle do PM e dá previsibilidade ao tim
 | Clientes com time de engenharia | Diagnóstico de comunicação produto e engenharia e painel DORA como entrega |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: matriz pressão x controle com ação, indicador e prazo; roteiro de handoff produto para engenharia (contexto, problema, impacto, decisões).
+- [Modelo: Matriz pressão x controle](modelos/matriz-pressao-x-controle.md)
+
+Candidato ainda não criado para `modelos/`: roteiro de handoff produto para engenharia (contexto, problema, impacto, decisões).
 
 ## Fontes
 - [Módulo 6: Dia a dia de Produto](../../01_ingest/pm3-formacao-product-management/06_Modulo_06_dia-a-dia-de-produto.md), seção 9 (Diego Rosales: delivery, Lei de Conway, artigo de estrutura de comunicação, DORA, pressão e performance, encerramento). Referências citadas: *Accelerate* (Nicole Forsgren), relatório DORA, *Hospitalidade Irracional*.

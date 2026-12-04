@@ -104,7 +104,9 @@ Ciclos curtos de construir, ver resultado e aceitar algum desperdício, com vár
 | Clientes de gestão de produto | Discovery conduzido como serviço; roteiro de entrevista com cliente |
 
 ## Modelos e prompts
-Ainda não criados. Candidatos para `modelos/`: matriz CSD; roteiro de entrevista em cinco passos; árvore de oportunidades em Markdown. Candidato para `prompts/`: HMW com IA.
+- [Prompt: HMW com IA](prompts/hmw-com-ia.md)
+
+Candidatos ainda não criados para `modelos/`: matriz CSD; roteiro de entrevista em cinco passos; árvore de oportunidades em Markdown.
 
 ## Fontes
 - [Módulo 3: Discovery](../../01_ingest/pm3-formacao-product-management/03_Modulo_03_discovery.md), seção 1 (ideia, problema e oportunidade, JTBD, imersão, Involves, filtros), seção 2 (ideação, HMW, Crazy 8s, soluções concorrentes), seção 3 (iteração) e seção 5 (Creditas).
