@@ -71,3 +71,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma agora. Ideias guardadas para o fim da formação: (1) bloco "4 riscos" no template de PRD; (2) formato padrão de hipótese no briefing; (3) checklist de experimento em seis passos na etapa POC; (4) prompts de pesquisa de mercado e Deep Research como playbook do Curador; (5) pergunta de north star no Gate 0 dos itens N4.
 - **Arquivos tocados:** LOG.md, NOVIDADES.md, 90_SYSTEM/protocol/claude-ai-skills/.
 - **Próximo passo:** extrair o módulo 3 (Discovery) em conversa nova, aberta com `/prodax-iniciar`.
+
+### 2026-12-03 · Curador · Claude
+- **Feito:** módulo 3 (Discovery na era da IA) extraído: 37 aulas em 7 seções, cerca de 61 mil palavras, em `01_LEARN/01_ingest/pm3-formacao-product-management/M03_discovery/`. Nota do módulo em `03_Modulo_03_discovery.md`, no formato aprovado. O teste (10 questões) ficou de fora.
+- **Como:** mesmo método do módulo 2, pelo Chrome: seções lidas pela página do módulo (`/course/mod3-cpm-productdiscoverydesign`, links `section/<id>/tasks`), `.formattedText` de cada aula por `fetch`, JSON baixado para Downloads (com ok do Victor) e convertido em .md. JSON bruto em `_bruto/` (fora do Git). Módulo com 100% na plataforma; nenhuma aula foi marcada. Título da aula 3.9 corrigido ("terando" para "Iterando").
+- **Falta:** o Victor revisar a nota do módulo 3 (status em-revisao). Depois, módulos 4 a 6 (`mod4-cpm-dadosanalytics`, `mod5-cpm-estrategialideranca`, `mod6-cpm-diadiaproduto`).
+- **Decisões pendentes do Victor:** revisão da nota. Cinco ideias de melhoria novas na nota (pergunta de problema por trás no briefing, árvore de oportunidades no PRD, linha de aceite e sacrifício no checklist da POC, playbook de protótipo com IA, playbook de entrevista com CSD); sugestão do Curador: somar às ideias guardadas para o fim da formação. Sobreposição provável com "Formação Product Discovery" e "Técnicas de Pesquisa" do plano de extração.
+- **Arquivos tocados:** 01_ingest (38 arquivos .md e 1 JSON fora do Git), LOG.md, STATUS.md.
+- **Próximo passo:** depois da revisão, extrair o módulo 4 (Dados e Analytics) com o mesmo método.
