@@ -38,7 +38,7 @@ M1 a M6 são os módulos da formação: Área de Produto, Product Market Fit, Di
 
 ## Modelos e prompts
 
-Modelos e prompts trazem só a estrutura que a fonte descreve; onde a fonte não detalha, o arquivo marca a lacuna. Aprovados (2026-12-04).
+Modelos e prompts trazem só a estrutura que a fonte descreve; onde a fonte não detalha, o arquivo marca a lacuna. Aprovados (2026-12-04). Seis modelos completados com os materiais de apoio baixados, em revisão (2026-12-04): documento de teste A/B, press release e FAQ, roadmap, matriz pressão x controle, checklist de prontidão de demanda, user story com DoD.
 
 **`modelos/`:** [one-pager de estratégia](modelos/one-pager-de-estrategia.md), [roadmap](modelos/roadmap.md), [planilha de OKR](modelos/planilha-de-okr.md), [matriz RASCI](modelos/matriz-rasci.md), [documento de teste A/B](modelos/documento-de-teste-ab.md), [ficha de métricas de iniciativa](modelos/ficha-de-metricas-de-iniciativa.md), [checklist de prontidão de demanda](modelos/checklist-de-prontidao-de-demanda.md), [press release e FAQ](modelos/press-release-e-faq.md), [user story com DoD](modelos/user-story-com-dod.md), [roteiro de sunset](modelos/roteiro-de-sunset.md), [mapa da negociação](modelos/mapa-da-negociacao.md), [matriz pressão x controle](modelos/matriz-pressao-x-controle.md).
 

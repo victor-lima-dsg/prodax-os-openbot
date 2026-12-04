@@ -28,3 +28,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Orquestrador | Claude | 0001 | Revisão do passo 3 (LACUNAS e plano de extração); pendência dos cursos rápidos do briefing |
 | 2026-12-04 | Orquestrador | Claude | 0001 | Ajustes do plano aprovados; handoff para a sessão do Curador pelo Chrome (cursos rápidos e materiais de apoio) |
 | 2026-12-04 | Curador | Claude | 0001 | Cursos rápidos conferidos na PM3 (2 não extrair, 4 só seções novas) e 49 materiais de apoio baixados, em revisão |
+| 2026-12-04 | Curador | Claude | 0001 | Cursos rápidos e materiais aprovados; seis modelos da Lib completados com os materiais de apoio, em revisão |

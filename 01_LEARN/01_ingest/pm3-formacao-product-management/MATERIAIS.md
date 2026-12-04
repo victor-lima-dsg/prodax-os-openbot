@@ -1,7 +1,7 @@
 ---
 id: 0001_formacao-product-management-materiais
 tipo: indice
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 ---
 
@@ -9,7 +9,7 @@ atualizado: 2026-12-04
 
 Os arquivos ficam só no computador do Victor, em `_bruto/materiais/` (pasta fora do Git, como os JSON brutos). São material fechado do curso e não vão a público (AGENTS.md, seção 9). Este índice vai para o Git para que qualquer persona saiba o que existe e onde.
 
-Origem: CDN da plataforma, pelos links das próprias aulas. Varredura feita nas 189 páginas de aula em 2026-12-04: 49 arquivos, cerca de 169 MB. Cinco PDFs do módulo 1 não estavam nos JSON da extração e vieram dessa varredura.
+Origem: CDN da plataforma, pelos links das próprias aulas. Varredura feita nas 189 páginas de aula em 2026-12-04: 49 arquivos, cerca de 169 MB. Depois, os links embutidos nos PDFs trouxeram mais uma planilha (50 arquivos) e os templates no Miro. Cinco PDFs do módulo 1 não estavam nos JSON da extração e vieram dessa varredura.
 
 Nome dos arquivos: `<aula>__<conteúdo>`, com o ID da aula que cita o material (os `.pptx` de seção inteira levam só a seção).
 
@@ -29,6 +29,7 @@ Nome dos arquivos: `<aula>__<conteúdo>`, com o ID da aula que cita o material (
 | `M02/M02_S07_A03__prompt-desk-research` | Prompt de desk research | `prompts/` |
 | `M03/M03_S07_A01__customer_jorney_canvas` e `jorrney_canvas_example.PNG` | Canvas de jornada e exemplo preenchido | Tema 8 (UX, jornada e onboarding) |
 | `M01/M01_S03_A01__Exemplo_de_estrutura_Grupo_Boticario.jpg` | Exemplo de estrutura de times | Tema 3 |
+| `M06/M06_S03_A01__planilha-priorizacao-google-sheets.xlsx` | Planilha de priorização de épicos (tamanho, status de design, tema de negócio, métricas, score), exportada do Google Sheets citado nos slides 6.1 | Tema 13 (priorização); candidato a planilha de RICE |
 
 ## Slides por módulo
 
@@ -52,7 +53,9 @@ Templates em quadro online. Para usar, abrir e duplicar na conta do Victor.
 | M02_S05 | Problem-solution fit (Miro) | https://miro.com/app/board/uXjVOf-YZmA=/ |
 | M02_S05, M03_S04, M05_S02, M06_S01 | Mapas mentais dos módulos (Figma) | citados nas notas de cada módulo |
 | M05_S01 | Templates de SWOT, persona e mapa de empatia (Figma) | https://www.figma.com/file/4lQRpoMy4XmQDxBoqjPMA2 · https://www.figma.com/file/8jwZqFNvSStbtoOZYOGBBo · https://www.figma.com/file/mbrl8HIhDyQRbYZ934RBUv |
-| M06_S03_A07 | Quadro de STATIK (Miro) | https://miro.com/app/board/uXjVOIUo7iA=/ |
+| M06_S03_A07 | Mapa de hipóteses, template da PM3 (Miro; o link também está nos slides 6.1) | https://miro.com/app/board/uXjVOIUo7iA=/ |
+| M05_S03 | Template de roadmap (Miro), link dentro dos slides 4.2 | https://miro.com/app/board/uXjVO4vNtPE=/ |
+| M04_S04 | Calculadoras de amostra citadas nos slides 5.4 | https://bookingcom.github.io/powercalculator/ · https://www.optimizely.com/sample-size-calculator/ |
 
 ## O que não veio
 

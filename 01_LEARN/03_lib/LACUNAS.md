@@ -24,11 +24,11 @@ Assuntos que a Lib de gestão de produto já tem, mas com fonte rasa: vieram de 
 | Lacuna | Tema afetado | Como preencher |
 |---|---|---|
 | UX, jornada e onboarding vêm de um só módulo (M3) e são introdutórios | `ux-jornada-e-onboarding.md` | Formação Product Design, Técnicas de Pesquisa, UI Design (onda 1) |
-| Job stories citadas sem detalhe | `especificacao-rollout-e-sunset.md` | PRD: Técnicas para documentação de requisitos (onda 1) ou Formação Product Discovery |
-| Matriz pressão x controle só com os quadrantes de alta pressão | `produto-e-engenharia.md` e `modelos/matriz-pressao-x-controle.md` | Pesquisa pontual ou curso de liderança técnica |
+| Job stories citadas sem detalhe (os slides 6.2 trazem o formato, já no modelo de user story; falta como usar) | `especificacao-rollout-e-sunset.md` | PRD: Técnicas para documentação de requisitos (onda 1) ou Formação Product Discovery |
+| Matriz pressão x controle sem o quadrante de baixa pressão e baixo controle (os slides trouxeram o de baixa pressão e alto controle) | `produto-e-engenharia.md` e `modelos/matriz-pressao-x-controle.md` | Pesquisa pontual ou curso de liderança técnica |
 | Agilidade e fluxo vêm de um só módulo (M6) | `agilidade-e-fluxo.md` | Metodologias Ágeis (onda 3) |
 | Especificação, rollout e sunset vêm de um só módulo (M6) | `especificacao-rollout-e-sunset.md` | PRD: Técnicas para documentação de requisitos (onda 1); Go-to-market (onda 2) |
 | Produto e engenharia vem de um só módulo (M6) | `produto-e-engenharia.md` | Tecnologia para Product Managers (onda 3) |
-| Checklist de qualidade de demanda da Logbit citado sem os itens | `modelos/checklist-de-prontidao-de-demanda.md` | Roadmap e Priorização ou PRD (onda 1); hoje o modelo junta INVEST e DoD |
+| Checklist de qualidade de demanda da Logbit sem a lista de requisitos por tipo nem os pesos da nota (os slides deram as dimensões e a nota de 0 a 10, já no modelo) | `modelos/checklist-de-prontidao-de-demanda.md` | Roadmap e Priorização ou PRD (onda 1) |
 | IA em produto vem de cases bônus (Tempo, Logbit, RAG) e de práticas com Lovable | `ia-em-produto.md` | Formações AI Product Specialist e AI Product Builder, RAG para Produtos de IA (onda 3); Sistemas de Agentes de IA (Stack, onda 1) |
-| Materiais de apoio da Formação PM | Modelos da Lib | Baixados em 2026-12-04 (49 arquivos, índice em `01_LEARN/01_ingest/pm3-formacao-product-management/MATERIAIS.md`). Falta: usar os templates para completar os modelos (teste A/B, press release, roadmap) e conferir os checklists. Não vieram: fluxo de RAG em n8n, exemplo da AWS, e-mails da Amplitude |
+| Materiais de apoio da Formação PM | Modelos da Lib | Baixados em 2026-12-04 (50 arquivos, índice em `01_LEARN/01_ingest/pm3-formacao-product-management/MATERIAIS.md`). Usados em 2026-12-04 para completar seis modelos (teste A/B, press release, roadmap, pressão x controle, checklist de prontidão, user story). Não vieram: fluxo de RAG em n8n, exemplo da AWS, e-mails da Amplitude |

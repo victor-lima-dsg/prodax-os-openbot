@@ -78,7 +78,7 @@ Antes de extrair um destes cursos, ler o tema da Lib indicado e extrair só o qu
 
 Cursos da lista "Fora, por enquanto" que também se cruzam, se voltarem: cursos de liderança e Product Leadership (temas 3 e 11); Lovable (tema 17 e prompts de landing e protótipo).
 
-### Cursos rápidos que vêm da Formação PM (conferido em 2026-12-04, em revisão)
+### Cursos rápidos que vêm da Formação PM (conferido e aprovado em 2026-12-04)
 
 Na página de Cursos Rápidos da PM3, 7 cursos estão na trilha "Formação de Product Management" (são os 7 do briefing). Comparação aula a aula com as 189 aulas extraídas:
 
