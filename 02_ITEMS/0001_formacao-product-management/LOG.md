@@ -173,3 +173,12 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma.
 - **Arquivos tocados:** os cinco temas do lote 3, 00_INDICE.md, LOG.md, STATUS.md.
 - **Próximo passo:** lote 4 do refino (temas 10, 11, 12, 14, 15 e 16), em conversa nova; ler só as notas dos módulos 5 e 6.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** lote 4 do refino na Lib, temas 10, 11, 12, 14, 15 e 16 do índice, todos em-revisao: `estrategia-visao-okr-roadmap.md` (M5, M6), `lideranca-de-produto.md` (M5, M6), `agilidade-e-fluxo.md` (M6), `especificacao-rollout-e-sunset.md` (M6), `stakeholders-buy-in-negociacao.md` (M5, M6) e `produto-e-engenharia.md` (M6). Índice atualizado.
+- **Como:** leitura só das notas dos módulos 5 e 6 e dos temas aprovados (para apontar em vez de repetir, regra 10); conferência pontual nas transcrições: divisão do tempo do líder (10%, 40% e 80%, soma de 120%), seis repetições, Gympass (215, meta 166, fechou em 136 com 226 novos e 305 resolvidos; uptime de 99,5% para 99,99% com meta de 99,90%), Conta Azul (0,5 para quase 2 entregas por semana), OKR de 15 mil para 20 mil visitas, três dias de entrevistas, milestones (cem usuários por dia, 20% de conversão), rollout para 5% da base, métricas DORA (quatro, com taxa de retrabalho) e critérios do RACI por cores. O número intermediário de bugs do Gympass sem acompanhamento (cerca de 245 na nota) não foi conferido e ficou de fora.
+- **Regra 10 aplicada:** OKR como filtro, nível de confiança, tipos de trabalho, complexidade x incerteza e Logbit ficam em `priorizacao.md`; SWOT no tema 5; princípios de liderança no tema 3; Conway e mapa de dependências no tema 1; métricas internas, de usuário e de negócio e métricas de rollout no tema 4; A/B no tema 6; abacaxi da BCG no tema 2; RAG e Logbit como IA no tema 17 (lote 5).
+- **Lacunas de fonte, para o lote 5:** job stories citadas sem detalhe; matriz pressão x controle só com os quadrantes de alta pressão; temas 12, 14 e 16 vêm de um só módulo.
+- **Decisões pendentes do Victor:** aprovação dos seis temas. Divergências registradas: visão como prioridade do líder (M5, seção 1) x estratégia acima da visão para o PM (M5, seção 2); RASCI (M5) x RACI (M6).
+- **Arquivos tocados:** os seis temas novos, 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** depois da revisão, lote 5 (tema 17, modelos, prompts, cruzamento com LACUNAS.md e plano de extração).
