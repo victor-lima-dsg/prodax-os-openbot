@@ -36,3 +36,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Orquestrador | Claude | 0002 a 0009 | Ordem dos briefings aprovada: 0002, 0004, 0003, 0006, 0005, 0008, 0009, 0007 |
 | 2026-12-04 | Estrategista | Claude | 0002 | Briefing aprovado no Gate 0: oferta principal Product Design com apoio à gestão de produto, N1; regras de handoff e motor aplicadas no protocolo |
 | 2026-12-04 | Orquestrador | Gemini | Fase 1 | AGENTS.md v1.2, nova matriz de personas com delegação via CLI, skills universais (iniciar, encerrar, delegar), sincronizar-motores.ps1, arquivamento de claude-ai-skills e kit-sdd multi-IA |
+| 2026-12-04 | Orquestrador | Gemini | 0002 | Delegou ao Curador (Claude Code, alternativo após 503 no Gemini CLI) a criação de modelos/bmc.md e canvas-proposta-de-valor.md; validados, aprovados pelo Victor e indexados na Lib |
