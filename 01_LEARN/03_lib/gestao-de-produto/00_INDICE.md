@@ -10,7 +10,7 @@ atualizado: 2026-12-04
 
 Índice dos temas de gestão de produto. Um arquivo por tema consolidado, no formato de guia de uso (`90_SYSTEM/templates/lib.md`). Primeira fonte: Formação Product Management da PM3 (item 0001, notas em `01_LEARN/01_ingest/pm3-formacao-product-management/`). Cursos novos completam estes arquivos; não criam outros sobre o mesmo assunto.
 
-Decisões do Victor (2026-12-04): 17 temas consolidados em vez de 39 arquivos; formato de guia de uso; refino em lotes, em conversas separadas.
+Decisões do Victor (2026-12-04): 17 temas consolidados em vez de 39 arquivos; formato de guia de uso; refino em lotes, em conversas separadas. Template da Lib aprovado (2026-12-04).
 
 ## Mapa dos temas
 

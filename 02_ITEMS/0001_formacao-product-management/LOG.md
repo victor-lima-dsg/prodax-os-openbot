@@ -141,3 +141,8 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovação do template e de `priorizacao.md`.
 - **Arquivos tocados:** 90_SYSTEM/templates/lib.md, 01_LEARN/03_lib/gestao-de-produto/00_INDICE.md, 01_LEARN/03_lib/gestao-de-produto/priorizacao.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** depois da aprovação, lote 2 do refino (temas 1 a 4: papel do PM, produto e ciclo de vida, cultura, métricas).
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor aprovou o template da Lib ("template aprovada") e mandou seguir para o próximo passo (lote 2 em conversa nova). `priorizacao.md` segue em-revisao: a aprovação citou só o template.
+- **Decisões pendentes do Victor:** aprovação de `priorizacao.md` (pode ser junto com o lote 2).
+- **Próximo passo:** lote 2 do refino (temas 1 a 4 do índice), seguindo `90_SYSTEM/templates/lib.md` e `priorizacao.md` como modelo.
