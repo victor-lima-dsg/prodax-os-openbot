@@ -182,3 +182,9 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovação dos seis temas. Divergências registradas: visão como prioridade do líder (M5, seção 1) x estratégia acima da visão para o PM (M5, seção 2); RASCI (M5) x RACI (M6).
 - **Arquivos tocados:** os seis temas novos, 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** depois da revisão, lote 5 (tema 17, modelos, prompts, cruzamento com LACUNAS.md e plano de extração).
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor aprovou os temas do lote 4 ("temas aprovados"); status passou para aprovado e o índice foi atualizado (temas 1 a 16 aprovados).
+- **Decisões pendentes do Victor:** nenhuma.
+- **Arquivos tocados:** os seis temas do lote 4, 00_INDICE.md, LOG.md, STATUS.md.
+- **Próximo passo:** lote 5 do refino (tema 17 `ia-em-produto.md`, pastas `modelos/` e `prompts/`, cruzamento com `LACUNAS.md` e atualização do plano de extração, passo 3 do roteiro curso-novo).
