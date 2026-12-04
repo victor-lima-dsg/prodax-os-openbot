@@ -34,3 +34,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma.
 - **Arquivos tocados:** ITEM.md, briefing.md, LOG.md, STATUS.md.
 - **Próximo passo:** extração do módulo 1.
+
+### 2026-12-03 · Curador · Claude
+- **Feito:** módulo 1 extraído (28 aulas, 52 mil palavras) para `01_LEARN/01_ingest/pm3-formacao-product-management/`. Nota do módulo em `01_Modulo_01_area-de-produto.md`. O módulo já estava 100% concluído na plataforma, então não houve marcação de aula.
+- **Como:** a plataforma PM3 entrega a transcrição no HTML da aula; leitura por `fetch` na sessão logada, sem clicar em nada. JSON bruto fica em `_bruto/` (fora do Git).
+- **Falta:** o Victor validar o formato da nota. Depois, módulos 2 a 6 no mesmo padrão.
+- **Decisões pendentes do Victor:** formato da nota; refino na Lib agora ou no fim da formação; o diagnóstico dos 4 princípios como produto N1.
+- **Arquivos tocados:** 01_ingest (29 arquivos), .gitignore, LOG.md, STATUS.md.
+- **Próximo passo:** validação do formato.

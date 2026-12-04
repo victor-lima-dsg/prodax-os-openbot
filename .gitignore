@@ -18,3 +18,6 @@ secrets/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# JSON bruto das extrações de curso (os .md gerados vão para o Git)
+01_LEARN/01_ingest/**/_bruto/
