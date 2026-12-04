@@ -159,3 +159,11 @@ atualizado: 2026-12-03
 - **Feito:** o Victor aprovou as pendências ("aprovada as pendências"): `priorizacao.md` e os temas 1 a 4 do lote 2 passaram para aprovado; índice atualizado. Mandou seguir para o próximo passo (lote 3) nesta mesma conversa.
 - **Arquivos tocados:** os cinco temas, 00_INDICE.md, LOG.md.
 - **Próximo passo:** lote 3 do refino (temas 5 a 9).
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** lote 3 do refino na Lib, temas 5 a 9 do índice, todos em-revisao: `modelos-de-negocio-e-mercado.md` (M2, M5), `fits-riscos-e-experimentos.md` (M2, M3, M4), `discovery-problema-e-pesquisa.md` (M3, M5), `ux-jornada-e-onboarding.md` (M3) e `dados-unit-economics-e-nps.md` (M2, M4). Índice atualizado.
+- **Como:** leitura da nota do módulo 3 (as dos módulos 2, 4 e 5 já tinham sido lidas nesta conversa) e conferência pontual nas transcrições: cerca de US$ 10 milhões por ano nos dois caminhos do Soccer Punch, meta de 30 a 40 e 52 inscrições no Promptmetrix, cerca de 550 mil lojas no O Boticário, cerca de 12 entrevistas no eduK, 1.730 por variação no A/B, LTV de US$ 910 e US$ 17,5 milhões no Hotjar. No Soccer Punch, os valores intermediários de TAM, SAM e SOM da nota não batem com a transcrição; o tema cita só a convergência dos dois caminhos. Teste A/B ficou dentro do tema 6 (experimentos), e protótipo com IA será detalhado no tema 17.
+- **Lacuna:** o tema 8 (UX, jornada e onboarding) vem de um só módulo e é introdutório; registrar em `LACUNAS.md` no lote 5, junto com o cruzamento com o plano de extração.
+- **Decisões pendentes do Victor:** aprovação dos temas 5 a 9.
+- **Arquivos tocados:** os cinco temas novos, 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** lote 4 do refino (temas 10, 11, 12, 14, 15 e 16: estratégia, liderança, agilidade, especificação, stakeholders e engenharia).
