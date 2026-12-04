@@ -10,7 +10,7 @@ atualizado: 2026-12-04
 
 Índice dos temas de gestão de produto. Um arquivo por tema consolidado, no formato de guia de uso (`90_SYSTEM/templates/lib.md`). Primeira fonte: Formação Product Management da PM3 (item 0001, notas em `01_LEARN/01_ingest/pm3-formacao-product-management/`). Cursos novos completam estes arquivos; não criam outros sobre o mesmo assunto.
 
-Decisões do Victor (2026-12-04): 17 temas consolidados em vez de 39 arquivos; formato de guia de uso; refino em lotes, em conversas separadas. Template da Lib aprovado (2026-12-04). Temas 1 a 16 aprovados (2026-12-04). Lote 5 (tema 17, modelos e prompts) em revisão.
+Decisões do Victor (2026-12-04): 17 temas consolidados em vez de 39 arquivos; formato de guia de uso; refino em lotes, em conversas separadas. Template da Lib aprovado (2026-12-04). Temas 1 a 16 aprovados (2026-12-04). Tema 17, modelos e prompts aprovados (2026-12-04).
 
 ## Mapa dos temas
 
@@ -34,11 +34,11 @@ M1 a M6 são os módulos da formação: Área de Produto, Product Market Fit, Di
 | 14 | `especificacao-rollout-e-sunset.md` | working backwards, PRD, user stories, INVEST, DoD; pós-release e lançamento; sunset | M6 | feito (aprovado) |
 | 15 | `stakeholders-buy-in-negociacao.md` | RASCI e poder x interesse; cores, RACI e buy-in; negociação pelo método de Harvard | M5, M6 | feito (aprovado) |
 | 16 | `produto-e-engenharia.md` | delivery, estrutura de comunicação, DORA, pressões do time | M6 | feito (aprovado) |
-| 17 | `ia-em-produto.md` | protótipo com IA; produto com IA (recorte, POC, curadoria); backlog com IA (Logbit); RAG | M3, M4, M6 | feito (em revisão) |
+| 17 | `ia-em-produto.md` | protótipo com IA; produto com IA (recorte, POC, curadoria); backlog com IA (Logbit); RAG | M3, M4, M6 | feito (aprovado) |
 
 ## Modelos e prompts
 
-Modelos e prompts trazem só a estrutura que a fonte descreve; onde a fonte não detalha, o arquivo marca a lacuna. Todos em revisão.
+Modelos e prompts trazem só a estrutura que a fonte descreve; onde a fonte não detalha, o arquivo marca a lacuna. Aprovados (2026-12-04).
 
 **`modelos/`:** [one-pager de estratégia](modelos/one-pager-de-estrategia.md), [roadmap](modelos/roadmap.md), [planilha de OKR](modelos/planilha-de-okr.md), [matriz RASCI](modelos/matriz-rasci.md), [documento de teste A/B](modelos/documento-de-teste-ab.md), [ficha de métricas de iniciativa](modelos/ficha-de-metricas-de-iniciativa.md), [checklist de prontidão de demanda](modelos/checklist-de-prontidao-de-demanda.md), [press release e FAQ](modelos/press-release-e-faq.md), [user story com DoD](modelos/user-story-com-dod.md), [roteiro de sunset](modelos/roteiro-de-sunset.md), [mapa da negociação](modelos/mapa-da-negociacao.md), [matriz pressão x controle](modelos/matriz-pressao-x-controle.md).
 
@@ -52,4 +52,4 @@ Outros candidatos citados nos temas (matriz CSD, BMC em Markdown, planilha de RI
 2. Temas 1 a 4 (fundamentos: papel, ciclo de vida, cultura, métricas). Feito, aprovado.
 3. Temas 5 a 9 (negócio, discovery, UX, dados). Feito, aprovado.
 4. Temas 10, 11, 12, 14, 15 e 16 (estratégia, liderança e dia a dia). Feito, aprovado.
-5. Tema 17, modelos, prompts e fechamento: cruzar com `LACUNAS.md` e atualizar o plano de extração (passo 3 do roteiro). Feito, em revisão.
+5. Tema 17, modelos, prompts e fechamento: cruzar com `LACUNAS.md` e atualizar o plano de extração (passo 3 do roteiro). Feito, aprovado; revisão do Orquestrador pedida.

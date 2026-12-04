@@ -3,7 +3,7 @@ id: lib-gp-prompt-landing-de-validacao
 tipo: prompt
 disciplina: gestao-de-produto
 fontes: [pm3-fpm-m03-nota, pm3-fpm-m02-nota]
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 confidencialidade: amarelo
 ---

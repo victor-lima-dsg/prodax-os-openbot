@@ -3,7 +3,7 @@ id: lib-gp-modelo-matriz-pressao-x-controle
 tipo: modelo
 disciplina: gestao-de-produto
 fontes: [pm3-fpm-m06-nota]
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 confidencialidade: amarelo
 ---

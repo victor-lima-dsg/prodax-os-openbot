@@ -197,3 +197,9 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovação do tema 17, dos 12 modelos, dos 6 prompts e das mudanças em `LACUNAS.md` e no plano de extração; se quer baixar os materiais de apoio da plataforma enquanto houver acesso.
 - **Arquivos tocados:** ia-em-produto.md, modelos/ (12), prompts/ (6), nove temas (só a seção "Modelos e prompts"), 00_INDICE.md, LACUNAS.md, 00_PLANO_EXTRACAO.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** depois da revisão, passo 4 do roteiro (cases sugeridos pelo curso: lista consolidada para o Victor decidir) e decisão sobre as 25 ideias de melhoria.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor aprovou o lote 5 ("1. Ok"): tema 17, os 12 modelos e os 6 prompts passaram para aprovado, junto com as mudanças em `LACUNAS.md` e no plano de extração. Índice atualizado (17 temas, modelos e prompts aprovados).
+- **Decisões do Victor:** baixar os materiais de apoio da plataforma enquanto houver acesso ("2. Ok"); o Orquestrador revisa o passo 3 do roteiro, o cruzamento com `LACUNAS.md` e o plano de extração ("3. Orquestrador revisa").
+- **Arquivos tocados:** ia-em-produto.md, modelos/ (12), prompts/ (6), 00_INDICE.md, LOG.md, STATUS.md.
+- **Próximo passo:** revisão do Orquestrador; depois, o Curador baixa os materiais de apoio pelo Chrome; depois, passo 4 do roteiro e decisão das 25 ideias.
