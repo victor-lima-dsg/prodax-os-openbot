@@ -60,7 +60,8 @@ Antes de extrair um destes cursos, ler o tema da Lib indicado e extrair só o qu
 | Curso | Onda | Tema da Lib que já cobre parte |
 |---|---|---|
 | Formação Product Discovery | 1 | Temas 6 (fits, riscos e experimentos) e 7 (discovery) |
-| Formação Product Design; Técnicas de Pesquisa; UI Design | 1 | Tema 8 (UX, jornada e onboarding), lacuna registrada |
+| Formação Product Design; UI Design | 1 | Tema 8 (UX, jornada e onboarding), lacuna registrada |
+| Técnicas de Pesquisa | 1 | Temas 7 (pesquisa com usuário: CSD, entrevista, triangulação) e 8 |
 | Roadmap e Priorização | 1 | Temas 10 (estratégia, OKR e roadmap) e 13 (priorização) |
 | PRD: Técnicas para documentação de requisitos | 1 | Tema 14 (especificação, rollout e sunset) |
 | Go-to-market | 2 | Tema 14 (lançamento e rollout) |
@@ -72,6 +73,12 @@ Antes de extrair um destes cursos, ler o tema da Lib indicado e extrair só o qu
 | Tecnologia para Product Managers | 3 | Tema 16 (produto e engenharia) |
 | Formações AI Product Specialist e AI Product Builder; RAG para Produtos de IA | 3 | Tema 17 (IA em produto) |
 | Estratégia de portfólio | 3 | Tema 2 (ciclo de vida e matriz BCG) |
+| Storytelling para Negócios; Influência e Persuasão | 2 | Tema 15 (caminho da narrativa no buy-in), cobertura pequena |
+| Sistemas de Agentes de IA (Stack) | 1 | Tema 17 (RAG, multiagentes); n8n já veio da Stack (Vault) |
+
+Cursos da lista "Fora, por enquanto" que também se cruzam, se voltarem: cursos de liderança e Product Leadership (temas 3 e 11); Lovable (tema 17 e prompts de landing e protótipo).
+
+Pendente (briefing do item 0001): conferir na plataforma quais cursos rápidos são módulos desta formação e marcar aqui como "não extrair". O briefing fala em 7 cursos, mas nenhum arquivo os nomeia.
 
 ## Já extraído (Vault, migrar para cá na Fase 2)
 

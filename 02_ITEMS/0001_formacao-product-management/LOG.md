@@ -203,3 +203,12 @@ atualizado: 2026-12-03
 - **Decisões do Victor:** baixar os materiais de apoio da plataforma enquanto houver acesso ("2. Ok"); o Orquestrador revisa o passo 3 do roteiro, o cruzamento com `LACUNAS.md` e o plano de extração ("3. Orquestrador revisa").
 - **Arquivos tocados:** ia-em-produto.md, modelos/ (12), prompts/ (6), 00_INDICE.md, LOG.md, STATUS.md.
 - **Próximo passo:** revisão do Orquestrador; depois, o Curador baixa os materiais de apoio pelo Chrome; depois, passo 4 do roteiro e decisão das 25 ideias.
+
+### 2026-12-04 · Orquestrador · Claude
+- **Feito:** revisão do passo 3 do roteiro (cruzamento com `LACUNAS.md` e plano de extração), a pedido do Victor. Conferido contra o briefing e contra a "sobreposição provável" de cada nota de módulo. Ajustes no plano: Técnicas de Pesquisa passou a apontar para o tema 7 (pesquisa com usuário), além do 8; entraram Storytelling e Influência (tema 15, cobertura pequena) e Sistemas de Agentes de IA da Stack (tema 17); nota sobre cursos da lista "Fora, por enquanto" que se cruzam (liderança com os temas 3 e 11; Lovable com o tema 17). `LACUNAS.md` sem ajustes. Registro em `NOVIDADES.md` da Lib completa e das duas tabelas novas.
+- **Achado:** o escopo do briefing pede "conferir os 7 cursos rápidos que parecem ser módulos desta formação e marcar no plano de extração", e isso não foi feito. Nenhum arquivo nomeia os 7. Ficou como pendência no plano; a conferência pede comparar ementas na plataforma.
+- **Critério de sucesso do briefing:** notas dos 6 módulos e Lib sem duplicação, ok; lacuna da Formação PM fechada no `LACUNAS.md`, ok; lista de cases avaliada, falta (passo 4).
+- **Recomendação:** juntar na mesma sessão do Curador pelo Chrome o download dos materiais de apoio e a conferência dos cursos rápidos, enquanto houver acesso à plataforma.
+- **Decisões pendentes do Victor:** aprovar os ajustes no plano; dizer se lembra quais são os 7 cursos rápidos (senão o Curador levanta na plataforma).
+- **Arquivos tocados:** 00_PLANO_EXTRACAO.md, NOVIDADES.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** sessão do Curador pelo Chrome (materiais de apoio e cursos rápidos); depois, passo 4 do roteiro e decisão das 25 ideias.

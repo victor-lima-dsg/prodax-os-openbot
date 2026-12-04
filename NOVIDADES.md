@@ -39,3 +39,5 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 
 - Template de nota da Lib aprovado: `90_SYSTEM/templates/lib.md` (guia de uso: em uma frase, quando usar, como usar, exemplos, armadilhas, onde entra no OS, modelos e prompts, fontes).
 - Lib de gestão de produto estruturada em 17 temas consolidados, com índice em `01_LEARN/03_lib/gestao-de-produto/00_INDICE.md`. Cursos novos completam esses arquivos; não criam outros sobre o mesmo assunto.
+- Lib de gestão de produto completa para a primeira fonte (Formação Product Management): 17 temas, `modelos/` e `prompts/` dentro da pasta da disciplina, todos aprovados. Modelos e prompts trazem só a estrutura que a fonte descreve e marcam a lacuna onde ela não detalha.
+- Plano de extração ganhou a tabela "Sobreposição com a Formação Product Management": antes de extrair um curso da lista, ler o tema indicado e extrair só o que completa. `LACUNAS.md` ganhou a tabela de lacunas de fonte (temas de um só módulo ou citados sem detalhe).
