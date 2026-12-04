@@ -48,3 +48,4 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - PRD ganhou a linha de oportunidades escolhida e descartadas, métricas em quatro linhas (sucesso, restrição, explicativas, pós-rollout) e a tabela dos quatro riscos. O Gate 1 cobra os riscos e o checklist de prontidão da Lib.
 - Gate 3 pede o documento de experimento (modelo de teste A/B da Lib) antes de rodar, com linha de aceite e nível de sacrifício. O gate de qualidade e segurança pede explicabilidade e custo por interação quando houver IA.
 - Curador: pesquisa de mercado pede fontes e opiniões divergentes; análise de dados termina com a decisão proposta.
+- Item 0001 (Formação Product Management, piloto 1) encerrado: primeiro curso completo do Learn até a Lib, com as melhorias de processo aplicadas no OS.
