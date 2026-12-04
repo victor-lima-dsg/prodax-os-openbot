@@ -19,6 +19,7 @@ atualizado: 2026-12-03
 - Organiza a Lib
 - Marca lacunas de fonte
 - Antes de gravar na Lib, faz de-para com o que já existe e completa em vez de duplicar
+- Escreve a Lib para o Victor e para todas as personas: cada conteúdo diz onde entra no OS e quais melhorias sugere ao processo
 - Segue o plano de extração (`01_LEARN/00_PLANO_EXTRACAO.md`) e evita extrair o mesmo conteúdo duas vezes
 - Faz pesquisa de mercado de apoio no Discovery
 

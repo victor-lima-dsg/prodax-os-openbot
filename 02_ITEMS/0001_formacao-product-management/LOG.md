@@ -42,3 +42,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** formato da nota; refino na Lib agora ou no fim da formação; o diagnóstico dos 4 princípios como produto N1.
 - **Arquivos tocados:** 01_ingest (29 arquivos), .gitignore, LOG.md, STATUS.md.
 - **Próximo passo:** validação do formato.
+
+### 2026-12-03 · Orquestrador · Claude
+- **Feito:** o Victor aprovou o formato da nota do módulo 1 ("ok geral"), o refino na Lib no fim da formação e a ideia do diagnóstico de maturidade (guardada no INBOX). Também pediu que o conteúdo sirva a ele e a todas as personas, com ideias de melhoria para o OS. Roteiro curso-novo v2.2 e Curador atualizados.
+- **Falta:** módulos 2 a 6; conferir os 7 cursos rápidos que parecem módulos; refino em `03_lib/gestao-de-produto/`; fechar a lacuna e atualizar o plano de extração.
+- **Decisões pendentes do Victor:** nenhuma.
+- **Arquivos tocados:** curso-novo.md, curador.md, nota do módulo 1, INBOX, LOG.md, STATUS.md.
+- **Próximo passo:** extrair o módulo 2 (Product Market Fit, `/course/mod2-cpm-productmarketfit`) com o mesmo método: ler as seções do módulo por `fetch`, pegar o `.formattedText` de cada aula, baixar o JSON, gerar os .md e a nota.

@@ -1,7 +1,7 @@
 ---
 id: pm3-fpm-m01-nota
 tipo: nota-modulo
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-03
 curso: Formação Product Management
 plataforma: PM3
@@ -143,7 +143,7 @@ O módulo não propõe entregável de portfólio. Sugere exercícios:
 | Avaliar a maturidade nos 4 princípios | Diagnóstico de cultura de produto | Médio; vira ferramenta de diagnóstico da consultoria | Alto | Médio |
 | Mapeamento de dependências e canvas do time | Planilha e canvas | Baixo | Baixo | Baixo |
 
-Sugestão do Curador: o diagnóstico dos quatro princípios tem potencial de virar um produto N1 da Prodax (diagnóstico de maturidade de produto). Fica para o Victor decidir.
+Sugestão do Curador: o diagnóstico dos quatro princípios tem potencial de virar um produto N1 da Prodax (diagnóstico de maturidade de produto). O Victor aprovou guardar como ideia: `00_INBOX/2026-12-03_ideia-diagnostico-maturidade-produto.md`.
 
 ## Materiais de apoio citados
 PDFs de slides de cada instrutor, template de mapeamento de dependências, exemplo da estrutura do Grupo Boticário. Livros: *Inspired* e *Transformed* (Marty Cagan), *Team Topologies*, *How Google Works*, os quatro livros do Joca. Não foram baixados.
