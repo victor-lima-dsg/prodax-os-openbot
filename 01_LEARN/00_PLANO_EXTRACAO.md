@@ -78,7 +78,21 @@ Antes de extrair um destes cursos, ler o tema da Lib indicado e extrair só o qu
 
 Cursos da lista "Fora, por enquanto" que também se cruzam, se voltarem: cursos de liderança e Product Leadership (temas 3 e 11); Lovable (tema 17 e prompts de landing e protótipo).
 
-Pendente (briefing do item 0001): conferir na plataforma quais cursos rápidos são módulos desta formação e marcar aqui como "não extrair". O briefing fala em 7 cursos, mas nenhum arquivo os nomeia.
+### Cursos rápidos que vêm da Formação PM (conferido em 2026-12-04, em revisão)
+
+Na página de Cursos Rápidos da PM3, 7 cursos estão na trilha "Formação de Product Management" (são os 7 do briefing). Comparação aula a aula com as 189 aulas extraídas:
+
+| Curso rápido | Aulas iguais à formação | Marcação proposta | O que tem de novo |
+|---|---|---|---|
+| A área de Produto e seu papel no negócio | Todas (é o módulo 1 inteiro, mais um quiz) | Não extrair | Nada |
+| Boas práticas do dia a dia (BB Journey) | 23 de 23 (roadmap do M5; ágil, ágil no dia a dia e negociação do M6) | Não extrair | Nada |
+| Fundamentos de produto e formato de equipes (BB Journey) | 7 de 13 (times de produto do M1) | Extrair só a seção nova | Seção "Fundamentos de estratégia de produto" (6 aulas, com case Unico); conferir sobreposição com o tema 10 |
+| Pesquisa e Inteligência de mercado (BB Journey) | 4 de 9 (pesquisa de mercado do M2) | Extrair só a seção nova | Seção "Inteligência de mercado: overview" (5 aulas) |
+| Métricas de produto (BB Journey) | 5 de 13 (métricas do M4) | Extrair só a seção nova | Seções de OKR (8 aulas); provável sobreposição com "Gestão de resultados com OKR" |
+| Estratégia e finanças (BB Journey) | 3 de 18 (estratégia e visão do M5) | Extrair só as seções novas | Diferenciação e Strategy Canvas, comunicar a estratégia, finanças para líderes de produto (P&L) |
+| Experimentação e análise de dados (BB Journey) | 0 de 10 | Não repete a formação | Vieses em análises, estatística, significância e funil; parece juntar "Identificando vieses e armadilhas em análises" e "Métodos de análise de dados" (lista "Fora, por enquanto") |
+
+Nenhum dos 5 com conteúdo novo entra numa onda agora; a marcação vale quando o assunto entrar.
 
 ## Já extraído (Vault, migrar para cá na Fase 2)
 
