@@ -30,3 +30,11 @@ Diário de bordo. Uma entrada por sessão, a mais recente no fim. É a matéria-
 - **Decisões pendentes do Victor:** nenhuma agora.
 - **Arquivos tocados:** 00_briefing/briefing.md, ITEM.md, LOG.md, STATUS.md, 90_SYSTEM/protocol/registro-sessoes.md.
 - **Próximo passo:** BMC e canvas de proposta de valor da oferta principal, com o Estrategista (ChatGPT). Na mesma sessão, o Victor pediu regras novas de handoff e motor, aplicadas no protocolo (ver NOVIDADES).
+
+
+### 2026-12-04 · Estrategista · Codex
+- **Feito:** BMC e canvas de proposta de valor registrados em [01_discovery](01_discovery/), em revisão. Dois modelos reutilizáveis propostos para revisão do Curador.
+- **Falta:** aprovação dos canvases pelo Victor, conferência dos modelos pelo Curador, roteiro e planilha, revisão e Gate 1.
+- **Decisões pendentes do Victor:** revisão dos canvases. Meta e prazo do KR após a primeira referência.
+- **Arquivos tocados:** 01_discovery/bmc-prodax.md, 01_discovery/canvas-proposta-de-valor-prodax.md, LOG.md, STATUS.md.
+- **Próximo passo:** após aprovação dos canvases, roteiro e planilha com o Estrategista (ChatGPT). Conferência dos modelos com o Curador (Gemini).
