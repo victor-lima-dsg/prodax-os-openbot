@@ -133,3 +133,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma agora.
 - **Arquivos tocados:** 05_Modulo_05_estrategia-e-lideranca.md, 06_Modulo_06_dia-a-dia-de-produto.md, LOG.md, STATUS.md.
 - **Próximo passo:** refino da Formação Product Management na Lib (`03_lib/gestao-de-produto/`), seguindo as propostas das notas dos módulos 1 a 6.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** início do refino na Lib (passo 2 do roteiro curso-novo). Template de nota da Lib em `90_SYSTEM/templates/lib.md` (guia de uso: em uma frase, quando usar, como usar, exemplos, armadilhas, onde entra no OS, modelos e prompts, fontes). Índice em `01_LEARN/03_lib/gestao-de-produto/00_INDICE.md` com o mapa dos 17 temas, fontes por tema e lotes. Primeiro tema escrito como modelo: `priorizacao.md` (fontes: módulos 1, 3, 5 e 6), status em-revisao.
+- **Decisões do Victor:** 17 temas consolidados em vez dos 39 propostos nas notas; formato de guia de uso; nesta conversa só a estrutura e um tema modelo, o resto em lotes nas próximas conversas.
+- **Falta:** o Victor aprovar o template e o tema modelo; depois, lotes 2 a 5 do índice (temas 1 a 4; 5 a 9; 10, 11, 12, 14, 15 e 16; 17, modelos, prompts e cruzamento com LACUNAS e plano de extração).
+- **Decisões pendentes do Victor:** aprovação do template e de `priorizacao.md`.
+- **Arquivos tocados:** 90_SYSTEM/templates/lib.md, 01_LEARN/03_lib/gestao-de-produto/00_INDICE.md, 01_LEARN/03_lib/gestao-de-produto/priorizacao.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** depois da aprovação, lote 2 do refino (temas 1 a 4: papel do PM, produto e ciclo de vida, cultura, métricas).

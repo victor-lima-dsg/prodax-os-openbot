@@ -18,3 +18,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Curador | Claude | 0001 | Mapeou o módulo 5 (3 seções, 13 aulas); Chrome desconectou antes do download, extração fica para a próxima conversa |
 | 2026-12-04 | Curador | Claude | 0001 | Extraiu o módulo 5 (13 transcrições) e escreveu a nota (em revisão); 5 ideias de melhoria novas |
 | 2026-12-04 | Curador | Claude | 0001 | Extraiu o módulo 6 (57 transcrições) e escreveu a nota (em revisão); 5 ideias de melhoria novas (21 a 25) |
+| 2026-12-04 | Curador | Claude | 0001 | Notas 5 e 6 aprovadas; refino na Lib iniciado: template, índice de 17 temas e tema modelo (priorização) |
