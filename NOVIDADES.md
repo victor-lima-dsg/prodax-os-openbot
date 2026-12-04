@@ -26,3 +26,4 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Playbook de briefing v1.0 em `90_SYSTEM/playbooks/briefing.md`: quatro perguntas de entrada (serviço, situação, escopo, contexto), consulta à Lib, roteiro do serviço, item filho, crítica.
 - Catálogo fechado em `90_SYSTEM/playbooks/catalogo.md`; fora dele, abre um chamado (`90_SYSTEM/templates/chamado.md`).
 - Roteiros dos pilotos: curso novo, site e vídeo. Lacunas do cérebro em `01_LEARN/03_lib/LACUNAS.md`.
+- Kit SDD trazido do Vault para `90_SYSTEM/kit-sdd/`, ajustado para a oficina do Prodax OS: molde de todo repo de código (`/criar-prd`, `/gerar-tasks`, `/desenvolvimento`, rules, skill de front-end).
