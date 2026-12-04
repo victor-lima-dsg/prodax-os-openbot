@@ -167,3 +167,9 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovação dos temas 5 a 9.
 - **Arquivos tocados:** os cinco temas novos, 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** lote 4 do refino (temas 10, 11, 12, 14, 15 e 16: estratégia, liderança, agilidade, especificação, stakeholders e engenharia).
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor aprovou os temas 5 a 9 ("aprovar as notas"); status passou para aprovado e o índice foi atualizado (temas 1 a 9 e 13 aprovados).
+- **Decisões pendentes do Victor:** nenhuma.
+- **Arquivos tocados:** os cinco temas do lote 3, 00_INDICE.md, LOG.md, STATUS.md.
+- **Próximo passo:** lote 4 do refino (temas 10, 11, 12, 14, 15 e 16), em conversa nova; ler só as notas dos módulos 5 e 6.
