@@ -41,3 +41,6 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Lib de gestão de produto estruturada em 17 temas consolidados, com índice em `01_LEARN/03_lib/gestao-de-produto/00_INDICE.md`. Cursos novos completam esses arquivos; não criam outros sobre o mesmo assunto.
 - Lib de gestão de produto completa para a primeira fonte (Formação Product Management): 17 temas, `modelos/` e `prompts/` dentro da pasta da disciplina, todos aprovados. Modelos e prompts trazem só a estrutura que a fonte descreve e marcam a lacuna onde ela não detalha.
 - Plano de extração ganhou a tabela "Sobreposição com a Formação Product Management": antes de extrair um curso da lista, ler o tema indicado e extrair só o que completa. `LACUNAS.md` ganhou a tabela de lacunas de fonte (temas de um só módulo ou citados sem detalhe).
+- Materiais de apoio de curso (slides, templates, planilhas) ficam em `01_ingest/<curso>/_bruto/materiais/`, fora do Git, com índice `MATERIAIS.md` no Git. Antes de dizer que um template não existe, procurar também os links embutidos nos PDFs.
+- Cursos rápidos da PM3 que vêm da Formação PM marcados no plano de extração (2 não extrair, 4 só seções novas). Seis modelos da Lib completados com os materiais.
+- Primeiros itens vindos de case de curso: 0002 a 0009, na etapa entrada, aguardando briefing (Gate 0) com o Estrategista.

@@ -250,3 +250,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** as 25 ideias; a ordem dos briefings dos itens novos.
 - **Arquivos tocados:** cases-sugeridos.md, oito pastas novas em `02_ITEMS/`, ideia do INBOX, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** decisão das 25 ideias de melhoria (sessão do Orquestrador); briefings dos itens novos, um por conversa, com o Estrategista.
+
+### 2026-12-04 · Curador · Claude (encerramento da sessão)
+- **Feito na sessão:** cursos rápidos conferidos e aprovados; 50 materiais de apoio baixados e indexados; seis modelos completados e aprovados; passo 4 do roteiro feito e decidido (itens 0002 a 0009; SalaryNow descartado).
+- **Falta:** decisão das 25 ideias de melhoria (listadas nas seções "Ideias de melhoria para o OS" das notas de módulo); encerrar o item na etapa Portfólio e Lib.
+- **Decisões pendentes do Victor:** as 25 ideias; ordem dos briefings dos itens 0002 a 0009.
+- **Arquivos tocados:** ver as entradas anteriores desta data; NOVIDADES.md.
+- **Próximo passo:** sessão do Orquestrador para as 25 ideias.
