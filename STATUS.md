@@ -11,7 +11,7 @@ atualizado: 2026-12-04
 |---|---|---|---|---|
 | Fase 1: montar o Prodax OS | Em andamento | Orquestrador | Padrão multi-CLI e skills universais aplicados; avançar itens 0002 a 0009 (Orquestrador (Gemini)) | 2026-12-04 |
 | 0001 Formação Product Management (piloto 1) | Portfólio e Lib (entregue) | Orquestrador | Nenhuma: item encerrado | 2026-12-04 |
-| 0002 BMC e proposta de valor da Prodax | Discovery (N1) | Estrategista | Victor revisa o BMC e o canvas. Com aprovação, roteiro e planilha com o Estrategista (Codex). Modelos propostos em revisão com o Curador (Gemini CLI) | 2026-12-04 |
+| 0002 BMC e proposta de valor da Prodax | Discovery (N1) | Estrategista | Modelos da Lib aprovados; Victor revisa o BMC e o canvas em 01_discovery. Com aprovação, roteiro e planilha com o Estrategista (Codex) | 2026-12-04 |
 | 0003 VitaoStore como laboratório de gestão de produto | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |
 | 0004 Roadmap do Prodax OS por temas | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |
 | 0005 Diagnóstico de maturidade de produto | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |

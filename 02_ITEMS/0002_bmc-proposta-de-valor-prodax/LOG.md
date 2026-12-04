@@ -38,3 +38,10 @@ Diário de bordo. Uma entrada por sessão, a mais recente no fim. É a matéria-
 - **Decisões pendentes do Victor:** revisão dos canvases. Meta e prazo do KR após a primeira referência.
 - **Arquivos tocados:** 01_discovery/bmc-prodax.md, 01_discovery/canvas-proposta-de-valor-prodax.md, LOG.md, STATUS.md.
 - **Próximo passo:** após aprovação dos canvases, roteiro e planilha com o Estrategista (ChatGPT). Conferência dos modelos com o Curador (Gemini).
+
+### 2026-12-04 · Orquestrador · Gemini
+- **Feito:** criação dos dois modelos reutilizáveis da Lib delegada ao Curador (Claude Code, motor alternativo autorizado pelo Victor após `503 UNAVAILABLE` no Gemini CLI). Modelos `01_LEARN/03_lib/gestao-de-produto/modelos/bmc.md` e `canvas-proposta-de-valor.md` validados, aprovados pelo Victor e indexados em `00_INDICE.md` e `modelos-de-negocio-e-mercado.md`.
+- **Falta:** revisão dos canvases em `01_discovery/` pelo Victor, roteiro e planilha com o Estrategista (Codex), revisão final e Gate 1.
+- **Decisões pendentes do Victor:** aprovação de `01_discovery/bmc-prodax.md` e `01_discovery/canvas-proposta-de-valor-prodax.md`. Meta e prazo do KR após a primeira referência.
+- **Arquivos tocados:** `01_LEARN/03_lib/gestao-de-produto/modelos/bmc.md`, `01_LEARN/03_lib/gestao-de-produto/modelos/canvas-proposta-de-valor.md`, `01_LEARN/03_lib/gestao-de-produto/00_INDICE.md`, `01_LEARN/03_lib/gestao-de-produto/modelos-de-negocio-e-mercado.md`, `LOG.md`, `STATUS.md`.
+- **Próximo passo:** Victor revisa o BMC e o canvas em `01_discovery/`; com aprovação, roteiro e planilha com o Estrategista (Codex).

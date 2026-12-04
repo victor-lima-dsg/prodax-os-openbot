@@ -2,7 +2,7 @@
 id: lib-gp-indice
 tipo: indice
 disciplina: gestao-de-produto
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 ---
 
@@ -40,11 +40,11 @@ M1 a M6 são os módulos da formação: Área de Produto, Product Market Fit, Di
 
 Modelos e prompts trazem só a estrutura que a fonte descreve; onde a fonte não detalha, o arquivo marca a lacuna. Aprovados (2026-12-04). Seis modelos completados com os materiais de apoio baixados, aprovados (2026-12-04): documento de teste A/B, press release e FAQ, roadmap, matriz pressão x controle, checklist de prontidão de demanda, user story com DoD.
 
-**`modelos/`:** [one-pager de estratégia](modelos/one-pager-de-estrategia.md), [roadmap](modelos/roadmap.md), [planilha de OKR](modelos/planilha-de-okr.md), [matriz RASCI](modelos/matriz-rasci.md), [documento de teste A/B](modelos/documento-de-teste-ab.md), [ficha de métricas de iniciativa](modelos/ficha-de-metricas-de-iniciativa.md), [checklist de prontidão de demanda](modelos/checklist-de-prontidao-de-demanda.md), [press release e FAQ](modelos/press-release-e-faq.md), [user story com DoD](modelos/user-story-com-dod.md), [roteiro de sunset](modelos/roteiro-de-sunset.md), [mapa da negociação](modelos/mapa-da-negociacao.md), [matriz pressão x controle](modelos/matriz-pressao-x-controle.md).
+**`modelos/`:** [one-pager de estratégia](modelos/one-pager-de-estrategia.md), [roadmap](modelos/roadmap.md), [planilha de OKR](modelos/planilha-de-okr.md), [matriz RASCI](modelos/matriz-rasci.md), [documento de teste A/B](modelos/documento-de-teste-ab.md), [ficha de métricas de iniciativa](modelos/ficha-de-metricas-de-iniciativa.md), [checklist de prontidão de demanda](modelos/checklist-de-prontidao-de-demanda.md), [press release e FAQ](modelos/press-release-e-faq.md), [user story com DoD](modelos/user-story-com-dod.md), [roteiro de sunset](modelos/roteiro-de-sunset.md), [mapa da negociação](modelos/mapa-da-negociacao.md), [matriz pressão x controle](modelos/matriz-pressao-x-controle.md), [Business Model Canvas (BMC)](modelos/bmc.md), [canvas de proposta de valor](modelos/canvas-proposta-de-valor.md).
 
 **`prompts/`:** [pesquisa de mercado](prompts/pesquisa-de-mercado.md), [agente gerador de BMC](prompts/agente-gerador-de-bmc.md), [Deep Research de empresa](prompts/deep-research-de-empresa.md), [HMW com IA](prompts/hmw-com-ia.md), [landing de validação](prompts/landing-de-validacao.md), [protótipo com dados sintéticos](prompts/prototipo-com-dados-sinteticos.md).
 
-Outros candidatos citados nos temas (matriz CSD, BMC em Markdown, planilha de RICE, mapa de hipóteses e outros) ficam listados na seção "Modelos e prompts" de cada tema, para criar quando um item precisar.
+Outros candidatos citados nos temas (matriz CSD, Lean Canvas em Markdown, planilha de RICE, mapa de hipóteses e outros) ficam listados na seção "Modelos e prompts" de cada tema, para criar quando um item precisar.
 
 ## Lotes sugeridos
 
