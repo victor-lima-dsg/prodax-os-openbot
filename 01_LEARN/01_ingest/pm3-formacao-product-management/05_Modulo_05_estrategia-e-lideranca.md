@@ -140,6 +140,8 @@ flowchart LR
 | Princípios e valores de liderança | Referência para o serviço de mentoria e para a forma como o Victor conduz os agentes |
 
 ## Ideias de melhoria para o OS (sugestões para o Victor decidir)
+
+> **Decisão do Victor (2026-12-04):** ideias 16 a 20: 16 aplicada (briefing); 17 vai para o item 0006; 18 aplicada no Gate 0; 19 já atendida (modelo de roadmap na Lib e item 0004); 20 aplicada (briefing de cliente). Registro no LOG do item 0001.
 1. **Bloco "diagnóstico, ponto de vista e plano" no template de PRD ou de briefing**, antes das funcionalidades. Conversa com o formato de hipótese (ideia 2) e com a pergunta de problema por trás (ideia 6).
 2. **Roteiro de conversa com stakeholder (top 3 métricas, desafios e ideias) como playbook do Estrategista**, para kickoff de cliente. Pode fundir com o roteiro de entrevista com CSD (ideia 10).
 3. **Pergunta "isso move qual resultado ou KR?" no Gate 0**, para o Orquestrador filtrar itens novos. Conversa com a north star no Gate 0 (ideia 5).

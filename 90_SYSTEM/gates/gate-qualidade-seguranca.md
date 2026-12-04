@@ -2,7 +2,7 @@
 id: gate-qualidade-seguranca
 tipo: gate
 status: aprovado
-atualizado: 2026-12-03
+atualizado: 2026-12-04
 ---
 
 # Gate de qualidade e segurança
@@ -12,6 +12,7 @@ atualizado: 2026-12-03
 - **Checklist:**
   - [ ] Relatório de QA: testes passando, critérios de aceite ok, tela confere com o Figma
   - [ ] Relatório de segurança: nenhum segredo no repo, dependências sem vulnerabilidade crítica, dados pessoais tratados (LGPD)
+  - [ ] Se o produto tiver IA: explicabilidade (o usuário entende de onde vem a resposta) e custo por interação estimado
   - [ ] Checklist de go-live (deploy, variáveis de ambiente, rollback)
 - **Regra:** vulnerabilidade crítica bloqueia. Não existe "aprovado com ressalva" em segurança.
 - **Perguntas ao Victor:** autoriza publicar?

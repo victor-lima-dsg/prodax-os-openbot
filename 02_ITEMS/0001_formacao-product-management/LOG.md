@@ -257,3 +257,8 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** as 25 ideias; ordem dos briefings dos itens 0002 a 0009.
 - **Arquivos tocados:** ver as entradas anteriores desta data; NOVIDADES.md.
 - **Próximo passo:** sessão do Orquestrador para as 25 ideias.
+
+### 2026-12-04 · Orquestrador · Claude
+- **Feito:** as 25 ideias de melhoria das notas de módulo agrupadas em 9 pacotes, com de-para contra templates, gates e Lib. O Victor aprovou todas as recomendações ("Ok geral"). Aplicado: (A) briefing com problema por trás da ideia, diagnóstico, ponto de vista e hipótese (ideias 2, 6, 16); (B) Gate 0 e briefing com resultado ou KR e north star, complexidade e incerteza, recorte de IA (5, 13, 18, 23); (C) bloco "Pessoas do cliente" no briefing: RASCI, curadoria, buy-in (13, 20, 24); (D) PRD com oportunidade escolhida e descartadas, métricas em quatro linhas e tabela dos quatro riscos, cobrados no Gate 1 (1, 7, 11); (E) Gate 3 pede documento de experimento pelo modelo de teste A/B da Lib, sem template novo (3, 8, 12); (F) sem playbooks novos: 9 vai para o item 0009, 10 e 17 para o 0006, 4 vira regra do Curador; (G) explicabilidade e custo por interação no gate de qualidade e segurança (14) e checklist de prontidão da Lib no Gate 1 (22); (H) regra de análise do Curador (15); 21 adiada; (I) 19 e 25 já atendidas pela Lib e pelos itens 0004 e 0007.
+- **Arquivos tocados:** templates/briefing.md, templates/prd.md, gates 0, 1, 3 e qualidade e segurança, personas/curador.md, ITEM.md de 0006 e 0009, seis notas de módulo (linha de decisão), NOVIDADES.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** encerrar o item 0001 na etapa Portfólio e Lib, com o ok do Victor; depois, a ordem dos briefings dos itens 0002 a 0009.

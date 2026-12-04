@@ -185,6 +185,8 @@ flowchart LR
 | Comunicação com a engenharia e DORA | Handoff de design para a Oficina; métricas de entrega dos repos |
 
 ## Ideias de melhoria para o OS (sugestões para o Victor decidir)
+
+> **Decisão do Victor (2026-12-04):** ideias 21 a 25: 21 adiada (sem problema de capacidade para medir ainda); 22 aplicada no Gate 1 com o modelo da Lib; 23 aplicada (briefing e Gate 0); 24 aplicada (briefing de cliente); 25 já atendida (item 0007). Registro no LOG do item 0001.
 21. **Tipo de trabalho no frontmatter do item ou da task** (funcionalidade, defeito, risco, dívida), para o STATUS mostrar onde vai a capacidade.
 22. **Checklist de prontidão do item** (inspirado no health check da Logbit e no INVEST), conferido pelo QA ou pelo Orquestrador antes de um item sair do Discovery. Conversa com a linha de aceite da POC (ideia 8).
 23. **Pergunta de complexidade e incerteza no Gate 0**, para quebrar itens grandes antes de abrir. Soma com o recorte do recorte (ideia 13).

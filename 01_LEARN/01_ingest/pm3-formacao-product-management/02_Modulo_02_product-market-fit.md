@@ -192,6 +192,8 @@ Case fictício da SalaryNow (antecipação salarial como benefício corporativo)
 | Over analysis e pareto | Critério para gate leve, junto com ritmo x qualidade do módulo 1 |
 
 ## Ideias de melhoria para o OS (sugestões para o Victor decidir)
+
+> **Decisão do Victor (2026-12-04):** ideias 1 a 5: 1 e 3 aplicadas (PRD e Gate 3); 2 aplicada (briefing); 4 virou regra do Curador; 5 aplicada no Gate 0. Registro no LOG do item 0001.
 1. **Bloco "4 riscos" no template de PRD**: para cada risco, a pergunta norteadora, a evidência e o status. O Gate 1 passaria a conferir esse bloco.
 2. **Formato padrão de hipótese no template de briefing**: "Acreditamos que [público] tem [problema] porque [causa]. Vamos saber que é verdade quando [sinal]."
 3. **Checklist de experimento em seis passos dentro do template de tasks ou da etapa POC**, em vez de criar template novo (regra 10).

@@ -153,6 +153,8 @@ Lista comentada por uso: gestão e síntese (Notion AI, Coda, ClickUp, Linear), 
 | Ferramentas de IA para discovery | Consulta do Curador; conferir com o que o OS já usa antes de adotar algo novo |
 
 ## Ideias de melhoria para o OS (sugestões para o Victor decidir)
+
+> **Decisão do Victor (2026-12-04):** ideias 6 a 10: 6 aplicada (briefing); 7 virou uma linha no PRD; 8 aplicada no Gate 3; 9 vai para o item 0009; 10 vai para o item 0006. Registro no LOG do item 0001.
 1. **Pergunta "qual problema ou oportunidade está por trás?" no template de briefing**, separando ideia de problema logo no Gate 0. Conversa com a ideia 2 do módulo 2 (formato de hipótese); talvez virem uma mudança só.
 2. **Árvore de oportunidades no template de PRD**, com a meta no topo, o galho escolhido e os galhos cortados com o motivo.
 3. **Linha de aceite e nível de sacrifício esperado no checklist de experimento da etapa POC** (soma com a ideia 3 do módulo 2).

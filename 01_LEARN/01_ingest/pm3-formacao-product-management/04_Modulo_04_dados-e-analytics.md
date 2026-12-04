@@ -163,6 +163,8 @@ Continua a parte 1 (módulo 2): aprofundar a frente escolhida e planejar a valid
 | Ferramentas de analytics | Consulta do Curador; conferir com o que o OS já usa antes de adotar algo novo |
 
 ## Ideias de melhoria para o OS (sugestões para o Victor decidir)
+
+> **Decisão do Victor (2026-12-04):** ideias 11 a 15: 11 aplicada (PRD); 12 atendida pelo modelo de teste A/B da Lib, cobrado no Gate 3; 13 aplicada (briefing e Gate 0); 14 aplicada no gate de qualidade e segurança; 15 virou regra do Curador. Registro no LOG do item 0001.
 1. **Bloco de métricas no template de PRD** com quatro linhas: sucesso, restrição (guardrail), explicativas e acompanhamento pós-rollout. Conversa com o "4 riscos" (ideia 1 do módulo 2) e com a árvore de oportunidades (ideia 2 do módulo 3).
 2. **Template de documento de experimento** (objetivo, hipótese com critério e causa, métricas, variações, amostra e duração, resultado, recomendação), servindo tanto a teste A/B quanto a POC. Pode fundir com o checklist de experimento (ideias 3 dos módulos 2 e 3) num artefato só.
 3. **Pergunta de "recorte do recorte" e indicador no Gate 0 de itens com IA**, mais uma linha no briefing sobre quem do cliente faz a curadoria.

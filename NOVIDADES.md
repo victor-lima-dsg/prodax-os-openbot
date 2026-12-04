@@ -44,3 +44,7 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - Materiais de apoio de curso (slides, templates, planilhas) ficam em `01_ingest/<curso>/_bruto/materiais/`, fora do Git, com índice `MATERIAIS.md` no Git. Antes de dizer que um template não existe, procurar também os links embutidos nos PDFs.
 - Cursos rápidos da PM3 que vêm da Formação PM marcados no plano de extração (2 não extrair, 4 só seções novas). Seis modelos da Lib completados com os materiais.
 - Primeiros itens vindos de case de curso: 0002 a 0009, na etapa entrada, aguardando briefing (Gate 0) com o Estrategista.
+- Briefing ganhou problema por trás da ideia, diagnóstico, ponto de vista e hipótese; resultado ou KR que o item move; recorte de IA; bloco "Pessoas do cliente" (RASCI, curadoria, buy-in). O Gate 0 cobra tudo isso e pergunta sobre complexidade e incerteza.
+- PRD ganhou a linha de oportunidades escolhida e descartadas, métricas em quatro linhas (sucesso, restrição, explicativas, pós-rollout) e a tabela dos quatro riscos. O Gate 1 cobra os riscos e o checklist de prontidão da Lib.
+- Gate 3 pede o documento de experimento (modelo de teste A/B da Lib) antes de rodar, com linha de aceite e nível de sacrifício. O gate de qualidade e segurança pede explicabilidade e custo por interação quando houver IA.
+- Curador: pesquisa de mercado pede fontes e opiniões divergentes; análise de dados termina com a decisão proposta.
