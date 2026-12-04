@@ -235,3 +235,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** aprovar os seis modelos; dizer se cria agora os modelos de PRD curto e mapa de hipóteses ou espera um item precisar.
 - **Arquivos tocados:** seis modelos em `modelos/`, 00_INDICE.md, LACUNAS.md, MATERIAIS.md, 00_PLANO_EXTRACAO.md, LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** depois da revisão, passo 4 do roteiro (lista consolidada de cases sugeridos pelo curso) e decisão das 25 ideias.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** o Victor aprovou os seis modelos ("aprovado os 6 modelos, pode prosseguir"); status e índice atualizados. Sem decisão sobre os modelos de PRD curto e mapa de hipóteses: vale a regra do índice (criar quando um item precisar). Passo 4 do roteiro: lista consolidada dos cases sugeridos pelo curso em `cases-sugeridos.md` (19 sugestões dos seis módulos em seis grupos: ativos da Prodax, VitaoStore em fases, Prodax OS como case, validação de ideias, desafio SalaryNow, exercícios que não viram item).
+- **Achados:** o PDF do desafio diz que a entrega é única (as três partes num PDF, enviado no módulo final) e pede atenção ao período de acesso; o briefing da parte 3 não está nos materiais. Fazer o desafio contraria o não-objetivo "avaliação ou certificação" do briefing do item.
+- **Recomendação do Curador:** começar por BMC e proposta de valor da Prodax, VitaoStore fase a (one-pager e árvore de métricas) ou roadmap do Prodax OS; SalaryNow só se o Victor quiser o certificado, decidindo logo.
+- **Decisões pendentes do Victor:** quais cases viram item novo no Gate 0; se faz o SalaryNow.
+- **Arquivos tocados:** cases-sugeridos.md (novo), seis modelos (status), 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** decisão do Victor sobre os cases; depois, decisão das 25 ideias de melhoria e encerramento do item 0001.

@@ -3,7 +3,7 @@ id: lib-gp-modelo-roadmap
 tipo: modelo
 disciplina: gestao-de-produto
 fontes: [pm3-fpm-m05-nota]
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-04
 confidencialidade: amarelo
 ---
