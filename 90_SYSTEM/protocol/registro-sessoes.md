@@ -26,3 +26,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Curador | Claude | 0001 | Temas 10 a 16 aprovados (Lib com temas 1 a 16 aprovados); handoff para o lote 5 |
 | 2026-12-04 | Curador | Claude | 0001 | Lote 5 do refino na Lib: tema 17, 12 modelos, 6 prompts, LACUNAS.md e plano de extração, em revisão |
 | 2026-12-04 | Orquestrador | Claude | 0001 | Revisão do passo 3 (LACUNAS e plano de extração); pendência dos cursos rápidos do briefing |
+| 2026-12-04 | Orquestrador | Claude | 0001 | Ajustes do plano aprovados; handoff para a sessão do Curador pelo Chrome (cursos rápidos e materiais de apoio) |
