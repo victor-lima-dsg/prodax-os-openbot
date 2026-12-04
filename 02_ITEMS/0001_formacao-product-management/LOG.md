@@ -110,3 +110,11 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** nenhuma. Ideias de melhoria (15) seguem guardadas para o fim da formação.
 - **Arquivos tocados:** LOG.md, STATUS.md, registro-sessoes.md.
 - **Próximo passo:** em conversa nova, com o Chrome conectado, extrair o módulo 5 e escrever a nota.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** módulo 5 (Estratégia e Liderança) extraído: 13 aulas em 3 seções (11 vídeos e 2 artigos), cerca de 24 mil palavras, em `01_LEARN/01_ingest/pm3-formacao-product-management/M05_estrategia-e-lideranca/`. Nota do módulo em `05_Modulo_05_estrategia-e-lideranca.md`, no formato aprovado. O teste (10 questões) ficou de fora.
+- **Como:** mesmo método do módulo 4, pelo Chrome: seções 414, 412 e 413 lidas por `section/<id>/tasks`, `.formattedText` de cada aula por `fetch`, convertido em Markdown no navegador (campo `md` por aula). Tipo da aula tirado da classe do menu (VIDEO ou HQ_EXPLANATION). JSON `pm3_formacao-pm_mod5.json` baixado com o ok do Victor; o Chrome deixou o arquivo como `.tmp` em Downloads (tamanho completo, JSON válido), copiado para `_bruto/` (fora do Git). Módulo com 100% na plataforma; nenhuma aula marcada. Nota escrita por leitura condensada das transcrições, com conferência pontual de números e cases.
+- **Falta:** o Victor revisar a nota do módulo 5 (status em-revisao). Depois, módulo 6 (`mod6-cpm-diadiaproduto`), mesmo método. Em Downloads ficou o `.tmp` do JSON; o Victor pode apagar.
+- **Decisões pendentes do Victor:** revisão da nota. Cinco ideias de melhoria novas na nota (bloco diagnóstico, ponto de vista e plano no PRD ou briefing; roteiro de stakeholder top 3 como playbook do Estrategista; pergunta "move qual resultado?" no Gate 0; template de roadmap por temas e outcomes; linha de RASCI no briefing de cliente); sugestão do Curador: somar às 15 guardadas para o fim da formação. Sobreposição provável com "Roadmap e Priorização", "Gestão de resultados com OKR", "Estratégia de portfólio" e cursos de liderança.
+- **Arquivos tocados:** M05_estrategia-e-lideranca (13 arquivos .md), 05_Modulo_05_estrategia-e-lideranca.md, LOG.md, STATUS.md; JSON em `_bruto/` fora do Git.
+- **Próximo passo:** depois da revisão, extrair o módulo 6 (Dia a dia de produto) com o mesmo método.
