@@ -34,11 +34,22 @@ cd C:\RepoHub\prodax-os
 git push
 ```
 
-3. O bloco de abertura da próxima conversa, pronto para copiar, neste formato:
+3. O handoff da próxima conversa. Leia `motor_sugerido` e `motor_alternativo` da persona do próximo passo em `90_SYSTEM/personas/` e monte nesta ordem:
+
+   **Próximo passo:** <ação>, com <Persona> (<motor sugerido>).
+   **Motor recomendado: <motor sugerido>.** Se a próxima conversa abrir em outro motor, ele pergunta se o Victor tem certeza antes de continuar.
+
+   **Abertura no motor recomendado (<motor sugerido>):** o formato depende de o motor rodar skill.
+   - Roda skill (Claude no claude.ai ou Claude Code): o bloco abaixo, com `/prodax-iniciar` (claude.ai) ou `/iniciar` (Claude Code).
+   - Não roda skill (ChatGPT, Gemini, Codex, IA do Figma): a lista de arquivos para anexar, o prompt de `90_SYSTEM/protocol/prompt-inicio.md` já preenchido (persona, item, data da última sessão da persona, próximo passo) e o prompt de `90_SYSTEM/protocol/prompt-encerrar.md`, para colar no fim daquela conversa.
+
+   **Alternativo (<motor alternativo>):** sempre no fim do handoff, pela mesma regra de skill ou prompt.
+
+   Bloco para motor com skill:
 
 ```
 /prodax-iniciar
-Persona: ...
+Persona: <Persona> (motor recomendado: <motor sugerido>)
 Item: ...
 Último commit: <hash> <mensagem>
 Próximo passo: ...
@@ -46,6 +57,6 @@ Pendências do Victor: ...
 Observações: (método, links ou cuidados que a próxima sessão precisa saber; máximo 3 linhas)
 ```
 
-O bloco é um atalho. A fonte da verdade continua sendo o LOG, o STATUS e o NOVIDADES no repo.
+O handoff é um atalho. A fonte da verdade continua sendo o LOG, o STATUS e o NOVIDADES no repo.
 
-Feche com: "Handoff gravado. Abra uma conversa nova e cole o bloco acima."
+Feche com: "Handoff gravado. Abra uma conversa nova no motor recomendado e cole o bloco ou o prompt acima."

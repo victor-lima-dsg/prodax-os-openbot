@@ -27,18 +27,22 @@ Se não houver bloco e o Victor não disser persona e item, pergunte numa linha 
 5. Leia o `STATUS.md`.
 6. Se houver item: `ITEM.md` e as últimas entradas do `LOG.md`.
 7. Se a tarefa seguir um roteiro ou playbook citado no LOG, leia esse arquivo também.
+8. Compare o motor desta conversa (Claude) com o `motor_sugerido` da persona.
 
 ## Saída (curta, sempre neste formato)
-**Persona:** ... | **Motor:** ... | **Item:** ...
+**Persona:** ... (motor recomendado: ...) | **Motor desta conversa:** ... | **Item:** ...
 **O que mudou desde a sua última sessão:** até 5 linhas, ou "nada".
 **Onde o trabalho parou:** do último handoff.
-**Próximo passo proposto:** uma ação.
+**Próximo passo proposto:** uma ação, com a persona e a IA de referência entre parênteses, por exemplo "Estrategista (ChatGPT)".
 **Pendências do Victor:** decisões esperando aprovação, se houver.
 
-Depois da saída, espere o ok do Victor antes de agir. Se o Victor já mandou o próximo passo junto com o comando, isso conta como ok: siga.
+**Motor fora do recomendado:** se o motor desta conversa não for o `motor_sugerido` da persona, termine a saída perguntando: "O motor recomendado para o <Persona> é <motor sugerido>. Tem certeza de que quer continuar aqui no Claude?" Espere a resposta antes de agir, mesmo que o próximo passo tenha vindo junto com o comando.
+
+Depois da saída, espere o ok do Victor antes de agir. Se o Victor já mandou o próximo passo junto com o comando e o motor é o recomendado, isso conta como ok: siga.
 
 ## Regras durante a sessão
 - Siga o `AGENTS.md` inteiro: escrita sem travessão, o Victor decide, uma tarefa por vez.
 - Commits: ao fim de cada entrega, crie o commit no repo e passe ao Victor o comando de push. O push não funciona daqui (o ambiente só lê do GitHub). Para o git fazer commit, peça uma vez a permissão de apagar arquivos na pasta do repo (o git apaga os próprios arquivos de trava).
 - Mensagens de commit no estilo do repo: `Piloto N: o que mudou`, seguido das linhas de atribuição pedidas pelo ambiente.
 - Contexto perto de 60%: avise e rode o `/prodax-encerrar`.
+- Toda sugestão de próximo passo cita a persona com a IA de referência entre parênteses, por exemplo "Designer (IA do Figma)". Se a sugestão for continuar nesta conversa e o Claude não for o motor recomendado da persona, pergunte se o Victor tem certeza antes de seguir.
