@@ -4,9 +4,9 @@ titulo: BMC e proposta de valor da Prodax
 tipo: curso-case
 porta: curso
 status: ativo
-etapa: entrada
-nivel:
-persona_atual: orquestrador
+etapa: discovery
+nivel: N1
+persona_atual: estrategista
 cliente: interno
 repo_oficina:
 figma:
@@ -25,7 +25,9 @@ Case sugerido pela Formação Product Management (item 0001), escolhido pelo Vic
 ## Gates
 | Data | Gate | Decisão do Victor | Observação |
 |---|---|---|---|
+| 2026-12-04 | Gate 0 (briefing) | Aprovado | Oferta principal: Product Design com apoio à gestão de produto. N1; BMC, canvas de proposta de valor e roteiro com planilha fazem o papel do PRD no Gate 1 |
 
 ## Links
-- Briefing: [00_briefing/briefing.md](00_briefing/briefing.md) (a fazer)
+- Briefing: [00_briefing/briefing.md](00_briefing/briefing.md) (aprovado)
 - LOG: [LOG.md](LOG.md)
+- Planilha de conversas: Google Sheets na conta pessoal do Victor (link a incluir)

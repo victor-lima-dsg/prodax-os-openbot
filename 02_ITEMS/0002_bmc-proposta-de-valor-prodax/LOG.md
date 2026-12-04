@@ -22,3 +22,11 @@ Diário de bordo. Uma entrada por sessão, a mais recente no fim. É a matéria-
 - **Decisões pendentes do Victor:** nenhuma agora.
 - **Arquivos tocados:** LOG.md, STATUS.md.
 - **Próximo passo:** conversa nova com o Estrategista para o briefing (Gate 0), seguindo `90_SYSTEM/playbooks/briefing.md`.
+
+### 2026-12-04 · Estrategista · Claude
+- **Feito:** briefing do Gate 0 conduzido (quatro perguntas de entrada e sete específicas) e aprovado pelo Victor. Serviço Gestão de produto (primeiro piloto do serviço, sem roteiro ainda), situação novo, escopo consultoria, contexto case. Problema: oferta espalhada em nove serviços. Evidência: clientes compraram Product Design com apoio à gestão de produto (priorização, backlog, especificação). Oferta principal: Product Design com apoio à gestão de produto, para fundador ou líder técnico de startup, fintech ou empresa média com time de dev e sem PM. KR: percentual de conversas desse perfil que viram pedido de proposta (meta em aberto). Nível N1.
+- **Decisões do Victor:** escopo com BMC, canvas de proposta de valor e roteiro de conversa com planilha (Google Sheets da conta pessoal); pesquisa de mercado, site, preço, outros serviços e desenvolvimento fora; os três artefatos fazem o papel do PRD no Gate 1; sem prazo; conversas vêm da rede de ex-clientes, ex-chefes e ex-líderes (a planilha separa a origem por causa do viés).
+- **Falta:** Discovery: BMC e canvas de proposta de valor (sessão 1), roteiro e planilha (sessão 2), revisão e Gate 1. Modelos de BMC e de canvas de proposta de valor na Lib, conferidos pelo Curador.
+- **Decisões pendentes do Victor:** nenhuma agora.
+- **Arquivos tocados:** 00_briefing/briefing.md, ITEM.md, LOG.md, STATUS.md, 90_SYSTEM/protocol/registro-sessoes.md.
+- **Próximo passo:** BMC e canvas de proposta de valor da oferta principal, com o Estrategista.
