@@ -34,4 +34,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Orquestrador | Claude | 0001 | 25 ideias de melhoria decididas (9 pacotes) e aplicadas em templates, gates e persona do Curador |
 | 2026-12-04 | Orquestrador | Claude | 0001 | Item 0001 encerrado em Portfólio e Lib (entregue) |
 | 2026-12-04 | Orquestrador | Claude | 0002 a 0009 | Ordem dos briefings aprovada: 0002, 0004, 0003, 0006, 0005, 0008, 0009, 0007 |
-| 2026-12-04 | Estrategista | Claude | 0002 | Briefing aprovado no Gate 0: oferta principal Product Design com apoio à gestão de produto, N1 |
+| 2026-12-04 | Estrategista | Claude | 0002 | Briefing aprovado no Gate 0: oferta principal Product Design com apoio à gestão de produto, N1; regras de handoff e motor aplicadas no protocolo |

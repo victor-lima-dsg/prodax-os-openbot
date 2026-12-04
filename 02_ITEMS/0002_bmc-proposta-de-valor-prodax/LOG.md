@@ -29,4 +29,4 @@ Diário de bordo. Uma entrada por sessão, a mais recente no fim. É a matéria-
 - **Falta:** Discovery: BMC e canvas de proposta de valor (sessão 1), roteiro e planilha (sessão 2), revisão e Gate 1. Modelos de BMC e de canvas de proposta de valor na Lib, conferidos pelo Curador.
 - **Decisões pendentes do Victor:** nenhuma agora.
 - **Arquivos tocados:** 00_briefing/briefing.md, ITEM.md, LOG.md, STATUS.md, 90_SYSTEM/protocol/registro-sessoes.md.
-- **Próximo passo:** BMC e canvas de proposta de valor da oferta principal, com o Estrategista.
+- **Próximo passo:** BMC e canvas de proposta de valor da oferta principal, com o Estrategista (ChatGPT). Na mesma sessão, o Victor pediu regras novas de handoff e motor, aplicadas no protocolo (ver NOVIDADES).
