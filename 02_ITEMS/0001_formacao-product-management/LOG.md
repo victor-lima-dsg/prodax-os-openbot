@@ -20,3 +20,10 @@ atualizado: 2026-12-03
 - **Decisões pendentes do Victor:** perguntas 2 e 4.
 - **Arquivos tocados:** ITEM.md, LOG.md, roteiro curso-novo, plano de extração, AGENTS.md v1.1, persona Curador.
 - **Próximo passo:** fechar o briefing e o Gate 0.
+
+### 2026-12-03 · Estrategista · Claude
+- **Feito:** roteiro curso-novo v2.1 (entregável só quando o curso sugerir cases; Curador lista e avalia). Pergunta 2: extrair a formação inteira. Briefing preenchido.
+- **Falta:** decisão do Gate 0.
+- **Decisões pendentes do Victor:** Gate 0.
+- **Arquivos tocados:** 00_briefing/briefing.md, roteiro curso-novo, LOG.md.
+- **Próximo passo:** Gate 0.
