@@ -18,10 +18,10 @@ M1 a M6 são os módulos da formação: Área de Produto, Product Market Fit, Di
 
 | # | Arquivo | Junta (propostas das notas) | Fontes | Situação |
 |---|---|---|---|---|
-| 1 | `papel-do-pm-carreira-e-times.md` | papel do PM e escala de missões; times, squads, papéis e topologias; carreira e crescimento do time | M1, M5 | a fazer |
-| 2 | `produto-projeto-e-ciclo-de-vida.md` | produto x projeto e gestão de produto; ciclo de vida, curva S e matriz BCG | M1 | a fazer |
-| 3 | `cultura-e-mentalidade-de-produto.md` | quatro princípios de cultura; mentalidade de apostas, oportunidades e intervenções; princípios e valores de liderança | M1, M5 | a fazer |
-| 4 | `metricas-outcomes-e-north-star.md` | outputs, outcomes e log frame; árvore de métricas; north star, AARRR e HEART | M1, M2, M4, M6 | a fazer |
+| 1 | `papel-do-pm-carreira-e-times.md` | papel do PM e escala de missões; times, squads, papéis e topologias; carreira e crescimento do time | M1, M5 | feito (em revisão) |
+| 2 | `produto-projeto-e-ciclo-de-vida.md` | produto x projeto e gestão de produto; ciclo de vida, curva S e matriz BCG | M1 | feito (em revisão) |
+| 3 | `cultura-e-mentalidade-de-produto.md` | quatro princípios de cultura; mentalidade de apostas, oportunidades e intervenções; princípios e valores de liderança | M1, M5 | feito (em revisão) |
+| 4 | `metricas-outcomes-e-north-star.md` | outputs, outcomes e log frame; árvore de métricas; north star, AARRR e HEART | M1, M2, M4, M6 | feito (em revisão) |
 | 5 | `modelos-de-negocio-e-mercado.md` | modelos de negócio; pesquisa de mercado e TAM, SAM, SOM; BMC, Lean Canvas e proposta de valor; marketplace | M2, M5 | a fazer |
 | 6 | `fits-riscos-e-experimentos.md` | fits de produto, solução, mercado e econômico; quatro riscos; POC, protótipo, MVP e experimentos; teste A/B | M2, M3, M4 | a fazer |
 | 7 | `discovery-problema-e-pesquisa.md` | ideia, problema, oportunidade e JTBD; pesquisa com usuário (CSD, entrevista, triangulação); árvore de oportunidades; ideação (HMW, Crazy 8s) | M3, M5 | a fazer |
@@ -44,8 +44,8 @@ Pastas a criar junto com os temas que os usam:
 
 ## Lotes sugeridos
 
-1. Este lote: template, índice e tema 13 (modelo).
-2. Temas 1 a 4 (fundamentos: papel, ciclo de vida, cultura, métricas).
+1. Template, índice e tema 13 (modelo). Feito.
+2. Temas 1 a 4 (fundamentos: papel, ciclo de vida, cultura, métricas). Feito, em revisão.
 3. Temas 5 a 9 (negócio, discovery, UX, dados).
 4. Temas 10, 11, 12, 14, 15 e 16 (estratégia, liderança e dia a dia).
 5. Tema 17, modelos, prompts e fechamento: cruzar com `LACUNAS.md` e atualizar o plano de extração (passo 3 do roteiro).

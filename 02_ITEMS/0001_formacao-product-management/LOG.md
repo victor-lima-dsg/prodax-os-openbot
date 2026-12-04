@@ -146,3 +146,11 @@ atualizado: 2026-12-03
 - **Feito:** o Victor aprovou o template da Lib ("template aprovada") e mandou seguir para o próximo passo (lote 2 em conversa nova). `priorizacao.md` segue em-revisao: a aprovação citou só o template.
 - **Decisões pendentes do Victor:** aprovação de `priorizacao.md` (pode ser junto com o lote 2).
 - **Próximo passo:** lote 2 do refino (temas 1 a 4 do índice), seguindo `90_SYSTEM/templates/lib.md` e `priorizacao.md` como modelo.
+
+### 2026-12-04 · Curador · Claude
+- **Feito:** lote 2 do refino na Lib, temas 1 a 4 do índice, no formato de `90_SYSTEM/templates/lib.md` e com `priorizacao.md` como modelo: `papel-do-pm-carreira-e-times.md` (M1, M5, M6), `produto-projeto-e-ciclo-de-vida.md` (M1), `cultura-e-mentalidade-de-produto.md` (M1, M5, M6) e `metricas-outcomes-e-north-star.md` (M1, M2, M4, M5, M6). Todos em-revisao. Índice atualizado (temas 1 a 4 feitos, em revisão; lotes 1 e 2 marcados).
+- **Como:** leitura das notas dos módulos 1, 2, 4, 5 e 6; conferência pontual nas transcrições dos números citados (70% a 80% sem resultado de primeira, 40% do Sean Ellis, cerca de 80 pessoas para liderança única, comunicar seis vezes, time de até 9 pessoas). Para evitar repetição (regra 10), cada tema aponta para o tema vizinho em vez de repetir: unit economics e NPS ficam no tema 9, Sean Ellis e A/B no tema 6, sunset no tema 14, árvore de oportunidades nos temas 7 e 13, cerimônias de liderança no tema 11.
+- **Falta:** o Victor revisar os temas 1 a 4 e aprovar `priorizacao.md`; depois, lote 3 (temas 5 a 9).
+- **Decisões pendentes do Victor:** aprovação de `priorizacao.md` e dos quatro temas do lote 2. Divergência registrada no tema 4: o M4 agrupa métricas em negócio, produto e engenharia, o M5 em internas, de usuário e de negócio; o texto mantém as duas.
+- **Arquivos tocados:** os quatro temas novos em `01_LEARN/03_lib/gestao-de-produto/`, 00_INDICE.md, LOG.md, STATUS.md, registro-sessoes.md.
+- **Próximo passo:** lote 3 do refino (temas 5 a 9: modelos de negócio e mercado; fits, riscos e experimentos; discovery; UX e jornada; dados, unit economics e NPS), em conversa nova.
