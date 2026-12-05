@@ -2,7 +2,7 @@
 id: registro-sessoes
 tipo: registro
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 ---
 
 # Registro de sessões
@@ -37,3 +37,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-04 | Estrategista | Claude | 0002 | Briefing aprovado no Gate 0: oferta principal Product Design com apoio à gestão de produto, N1; regras de handoff e motor aplicadas no protocolo |
 | 2026-12-04 | Orquestrador | Gemini | Fase 1 | AGENTS.md v1.2, nova matriz de personas com delegação via CLI, skills universais (iniciar, encerrar, delegar), sincronizar-motores.ps1, arquivamento de claude-ai-skills e kit-sdd multi-IA |
 | 2026-12-04 | Orquestrador | Gemini | 0002 | Delegou ao Curador (Claude Code, alternativo após 503 no Gemini CLI) a criação de modelos/bmc.md e canvas-proposta-de-valor.md; validados, aprovados pelo Victor e indexados na Lib |
+| 2026-12-05 | Orquestrador | Gemini | Fase 1 / 0002 | Pesquisou Design Engineering, Product Builder e 5 consultorias; delegou crítica e plano de 5 fases ao Estrategista (Codex); adotou Obsidian + KANBAN.md oficial e criou o board FigJam base no time LAB |

@@ -47,14 +47,14 @@ Diário de bordo. Uma entrada por sessão, a mais recente no fim. É a matéria-
 - **Próximo passo:** Victor revisa o BMC e o canvas em `01_discovery/`; com aprovação, roteiro e planilha com o Estrategista (Codex).
 
 ### 2026-12-05 · Orquestrador · Gemini
-- **Feito:** pesquisa de conceitos (Design Engineering, Product Builder) e benchmarks (Skopia Digital, CI&T, Stefanini, Nava Tecnologia, BairesDev) + crítica independente e plano de ação delegados ao Estrategista (Codex, somente leitura), aprovados pelo Victor.
+- **Feito:** pesquisa de conceitos (Design Engineering, Product Builder) e benchmarks (Skopia Digital, CI&T, Stefanini, Nava Tecnologia, BairesDev) + crítica independente e plano de ação delegados ao Estrategista (Codex, somente leitura), aprovados pelo Victor. Adotado o Obsidian sobre o repo com `KANBAN.md` oficial na raiz (adiando o recorte do Prodax OS Hub para avaliação no Roadmap 0004). Criada a estrutura base do mapa de serviços no FigJam (time LAB: `https://www.figma.com/board/H7FEpWl4fgXPcuDiLLORNT`) com link adicionado ao `KANBAN.md`.
 - **Decisões do Victor:**
   - Product Builder e Design Engineering ficam como referência de autoridade e busca (LinkedIn, site, apresentações); na venda direta, linguagem menos técnica e próxima da dor. Guardiões contra expectativa de código integrado/mantido (entrega externa segue em N2 + handoff, salvo decisão explícita).
   - Marketing, social media e branding ficam fora da oferta externa e entram como frente interna institucional da Prodax.
   - Parceria com consultorias entra como hipótese de canal apenas em formato de entrega delimitada (nunca horas soltas que consumam o núcleo B2B).
   - Ajustes anotados para a retomada do 0002 na Fase 3 (ainda não gravados em `01_discovery/`): Canais com LinkedIn (cases, SaaS, prompts compartilhados "faça aí também") e futuramente Instagram/tráfego pago; Relacionamento incluindo outros stakeholders e validação com usuários internos via Product Discovery.
-  - Plano de 5 fases aprovado: (1) Mapa no Figma + teste do Obsidian; (2) De-para de Lib e skills/ferramentas de IA; (3) Retomada do 0002 e Gate 1; (4) Roadmap 0004; (5) Piloto Prodax OS Hub na oficina (FigJam user flow, wireframe, UI/DS no Figma e build). n8n/Docker fora deste ciclo.
-- **Falta:** Victor fazer o mapa inicial no Figma e testar o Obsidian; na sequência, de-para de Lib e skills com o Curador (Gemini CLI), retomada do 0002 e Gate 1.
-- **Decisões pendentes do Victor:** 7 perguntas críticas do Estrategista (Codex) ao desenhar no Figma; revisão final dos canvases do 0002 na Fase 3; meta e prazo do KR após referência inicial.
-- **Arquivos tocados:** `LOG.md`, `STATUS.md`, `NOVIDADES.md`, `01_LEARN/03_lib/LACUNAS.md`.
-- **Próximo passo:** Victor conclui o mapa no Figma e o teste do Obsidian; depois, o Orquestrador (Gemini) delega o de-para de Lib e skills ao Curador (Gemini CLI).
+  - Plano de 5 fases aprovado: (1) Mapa no FigJam + teste do Obsidian; (2) De-para de Lib e skills/ferramentas de IA; (3) Retomada do 0002 e Gate 1; (4) Roadmap 0004 (onde entra a avaliação de recorte do Hub); (5) Piloto Prodax OS Hub na oficina. n8n/Docker fora deste ciclo.
+- **Falta:** Victor preencher os 5 quadros no FigJam; na sequência, leitura do board pelo Orquestrador (Gemini), de-para de Lib e skills com o Curador (Gemini CLI), retomada do 0002 e Gate 1.
+- **Decisões pendentes do Victor:** 7 perguntas críticas do Estrategista (Codex) no quadro 5 do FigJam; revisão final dos canvases do 0002 na Fase 3; meta e prazo do KR após referência inicial.
+- **Arquivos tocados:** `LOG.md`, `STATUS.md`, `NOVIDADES.md`, `01_LEARN/03_lib/LACUNAS.md`, `KANBAN.md`, `90_SYSTEM/protocol/registro-sessoes.md`.
+- **Próximo passo:** Victor preenche os 5 quadros no FigJam; depois, o Orquestrador (Gemini) lê o board via Figma MCP e delega o de-para de Lib e skills ao Curador (Gemini CLI).

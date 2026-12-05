@@ -9,7 +9,7 @@ atualizado: 2026-12-05
 
 | Item | Etapa | Persona | Próxima ação | Atualizado |
 |---|---|---|---|---|
-| Fase 1: montar o Prodax OS | Em andamento | Orquestrador | Obsidian + KANBAN.md adotados; criar estrutura base do mapa de serviços no FigJam (Orquestrador (Gemini) + Designer (Figma)) -> de-para Lib/skills (Curador (Gemini CLI)) -> 0002 -> 0004 (avaliar recorte do Hub) | 2026-12-05 |
+| Fase 1: montar o Prodax OS | Em andamento | Orquestrador | Obsidian + KANBAN.md adotados; board base criado no FigJam (Victor preenche os 5 quadros) -> Orquestrador (Gemini) lê o board e delega de-para Lib/skills ao Curador (Gemini CLI) -> 0002 -> 0004 (avaliar recorte do Hub) | 2026-12-05 |
 | 0001 Formação Product Management (piloto 1) | Portfólio e Lib (entregue) | Orquestrador | Nenhuma: item encerrado | 2026-12-04 |
 | 0002 BMC e proposta de valor da Prodax | Discovery (N1, pausa estratégica) | Orquestrador | Aguardar Fases 1 e 2 (mapa no Figma e de-para Lib/skills) para retomar BMC/canvas (com LinkedIn e stakeholders) e gerar roteiro + planilha com o Estrategista (Codex) | 2026-12-05 |
 | 0003 VitaoStore como laboratório de gestão de produto | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |
