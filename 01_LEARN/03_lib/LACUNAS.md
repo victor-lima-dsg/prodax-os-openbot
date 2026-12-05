@@ -2,7 +2,7 @@
 id: lacunas-lib
 tipo: lacunas
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 ---
 
 # Lacunas do cérebro
@@ -16,6 +16,8 @@ O que a Lib ainda não cobre. Cada lacuna pode virar item de estudo, pesquisa ou
 | Gestão de lojas virtuais e marketing de marketplace | Lojas virtuais | Aprender com a VitaoStore |
 | Produção de vídeo (roteiro, storyboard, edição) | Vídeo | Piloto 3 e um curso ou pesquisa |
 | Benchmark de catálogo e preço de consultoria | Comercial, Financeiro | Pesquisa quando montar os pacotes; os prompts de pesquisa de mercado e de Deep Research (`gestao-de-produto/prompts/`) servem de apoio |
+| Design Engineering e Product Builder | Posicionamento, oferta B2B e entregas de produto | Pesquisa web inicial feita em 2026-12-05 sob pedido do Victor; consolidar na Lib só o que for útil após o mapa no Figma e o de-para da Fase 2 |
+| Inventário de skills e ferramentas de IA por serviço (sites sem cara de IA, prototipação, discovery) | Catálogo, Craft e POC | Levantar na Fase 2 no de-para com o mapa do Figma, conferindo também a cobertura prática de Blueprint e BPMN na Lib |
 
 ## Lacunas de fonte da Formação Product Management (2026-12-04)
 

@@ -2,7 +2,7 @@
 id: prodax-os-novidades
 tipo: novidades
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 ---
 
 # NOVIDADES
@@ -54,3 +54,9 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - **AGENTS.md v1.2 e orquestração multi-CLI:** Orquestrador passa para Gemini (Antigravity) como motor recomendado (Claude alternativo), Agilista para Gemini leve, Curador para Gemini CLI econômico, Estrategista, QA e Guardião para Codex (ChatGPT), Builder para Claude Code e Designer para IA do Figma com Codex para copy. Personas passam a declarar `modelo_tier` e `comando_cli`.
 - **Skills universais e espelho multi-IA:** fonte única das skills `iniciar`, `encerrar` e `delegar` criada em `90_SYSTEM/skills/`, com `sincronizar-motores.ps1` espelhando para `.agents/skills/` e `.claude/skills/`. `claude-ai-skills/` arquivada em `99_ARCHIVE/`; `prompt-inicio.md` e `prompt-encerrar.md` mantidos como contingência para chat web avulso.
 - **Kit SDD multi-IA:** `90_SYSTEM/kit-sdd/` adaptado para padrão agnóstico (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, pasta `agents/` e `sincronizar-oficina.ps1`), substituindo o acoplamento exclusivo a `.claude/`.
+
+## 2026-12-05
+
+- **Posicionamento e guardrail de entrega externa:** Product Builder e Design Engineering ficam como referência de autoridade e busca (LinkedIn, site, apresentações), com vocabulário simples e focado na dor na venda direta. Mantida a trava de N2 (design + handoff) para cliente externo, sem entrega de código integrado/mantido salvo decisão explícita do Victor.
+- **Arquitetura do catálogo em 4 frentes:** Núcleo B2B principal, Entregas fechadas simples (sites/blogs), Parceria com consultorias (apenas por entrega delimitada, nunca horas soltas) e Frente interna institucional (marketing, social media e branding próprios da Prodax).
+- **Plano de curto prazo aprovado (5 fases):** (1) Mapa no Figma e teste do Obsidian; (2) De-para de Lib e skills/ferramentas de IA; (3) Retomada do item 0002 e Gate 1; (4) Roadmap 0004; (5) Piloto Prodax OS Hub na oficina (FigJam user flow, wireframe, UI/DS no Figma e build). n8n e Docker ficam fora deste ciclo.

@@ -2,16 +2,16 @@
 id: prodax-os-status
 tipo: status
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 ---
 
 # STATUS
 
 | Item | Etapa | Persona | Próxima ação | Atualizado |
 |---|---|---|---|---|
-| Fase 1: montar o Prodax OS | Em andamento | Orquestrador | Padrão multi-CLI e skills universais aplicados; avançar itens 0002 a 0009 (Orquestrador (Gemini)) | 2026-12-04 |
+| Fase 1: montar o Prodax OS | Em andamento | Orquestrador | Plano de 5 fases aprovado: Mapa no Figma + teste Obsidian -> de-para Lib/skills com Curador (Gemini CLI) -> 0002 -> 0004 -> piloto Prodax OS Hub (Orquestrador (Gemini)) | 2026-12-05 |
 | 0001 Formação Product Management (piloto 1) | Portfólio e Lib (entregue) | Orquestrador | Nenhuma: item encerrado | 2026-12-04 |
-| 0002 BMC e proposta de valor da Prodax | Discovery (N1) | Estrategista | Modelos da Lib aprovados; Victor revisa o BMC e o canvas em 01_discovery. Com aprovação, roteiro e planilha com o Estrategista (Codex) | 2026-12-04 |
+| 0002 BMC e proposta de valor da Prodax | Discovery (N1, pausa estratégica) | Orquestrador | Aguardar Fases 1 e 2 (mapa no Figma e de-para Lib/skills) para retomar BMC/canvas (com LinkedIn e stakeholders) e gerar roteiro + planilha com o Estrategista (Codex) | 2026-12-05 |
 | 0003 VitaoStore como laboratório de gestão de produto | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |
 | 0004 Roadmap do Prodax OS por temas | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |
 | 0005 Diagnóstico de maturidade de produto | Entrada | Orquestrador | Briefing (Gate 0) com o Estrategista (Codex) | 2026-12-04 |
