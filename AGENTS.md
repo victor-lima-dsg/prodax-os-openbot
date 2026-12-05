@@ -91,7 +91,6 @@ Todo item, em qualquer nível, fecha na etapa Portfólio e Lib. Critérios de ca
 - `02_ITEMS/`: a mesa. Uma pasta por item (`0007_nome-curto`), com `ITEM.md`, `LOG.md` e uma subpasta por etapa.
 - `03_FINANCE/`, `04_GOALS/`, `05_PORTFOLIO/`: finanças, metas, portfólio (Victor Lima e Prodax).
 - `90_SYSTEM/`: o núcleo (personas, playbooks, gates, templates, protocolo, decisões, segurança).
-- `90_SYSTEM/decisions/`: a lista viva de decisões e pendências do OS (`DECISOES_E_PENDENCIAS.md`, com a numeração F).
 
 Regras de estrutura:
 - **O repo é a fonte da verdade.** Decisão, regra, pendência, handoff ou documento de referência que vale para o OS fica no repo, onde todos os motores e pessoas leem. Projetos do claude.ai, Gems, GPTs, conversas avulsas e boards guardam só cópia ou rascunho. O que nascer fora é trazido para o repo na mesma sessão, e a cópia de fora passa a apontar para o arquivo do repo.
