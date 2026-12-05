@@ -4,7 +4,7 @@ tipo: modelo
 disciplina: gestao-de-produto
 fontes: [pm3-fpm-m02-nota]
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 confidencialidade: amarelo
 ---
 
@@ -12,6 +12,7 @@ confidencialidade: amarelo
 
 **Para que serve:** ligar o que o cliente precisa (tarefas, dores e ganhos) ao que o produto oferece (produtos, analgésicos e criadores de ganho).
 **Quando usar:** ao montar ou revisar o bloco de proposta de valor do [BMC](bmc.md), um segmento por canvas. Guia em `../modelos-de-negocio-e-mercado.md`, seção 7. Exemplo da aula: o Nubank respondendo uma a uma às dores do cartão tradicional.
+**No Prodax OS:** ferramenta dentro do Discovery, junto com o BMC, usada quando a incerteza que trava a decisão é de negócio. Não é serviço vendido à parte (decisão do Victor, 2026-12-05).
 
 **Segmento:** ...  **Produto:** ...  **Data:** ...
 

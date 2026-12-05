@@ -4,7 +4,7 @@ tipo: modelo
 disciplina: gestao-de-produto
 fontes: [pm3-fpm-m02-nota]
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-05
 confidencialidade: amarelo
 ---
 
@@ -12,6 +12,7 @@ confidencialidade: amarelo
 
 **Para que serve:** organizar numa página como o produto cria, entrega e captura valor, em nove blocos.
 **Quando usar:** ideia nova, negócio que cresceu sem estrutura, alinhamento de stakeholders, comunicação com investidores, decisão de pivotar ou descontinuar e gestão de portfólio (um BMC por produto). Serve também para uma funcionalidade nova, sem usar todos os blocos. Guia em `../modelos-de-negocio-e-mercado.md`, seção 6. Para gerar um primeiro rascunho com IA, usar `../prompts/agente-gerador-de-bmc.md` e conferir cada bloco na fonte.
+**No Prodax OS:** ferramenta dentro do Discovery, usada quando a incerteza que trava a decisão é de negócio. Não é serviço nem porta de entrada: a Prodax não vende consultoria de estratégia ou de modelo de negócio (decisão do Victor, 2026-12-05).
 
 ## Antes de começar
 - [ ] Ler o negócio nos três eixos de modelo de negócio:
