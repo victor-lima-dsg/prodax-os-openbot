@@ -19,7 +19,7 @@ kanban-plugin: board
 
 ## Agora (Em andamento)
 
-- [ ] Fase 1: Mapa de serviços (4 frentes), metodologias e roteiros mínimos no FigJam
+- [ ] Fase 1: Mapa de serviços (4 frentes), metodologias e roteiros mínimos no FigJam ([abrir board no FigJam](https://www.figma.com/board/H7FEpWl4fgXPcuDiLLORNT))
 - [ ] Fase 2: De-para Lib e inventário de skills/ferramentas de IA com Curador (Gemini CLI)
 
 ## Pausa estratégica / Aguardando
