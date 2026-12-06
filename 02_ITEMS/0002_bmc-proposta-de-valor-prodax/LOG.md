@@ -68,3 +68,10 @@ Diário de bordo. Uma entrada por sessão, a mais recente no fim. É a matéria-
 - **Também nesta sessão:** a pedido do Victor, a regra "o repo é a fonte da verdade" entrou no `AGENTS.md` (v1.3, seção 6): nada que vale para o OS mora só num lugar exclusivo de um motor (projeto do claude.ai, Gem, GPT, conversa, board).
 - **Arquivos tocados:** os listados em "Feito", mais `AGENTS.md`, `LOG.md`, `STATUS.md` e `90_SYSTEM/protocol/registro-sessoes.md`.
 - **Próximo passo:** Victor ajusta o board e termina os 5 quadros; depois, o Orquestrador (Gemini) lê o board e delega o de-para de Lib e skills ao Curador (Gemini CLI).
+
+### 2026-12-06 · Orquestrador · Claude
+- **Feito:** sessão aberta com o ritual de início, com o Victor confirmando o Claude como motor (o alternativo do Orquestrador); briefing de retomada entregue. Nenhuma entrega nem decisão nesta sessão.
+- **Falta:** o mesmo da entrada anterior: ajustes no board (guardrail 2, sustentação contínua, "publicar" nas entregas fechadas, matriz de 5 cenários com a nota do BMC) e preenchimento dos 5 quadros.
+- **Decisões pendentes do Victor:** detalhes da pré-venda (momento da proposta, base de leads, encaixe com Gate 0 e Financeiro, KR); templates de proposta e contrato; cobrança de hospedagem e contratos recorrentes quando a persona Financeiro for ativada.
+- **Arquivos tocados:** `LOG.md` e `90_SYSTEM/protocol/registro-sessoes.md`.
+- **Próximo passo:** Victor ajusta o board e termina os 5 quadros (se quiser apoio, o Orquestrador lê o board pelo Figma MCP e aplica os ajustes); depois, o Orquestrador (Gemini) delega o de-para de Lib e skills ao Curador (Gemini CLI).
