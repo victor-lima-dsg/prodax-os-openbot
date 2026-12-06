@@ -8,11 +8,11 @@ atualizado: 2026-12-04
 
 # Kit SDD: molde de toda oficina
 
-Todo repo de código do Prodax OS (`C:\RepoHub\oficina\...`) nasce a partir deste kit. Ele traz a escada do Spec Driven Development: PRD, tasks e desenvolvimento uma subtarefa por vez, com aprovação entre os degraus e suporte a qualquer motor (Claude Code, Codex, Gemini CLI).
+Todo repo de código do Prodax OS (`C:\RepoHub-OpenBot\oficina\...`) nasce a partir deste kit. Ele traz a escada do Spec Driven Development: PRD, tasks e desenvolvimento uma subtarefa por vez, com aprovação entre os degraus e suporte a qualquer motor (Claude Code, Codex, Gemini CLI).
 
 ## Como criar uma oficina
 
-1. Crie a pasta do repo em `C:\RepoHub\oficina\internos\` ou `\proprios\` (`\clientes\` está travada por enquanto).
+1. Crie a pasta do repo em `C:\RepoHub-OpenBot\oficina\internos\` ou `\proprios\` (`\clientes\` está travada por enquanto).
 2. Copie para a raiz do repo novo: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `sincronizar-oficina.ps1` e a pasta `docs/`.
 3. Copie a pasta `agents/` renomeando para `.agents/`.
 4. Rode `powershell -File .\sincronizar-oficina.ps1` na raiz do repo novo para gerar o espelho `.claude/`.
@@ -45,4 +45,4 @@ gerar-tasks <prd>       -> aprova as tarefas-pai -> docs/tasks/tasks-<nome>.md
 desenvolvimento <tasks> -> uma subtarefa por vez, aprovando cada uma
 ```
 
-Regra de custo e independência: modelo forte para PRD e tasks; modelo mais barato para executar subtarefas no Builder (Claude Code); QA (Codex) e Guardião de Segurança (Codex) sempre em motor diferente do Builder.
+Regra de custo e independência: modelo forte para PRD e tasks; modelo mais barato para executar subtarefas no agente Builder (Claude Sonnet na OpenBot); QA (Codex) e Guardião de Segurança (Codex) sempre em provedor diferente do Builder.

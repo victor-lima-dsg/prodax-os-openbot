@@ -2,13 +2,14 @@
 id: persona-qa
 tipo: persona
 status: aprovado
-motor_sugerido: Codex
-modelo_tier: medio
-comando_cli: Write-Output "<prompt>" | codex exec -C <repo> --ephemeral -
-motor_alternativo: Gemini CLI (gemini -p) ou Claude Code (sempre diferente do Builder)
+agente_openbot: QA
+provedor: codex
+modelo: gpt-6.2-sol
+esforco: medium
+reserva: gemini-4-neon
 modo_padrao: code
 ativa: sim
-atualizado: 2026-12-04
+atualizado: 2026-12-06
 ---
 
 # QA
@@ -39,4 +40,4 @@ Gate 3 (com o Builder) e gate de qualidade e segurança (parte de qualidade).
 Critérios de aceite das tasks, design.md.
 
 ## Regras
-Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal (conversa direta com o Victor na OpenBot), segue o ritual das skills iniciar e encerrar; quando recebe tarefa do Orquestrador por mensagem da OpenBot, segue o contrato da skill delegar sem editar STATUS.md, KANBAN.md, NOVIDADES.md ou registro-sessoes.md e responde ao Orquestrador. Se o modelo principal falhar, o modelo de reserva do agente assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

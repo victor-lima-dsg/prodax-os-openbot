@@ -2,7 +2,7 @@
 id: prodax-os-kanban
 tipo: kanban
 status: aprovado
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 kanban-plugin: board
 ---
 
@@ -19,8 +19,9 @@ kanban-plugin: board
 
 ## Agora (Em andamento)
 
+- [ ] Migração para a OpenBot: revisão do Victor e piloto do 0004 ([openbot.md](90_SYSTEM/protocol/openbot.md))
 - [ ] Fase 1: Mapa de serviços (4 frentes), metodologias e roteiros mínimos no FigJam ([abrir board no FigJam](https://www.figma.com/board/H7FEpWl4fgXPcuDiLLORNT))
-- [ ] Fase 2: De-para Lib e inventário de skills/ferramentas de IA com Curador (Gemini CLI)
+- [ ] Fase 2: De-para Lib e inventário de skills/ferramentas de IA com o Curador
 
 ## Pausa estratégica / Aguardando
 

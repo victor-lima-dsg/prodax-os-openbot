@@ -1,23 +1,23 @@
 ---
 id: prodax-os-constituicao
 tipo: constituicao
-versao: 1.3
+versao: 2.0
 status: aprovado
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 dono: Victor Lima
 ---
 
 # AGENTS.md: constituição do Prodax OS
 
-Este arquivo é a fonte da verdade para qualquer IA que trabalhe neste repositório (Claude, Gemini, ChatGPT ou outro motor). Leia inteiro antes da primeira tarefa e sempre que a versão mudar.
+Este arquivo é a fonte da verdade para qualquer IA que trabalhe neste repositório (agentes da OpenBot ou qualquer outro motor). Leia inteiro antes da primeira tarefa e sempre que a versão mudar.
 
 ## 1. O que é o Prodax OS
 
 O sistema operacional de trabalho do Victor Lima. Tem três camadas:
 
-- **Estúdio (este repo, `C:\RepoHub\prodax-os`):** onde todo trabalho é pensado e gerido. Estudos, ideias, propostas, cases e a Lib.
-- **Operações próprias (`C:\RepoHub\operacoes\`):** negócios que rodam todo dia, com caixa e métricas próprios. São clientes internos do estúdio.
-- **Oficina (`C:\RepoHub\oficina\`):** repos de código. Um repo por entrega (cliente, interno ou próprio).
+- **Estúdio (este repo, `C:\RepoHub-OpenBot\prodax-os`):** onde todo trabalho é pensado e gerido. Estudos, ideias, propostas, cases e a Lib.
+- **Operações próprias (`C:\RepoHub-OpenBot\operacoes\`):** negócios que rodam todo dia, com caixa e métricas próprios. São clientes internos do estúdio.
+- **Oficina (`C:\RepoHub-OpenBot\oficina\`):** repos de código. Um repo por entrega (cliente, interno ou próprio).
 
 A pasta `90_SYSTEM/` é o núcleo: o manual da casa, com regras e moldes que valem para o estúdio e para as operações. O núcleo não guarda projetos.
 
@@ -34,7 +34,7 @@ A pasta `90_SYSTEM/` é o núcleo: o manual da casa, com regras e moldes que val
 2. Atualize o `STATUS.md`.
 3. Se mudou regra, estrutura ou decisão geral, registre em `NOVIDADES.md`.
 
-A sessão principal usa as skills universais `iniciar` e `encerrar` (`90_SYSTEM/skills/`, espelhadas em `.agents/skills/` e `.claude/skills/`). Tarefas delegadas pelo Orquestrador via CLI seguem o contrato da skill `delegar` e não rodam ritual de sessão nem alteram `STATUS.md`, `NOVIDADES.md` ou `registro-sessoes.md`. Os arquivos `90_SYSTEM/protocol/prompt-inicio.md` e `prompt-encerrar.md` ficam como contingência para chats web avulsos sem acesso ao terminal.
+A sessão principal é a conversa do Victor com o agente Orquestrador na OpenBot, que usa as skills `iniciar` e `encerrar` (fonte em `90_SYSTEM/skills/`, instaladas como skills locais da OpenBot e espelhadas em `.agents/skills/` e `.claude/skills/`). Tarefas delegadas pelo Orquestrador por mensagem da OpenBot seguem o contrato da skill `delegar` e não rodam ritual de sessão nem alteram `STATUS.md`, `NOVIDADES.md`, `KANBAN.md` ou `registro-sessoes.md`. Quando o Victor fala direto com outro agente persona, essa conversa também é sessão principal e segue `iniciar` e `encerrar`. Os arquivos `90_SYSTEM/protocol/prompt-inicio.md` e `prompt-encerrar.md` ficam como contingência para chats web avulsos fora da OpenBot.
 
 ## 3. Regras de ouro
 
@@ -44,14 +44,14 @@ A sessão principal usa as skills universais `iniciar` e `encerrar` (`90_SYSTEM/
 4. **Uma tarefa por vez.** Termine, reporte, espere o ok.
 5. **Contexto é finito.** Sessões curtas, um assunto por sessão. Ao passar de 60% do contexto, encerre com handoff e recomece.
 6. **Modelo forte para planejar, modelo mais barato para executar.**
-7. **Emperrou, troque de abordagem ou de motor.** Não insista no mesmo erro.
+7. **Emperrou, troque de abordagem ou de motor.** Não insista no mesmo erro. Na OpenBot, cada agente tem modelos de reserva que assumem sozinhos quando o principal falha.
 8. **Tudo vira registro.** Decisão vai para o `LOG.md`; entrega vai para case; aprendizado vai para a Lib.
 9. **A Lib é a primeira fonte.** Antes de responder ou criar, consulte a Lib (`01_LEARN/03_lib`). Se não houver conteúdo, avise o Victor ("falta conhecimento sobre X"), registre em `01_LEARN/03_lib/LACUNAS.md` e só busque fora se ele pedir. Do que vier de fora, entra na Lib só o que for novo e necessário.
 10. **Sem repetição, sem excesso.** Antes de criar skill, playbook, template ou conteúdo, procure algo parecido. Se existir, faça um de-para e complete o que já existe em vez de criar outro. Só entra o que for útil para o processo.
 
-## 4. Personas e motores
+## 4. Personas e agentes da OpenBot
 
-O trabalho é feito por personas, não por marcas. Cada persona define em `90_SYSTEM/personas/` seu `motor_sugerido`, `modelo_tier`, `comando_cli` e `motor_alternativo`. Se o sugerido não estiver disponível, o alternativo assume a partir dos arquivos de handoff e segue as mesmas regras. O Orquestrador (Gemini como recomendado, Claude como alternativo) despacha tarefas fechadas para outros motores via CLI usando a skill `delegar`, valida as entregas com o Victor e consolida o registro no repositório.
+O trabalho é feito por personas, não por marcas. Cada persona é um agente fixo na OpenBot (seção "Prodax OS" da barra lateral), com provedor, modelo e modelos de reserva definidos no frontmatter de `90_SYSTEM/personas/<persona>.md` (`agente_openbot`, `provedor`, `modelo`, `esforco`, `reserva`). O mapa completo e as regras de operação estão em `90_SYSTEM/protocol/openbot.md`. O Orquestrador despacha tarefas fechadas aos outros agentes por mensagem da OpenBot usando a skill `delegar`, valida as entregas com o Victor e consolida o registro no repositório. Só o Orquestrador edita `STATUS.md`, `KANBAN.md`, `NOVIDADES.md` e `registro-sessoes.md` e cria commits no estúdio.
 
 | Persona | Papel |
 |---|---|
@@ -65,9 +65,9 @@ O trabalho é feito por personas, não por marcas. Cada persona define em `90_SY
 | QA | Testes, critérios de aceite, conferência contra o Figma |
 
 Personas ativadas sob demanda: Operador, Marketing, Editor de vídeo, Comercial, Financeiro.
-Definição completa de cada uma (escopo, entradas, saídas, motores): `90_SYSTEM/personas/`.
+Definição completa de cada uma (escopo, entradas, saídas, agente e modelo): `90_SYSTEM/personas/`.
 
-Toda tarefa distribuída sai com: persona, modo (chat, code, agente ou automação), motor sugerido, entrada, saída esperada e gate.
+Toda tarefa distribuída sai com: persona (agente da OpenBot), modo (chat, code, agente ou rotina), entrada, saída esperada e gate.
 
 ## 5. Fluxo e gates
 
@@ -93,7 +93,7 @@ Todo item, em qualquer nível, fecha na etapa Portfólio e Lib. Critérios de ca
 - `90_SYSTEM/`: o núcleo (personas, playbooks, gates, templates, protocolo, decisões, segurança).
 
 Regras de estrutura:
-- **O repo é a fonte da verdade.** Decisão, regra, pendência, handoff ou documento de referência que vale para o OS fica no repo, onde todos os motores e pessoas leem. Projetos do claude.ai, Gems, GPTs, conversas avulsas e boards guardam só cópia ou rascunho. O que nascer fora é trazido para o repo na mesma sessão, e a cópia de fora passa a apontar para o arquivo do repo.
+- **O repo é a fonte da verdade.** Decisão, regra, pendência, handoff ou documento de referência que vale para o OS fica no repo, onde todos os agentes e pessoas leem. A memória dos agentes da OpenBot, projetos do claude.ai, Gems, GPTs, conversas avulsas e boards guardam só cópia, rascunho ou preferência de trabalho, nunca decisão do OS. O que nascer fora é trazido para o repo na mesma sessão, e a cópia de fora passa a apontar para o arquivo do repo.
 - **Pastas não se movem.** O que muda é o status no `ITEM.md`.
 - **O ID do item nunca muda**, mesmo quando a ideia vira projeto.
 - **Precisa de ambiente para rodar? Vira repo na oficina.** A ficha do item continua aqui, com o link do repo.

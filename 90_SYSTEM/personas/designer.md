@@ -2,13 +2,14 @@
 id: persona-designer
 tipo: persona
 status: aprovado
-motor_sugerido: IA do Figma, com Codex (ChatGPT) para copy e variações
-modelo_tier: nativo Figma + medio
-comando_cli: figma-mcp (ponte pelo Orquestrador) + codex exec para copy
-motor_alternativo: Claude via MCP do Figma
-modo_padrao: agente
+agente_openbot: Designer
+provedor: codex
+modelo: gpt-6.2-sol
+esforco: medium
+reserva: claude-sonnet-5-5
+modo_padrao: agente (Figma via MCP)
 ativa: sim
-atualizado: 2026-12-04
+atualizado: 2026-12-06
 ---
 
 # Designer
@@ -39,4 +40,4 @@ Gate 2a (wireframe, quando houver) e Gate 2b (UI final).
 Design system, Lib de UX/UI.
 
 ## Regras
-Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal (conversa direta com o Victor na OpenBot), segue o ritual das skills iniciar e encerrar; quando recebe tarefa do Orquestrador por mensagem da OpenBot, segue o contrato da skill delegar sem editar STATUS.md, KANBAN.md, NOVIDADES.md ou registro-sessoes.md e responde ao Orquestrador. Se o modelo principal falhar, o modelo de reserva do agente assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

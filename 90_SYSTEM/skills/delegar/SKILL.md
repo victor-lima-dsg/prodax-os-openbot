@@ -1,72 +1,52 @@
 ---
 name: delegar
-description: Protocolo do Orquestrador para despachar tarefas fechadas a outras personas via CLI (codex, claude, gemini) no Windows PowerShell, validar a entrega com o Victor e consolidar o registro no repositório.
+description: Protocolo do Orquestrador do Prodax OS para despachar uma tarefa fechada ao agente de outra persona na OpenBot, validar a entrega com o Victor e consolidar o registro no repositório. Também diz como o agente que recebe a tarefa deve trabalhar e responder.
 ---
 
 # delegar
 
-Contrato padrão para o Orquestrador (Gemini ou Claude) executar trabalho em outros motores via terminal sem depender de janelas interativas abertas.
+Contrato padrão para o Orquestrador passar trabalho aos agentes das personas na OpenBot, e para o agente que recebe a tarefa. A versão antiga, por terminal (`codex exec`, `claude -p`, `gemini -p`), está em `99_ARCHIVE/orquestracao-cli/delegar-cli.md` para uso fora da OpenBot.
+
+Raiz do estúdio: `C:\RepoHub-OpenBot\prodax-os`. Mapa de agentes: `90_SYSTEM/protocol/openbot.md`.
 
 ## Quando usar
-Sempre que uma tarefa pertencer a uma persona executável via CLI (`curador`, `estrategista`, `builder`, `qa`, `guardiao-seguranca`, `agilista`, ou apoio de copy do `designer`).
+Sempre que uma tarefa pertencer a outra persona com agente próprio (Curador, Estrategista, Designer, Builder, QA, Guardião de Segurança).
 
-## Antes de chamar o CLI
-1. Leia `90_SYSTEM/personas/<persona>.md` e confira `motor_sugerido`, `modelo_tier`, `comando_cli` e `motor_alternativo`.
-2. Regra de independência: **QA** e **Guardião de Segurança** nunca usam o mesmo motor que executou o **Builder** no item.
-3. Confira se o contexto do item está registrado nos arquivos do repositório (o motor delegado não vê o histórico desta conversa).
+## Lado do Orquestrador
 
-## Envelope enxuto da tarefa
-Monte o prompt apenas com o necessário para economizar tokens:
-1. **Persona e missão:** qual persona está assumindo e o papel dela.
-2. **Objetivo único e saída esperada:** o entregável exato e o formato de resposta.
-3. **Arquivos de entrada:** caminhos exatos que o motor deve ler (evite mandar varrer o repo inteiro).
+### Antes de enviar
+1. Leia `90_SYSTEM/personas/<persona>.md` e `90_SYSTEM/protocol/openbot.md` para achar o agente certo.
+2. Regra de independência: **QA** e **Guardião de Segurança** nunca usam o mesmo provedor que executou o **Builder** no item. Se um modelo de reserva mudou o provedor, avise o Victor antes.
+3. Confira se o contexto do item está registrado nos arquivos do repositório. O agente que recebe não vê esta conversa nem a sua memória.
+
+### Envelope enxuto da tarefa (uma mensagem que se sustenta sozinha)
+1. **Persona e missão:** qual persona o agente assume nesta tarefa e o item (ID).
+2. **Objetivo único e saída esperada:** o entregável exato e o formato da resposta.
+3. **Arquivos de entrada:** caminhos exatos a ler (não mandar varrer o repo inteiro).
 4. **Escopo de escrita:** somente leitura, ou lista exata de arquivos que pode criar ou editar.
 5. **Restrições obrigatórias:**
    - Não executar `iniciar` nem `encerrar`.
-   - Não editar `STATUS.md`, `NOVIDADES.md` nem `90_SYSTEM/protocol/registro-sessoes.md`.
-   - Seguir o `AGENTS.md`: escrita direta em português brasileiro **sem travessão**, sem inventar fonte, dado ou decisão.
+   - Não editar `STATUS.md`, `KANBAN.md`, `NOVIDADES.md` nem `90_SYSTEM/protocol/registro-sessoes.md`.
+   - Não fazer commit nem push.
+   - Seguir o `AGENTS.md`: português brasileiro direto, **sem travessão**, sem inventar fonte, dado ou decisão; o que faltar vira lacuna.
+   - Ações de risco (publicar, apagar, enviar algo a terceiros) só com aprovação do Victor citada no envelope.
+6. **Gate:** qual gate a entrega prepara.
 
-## Comandos validados no Windows (PowerShell)
+Envie pela ferramenta de mensagem da OpenBot com resposta esperada. Uma tarefa por vez por agente (Regra 4). Enquanto espera, diga ao Victor que está aguardando; não invente a resposta.
 
-### Codex (`codex exec`)
-Sempre envie o prompt via pipe com `-` no final para fechar o `stdin` e evitar que o processo trave esperando entrada no PowerShell.
-- **Somente leitura / revisão / auditoria:**
-  ```powershell
-  Write-Output "<prompt>" | codex exec -C <repo> --sandbox read-only --ephemeral -
-  ```
-- **Com escrita no workspace:**
-  ```powershell
-  Write-Output "<prompt>" | codex exec -C <repo> --sandbox workspace-write --ephemeral -
-  ```
-- **Prompt longo salvo em arquivo temporário:**
-  ```powershell
-  Get-Content <arquivo-prompt> -Raw | codex exec -C <repo> --sandbox read-only --ephemeral -
-  ```
-- Para escolher modelo específico, adicione `-m <modelo>`.
+### Validação e consolidação (obrigatório)
+1. Leia a resposta do agente e confira `git status` e `git diff` no repositório.
+2. Verifique se o agente respeitou o escopo de escrita, não deixou travessões e não gravou segredos.
+3. Se falhar duas vezes, troque a abordagem ou peça ao Victor para trocar o modelo do agente (Regra 7).
+4. Apresente o resultado resumido ao Victor para aprovação (Regras 1 e 4). Gate se aprova com o Victor, nunca sozinho.
+5. Só depois da aprovação o **Orquestrador** atualiza `LOG.md`, `STATUS.md`, `KANBAN.md` e cria o commit local.
 
-### Claude Code (`claude -p`)
-Envie o prompt via pipe para evitar espera de 3 segundos por `stdin`. **Nunca use `--bare`** quando a autenticação depender de OAuth ou keychain local.
-- **Somente leitura:**
-  ```powershell
-  Write-Output "<prompt>" | claude -p --add-dir <repo> --allowedTools "Read"
-  ```
-- **Com edição controlada na oficina ou estúdio:**
-  ```powershell
-  Write-Output "<prompt>" | claude -p --add-dir <repo> --allowedTools "Read,Edit,Write,Bash"
-  ```
-- Para ajustar o tier de modelo (ex.: Haiku ou Sonnet para execução mais barata), adicione `--model <modelo>`.
-
-### Gemini CLI (`gemini -p`)
-- **Somente leitura:**
-  ```powershell
-  gemini -p "<prompt>" --include-directories <repo> --approval-mode plan
-  ```
-- **Com modelo econômico (ex.: Curador ou Agilista):** adicione `-m <modelo>` (ex.: modelo Flash).
-- **Com edição automática quando aprovado para a tarefa:** `--approval-mode auto_edit`.
-
-## Validação e consolidação (obrigatório)
-1. Leia a saída retornada pelo CLI e confira `git status` / `git diff` no repositório alvo.
-2. Verifique se o motor respeitou o escopo, não deixou travessões no texto e não gravou segredos.
-3. Se falhar ou travar duas vezes, troque para o `motor_alternativo` da persona ou ajuste a abordagem (Regra 7 do `AGENTS.md`), avisando o Victor se for trocar de motor.
-4. Apresente o resultado resumido ao Victor para aprovação (Regra 1 e Regra 4 do `AGENTS.md`).
-5. Só após validação, o **Orquestrador** atualiza `LOG.md`, `STATUS.md` e cria o commit local.
+## Lado do agente que recebe
+1. Leia o `AGENTS.md` (se a versão mudou desde a última leitura), a sua persona e os arquivos de entrada do envelope.
+2. Faça só o que o envelope pede, dentro do escopo de escrita. Fora do seu escopo de persona, devolva dizendo qual persona deveria fazer.
+3. Responda ao Orquestrador, na mesma conversa da tarefa, com:
+   - **Feito:** o que entregou.
+   - **Arquivos tocados:** lista de caminhos.
+   - **Lacunas e dúvidas:** o que faltou de fonte ou de decisão.
+   - **Sugestão de próximo passo:** com a persona que deve assumir.
+4. Não guarde decisão do OS na sua memória da OpenBot: decisão vai para o repo pelo Orquestrador.

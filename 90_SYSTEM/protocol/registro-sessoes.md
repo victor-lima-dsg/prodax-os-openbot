@@ -2,7 +2,7 @@
 id: registro-sessoes
 tipo: registro
 status: aprovado
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 ---
 
 # Registro de sessões
@@ -40,3 +40,4 @@ Uma linha por sessão encerrada. O `/iniciar` usa a última linha da persona par
 | 2026-12-05 | Orquestrador | Gemini | Fase 1 / 0002 | Pesquisou Design Engineering, Product Builder e 5 consultorias; delegou crítica e plano de 5 fases ao Estrategista (Codex); adotou Obsidian + KANBAN.md oficial e criou o board FigJam base no time LAB |
 | 2026-12-05 | Orquestrador | Claude | Fase 1 / 0002 | Ajustes C1 a C5 do mapa aplicados (escopo externo: site N4 e sistema com design + front; BMC no Discovery; rascunhos no Figma; playbook de pré-venda); AGENTS.md v1.3 com o repo como fonte da verdade |
 | 2026-12-06 | Orquestrador | Claude | Fase 1 / 0002 | Sessão de retomada sem entrega; próximo passo segue com o Victor (ajustes e 5 quadros do board) |
+| 2026-12-06 | Orquestrador (migração) | Claude (OpenBot) | Fase 1 | Cópia do OS em C:\RepoHub-OpenBot; AGENTS.md v2.0; personas, skills e protocolo adaptados à OpenBot; 7 agentes criados, skills prodax-* instaladas e rotina do Agilista ativa |

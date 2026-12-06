@@ -1,5 +1,5 @@
 # Sincroniza skills universais e agents de 90_SYSTEM (fonte da verdade) para .agents e .claude (espelhos).
-# Rodar a partir de qualquer lugar: powershell -File C:\RepoHub\prodax-os\90_SYSTEM\protocol\sincronizar-motores.ps1
+# Rodar a partir de qualquer lugar: powershell -File C:\RepoHub-OpenBot\prodax-os\90_SYSTEM\protocol\sincronizar-motores.ps1
 $ErrorActionPreference = "Stop"
 
 $root = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)

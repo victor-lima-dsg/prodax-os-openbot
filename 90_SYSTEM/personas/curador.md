@@ -2,13 +2,14 @@
 id: persona-curador
 tipo: persona
 status: aprovado
-motor_sugerido: Gemini CLI
-modelo_tier: economico
-comando_cli: gemini -p "<prompt>" --include-directories <repo>
-motor_alternativo: Claude Code (claude -p)
-modo_padrao: cli ou agente
+agente_openbot: Curador
+provedor: antigravity
+modelo: gemini-4-neon
+esforco: low
+reserva: claude-haiku-5-5
+modo_padrao: agente
 ativa: sim
-atualizado: 2026-12-04
+atualizado: 2026-12-06
 ---
 
 # Curador
@@ -43,4 +44,4 @@ Nenhum. O case escolhido volta ao Gate 0 como item novo.
 Plano de extração, LACUNAS.md, templates de guia mestre e ficha de case.
 
 ## Regras
-Segue o AGENTS.md. Em sessão principal, segue o ritual das skills iniciar e encerrar; quando acionada via CLI pelo Orquestrador, segue o contrato da skill delegar sem editar STATUS.md ou registro-sessoes.md. Se o motor sugerido não estiver disponível, o alternativo assume a partir do LOG.md e do STATUS.md, sem mudar as regras.
+Segue o AGENTS.md. Em sessão principal (conversa direta com o Victor na OpenBot), segue o ritual das skills iniciar e encerrar; quando recebe tarefa do Orquestrador por mensagem da OpenBot, segue o contrato da skill delegar sem editar STATUS.md, KANBAN.md, NOVIDADES.md ou registro-sessoes.md e responde ao Orquestrador. Se o modelo principal falhar, o modelo de reserva do agente assume a partir do LOG.md e do STATUS.md, sem mudar as regras.

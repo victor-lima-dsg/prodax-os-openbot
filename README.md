@@ -2,7 +2,7 @@
 id: prodax-os-readme
 tipo: readme
 status: aprovado
-atualizado: 2026-12-03
+atualizado: 2026-12-06
 ---
 
 # Prodax OS
@@ -12,6 +12,7 @@ Sistema operacional de trabalho do Victor Lima. Aqui o trabalho é pensado e ger
 - Regras para as IAs: [AGENTS.md](AGENTS.md)
 - O que está acontecendo agora: [STATUS.md](STATUS.md)
 - O que mudou nas regras e decisões: [NOVIDADES.md](NOVIDADES.md)
+- Agentes da OpenBot e como o trabalho circula: [90_SYSTEM/protocol/openbot.md](90_SYSTEM/protocol/openbot.md)
 - Mapa visual (FigJam): https://www.figma.com/board/0CRKpLki2Hpxil9nkpeAgG
 
 ## Mapa das pastas
@@ -27,4 +28,4 @@ Sistema operacional de trabalho do Victor Lima. Aqui o trabalho é pensado e ger
 | 90_SYSTEM | O núcleo: personas, playbooks, gates, templates, protocolo, decisões, segurança |
 | 99_ARCHIVE | Arquivo morto |
 
-Código não mora aqui: vai para `C:\RepoHub\oficina`. Operações próprias ficam em `C:\RepoHub\operacoes`.
+Código não mora aqui: vai para `C:\RepoHub-OpenBot\oficina`. Operações próprias ficam em `C:\RepoHub-OpenBot\operacoes`.

@@ -1,11 +1,11 @@
 # Regras do projeto (oficina do Prodax OS)
 
-Este repo é uma oficina do Prodax OS: aqui o item vira código. A ficha, o briefing, o PRD de origem e o LOG ficam no estúdio (`C:\RepoHub\prodax-os\02_ITEMS\<ID>`).
+Este repo é uma oficina do Prodax OS: aqui o item vira código. A ficha, o briefing, o PRD de origem e o LOG ficam no estúdio (`C:\RepoHub-OpenBot\prodax-os\02_ITEMS\<ID>`).
 
 ## Antes de qualquer tarefa
 - Leia o `AGENTS.md` do Prodax OS (constituição) e este arquivo antes de agir.
 - Item de origem: `ITEM_ID` (substitua ao criar o repo). O handoff de cada sessão vai para o `LOG.md` desse item no estúdio (consolidado pelo Orquestrador após validação com o Victor).
-- Personas e motores de referência aqui: Orquestrador (Gemini), Builder (Claude Code), QA (Codex), Guardião de Segurança (Codex). QA e Guardião usam sempre motor diferente do Builder.
+- Personas e agentes da OpenBot de referência aqui: Orquestrador (Gemini), Builder (Claude Sonnet), QA (Codex), Guardião de Segurança (Codex). QA e Guardião usam sempre provedor diferente do Builder. Mapa completo em `C:\RepoHub-OpenBot\prodax-os\90_SYSTEM\protocol\openbot.md`.
 
 ## Regras sempre ativas
 - Respostas em português brasileiro; código, nomes e comentários em inglês. Sem travessão (`—` ou `–`) em textos para pessoas.

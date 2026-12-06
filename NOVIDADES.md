@@ -2,7 +2,7 @@
 id: prodax-os-novidades
 tipo: novidades
 status: aprovado
-atualizado: 2026-12-05
+atualizado: 2026-12-06
 ---
 
 # NOVIDADES
@@ -68,3 +68,11 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - **Pré-venda:** novo playbook `90_SYSTEM/playbooks/pre-venda.md` (rascunho), com as 5 etapas da call até o contrato; os detalhes ficam pendentes.
 - **Materiais das etapas iniciais são fonte de case:** rascunhos, mapas, roteiros e decisões servem ao portfólio da Prodax e ao portfólio e currículo do Victor; registrar no LOG e aplicar o semáforo antes de qualquer uso público.
 - **AGENTS.md v1.3: o repo é a fonte da verdade.** Nada que vale para o OS mora só num lugar exclusivo de um motor (projeto do claude.ai, Gem, GPT, conversa, board). O que nascer fora vem para o repo na mesma sessão.
+
+## 2026-12-06
+
+- **Migração para a OpenBot (cópia em `C:\RepoHub-OpenBot`, branch `openbot`, sem remote):** cada persona virou um agente fixo na OpenBot, na seção "Prodax OS". A delegação deixa de usar `codex exec`, `claude -p` e `gemini -p` e passa a ser mensagem entre agentes. Mapa completo, ids e regras em `90_SYSTEM/protocol/openbot.md`.
+- **AGENTS.md v2.0:** seções 1, 2, 4 e 6 descrevem os agentes da OpenBot; só o Orquestrador edita `STATUS.md`, `KANBAN.md`, `NOVIDADES.md` e `registro-sessoes.md` e faz commits no estúdio; memória dos agentes nunca guarda decisão do OS; modelos de reserva automáticos substituem a troca manual de motor.
+- **Personas:** frontmatter troca `motor_sugerido`, `modelo_tier`, `comando_cli` e `motor_alternativo` por `agente_openbot`, `provedor`, `modelo`, `esforco` e `reserva`. A pergunta "tem certeza que quer continuar neste motor?" sai do ritual.
+- **Skills:** `iniciar`, `encerrar` e `delegar` reescritas para a OpenBot e registradas como skills locais `prodax-*` nos sete agentes. Versões por terminal arquivadas em `99_ARCHIVE/orquestracao-cli/`.
+- **Agilista:** vira a rotina "Agilista: checagem do fluxo" do Orquestrador (dias úteis, 09:00), somente leitura, que só avisa quando há problema.
