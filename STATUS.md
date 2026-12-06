@@ -10,7 +10,7 @@ atualizado: 2026-12-06
 | Item | Etapa | Persona | Próxima ação | Atualizado |
 |---|---|---|---|---|
 | Fase 1: montar o Prodax OS | Em andamento | Orquestrador | Ajustes C1 a C5 do mapa aplicados no repo (escopo externo, BMC, rascunhos no Figma, pré-venda); Victor ajusta o board e preenche os 5 quadros -> Orquestrador lê o board e delega de-para Lib/skills ao Curador -> 0002 -> 0004 (avaliar recorte do Hub) | 2026-12-06 |
-| Migração para a OpenBot | Aprovada | Orquestrador | Conectar Figma no Marketplace da OpenBot e ligar o remote `prodax-os-openbot`; em seguida disparar o piloto do briefing 0004 delegado ao Estrategista | 2026-12-06 |
+| Migração para a OpenBot | Concluída | Orquestrador | Remote `prodax-os-openbot` vinculado (aguardando primeiro push do Victor) e MCP `figma-desktop` ativo no Orquestrador e no Designer; pronto para disparar o piloto do briefing 0004 delegado ao Estrategista | 2026-12-06 |
 | 0001 Formação Product Management (piloto 1) | Portfólio e Lib (entregue) | Orquestrador | Nenhuma: item encerrado | 2026-12-04 |
 | 0002 BMC e proposta de valor da Prodax | Discovery (N1, pausa estratégica) | Orquestrador | Aguardar Fases 1 e 2 (mapa no Figma e de-para Lib/skills) para retomar BMC/canvas (com LinkedIn e stakeholders) e gerar roteiro + planilha com o Estrategista | 2026-12-05 |
 | 0003 VitaoStore como laboratório de gestão de produto | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista | 2026-12-06 |

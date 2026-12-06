@@ -10,7 +10,7 @@ atualizado: 2026-12-06
 Como o Prodax OS roda com agentes da OpenBot no lugar das chamadas por terminal (`codex exec`, `claude -p`, `gemini -p`). A versão por terminal está em `99_ARCHIVE/orquestracao-cli/`.
 
 ## Onde fica
-- Estúdio: `C:\RepoHub-OpenBot\prodax-os` (cópia de `C:\RepoHub\prodax-os` feita em 2026-12-06, com histórico; repositório só local, sem remote; branch `openbot`).
+- Estúdio: `C:\RepoHub-OpenBot\prodax-os` (cópia de `C:\RepoHub\prodax-os` feita em 2026-12-06, com histórico; remote `origin` em `https://github.com/victor-lima-dsg/prodax-os-openbot.git`; branch `openbot`).
 - Oficina: `C:\RepoHub-OpenBot\oficina`. Operações: `C:\RepoHub-OpenBot\operacoes`.
 - O projeto original em `C:\RepoHub` não é tocado pelos agentes.
 
@@ -30,6 +30,8 @@ Como o Prodax OS roda com agentes da OpenBot no lugar das chamadas por terminal 
 Independência: o Builder roda no Claude; QA e Guardião rodam no Codex e caem para o Gemini, nunca para o Claude. Se o modelo do Builder mudar, revise as reservas de QA e Guardião.
 
 Lacuna: os níveis de custo dos modelos Gemini na OpenBot não foram verificados. O Curador usa o mesmo modelo do Orquestrador com esforço baixo; trocar por um modelo mais barato quando houver um confirmado.
+
+Integrações ativas: servidor MCP `figma-desktop` (`http://127.0.0.1:3845/mcp`) conectado e validado no Orquestrador e no Designer (6 ferramentas de leitura de design, variáveis, screenshot, motion, metadados e FigJam; depende do Figma Desktop aberto localmente).
 
 ## Como o trabalho circula
 1. O Victor conversa com o Orquestrador (sessão principal, skills `prodax-iniciar` e `prodax-encerrar`).
