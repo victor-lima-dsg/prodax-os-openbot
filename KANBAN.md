@@ -8,7 +8,7 @@ kanban-plugin: board
 
 ## Entrada (Backlog)
 
-- [ ] [0004 Roadmap do Prodax OS por temas](02_ITEMS/0004_roadmap-prodax-os/ITEM.md) (próximo briefing, Estrategista Codex)
+- [ ] [0004 Roadmap do Prodax OS por temas](02_ITEMS/0004_roadmap-prodax-os/ITEM.md) (próximo briefing, delegado ao Estrategista)
 - [ ] [0003 VitaoStore como laboratório de gestão de produto](02_ITEMS/0003_vitaostore-laboratorio-de-produto/ITEM.md)
 - [ ] [0006 Kit de kickoff para clientes](02_ITEMS/0006_kit-kickoff-clientes/ITEM.md)
 - [ ] [0005 Diagnóstico de maturidade de produto](02_ITEMS/0005_diagnostico-maturidade-produto/ITEM.md)
@@ -19,7 +19,6 @@ kanban-plugin: board
 
 ## Agora (Em andamento)
 
-- [ ] Migração para a OpenBot: revisão do Victor e piloto do 0004 ([openbot.md](90_SYSTEM/protocol/openbot.md))
 - [ ] Fase 1: Mapa de serviços (4 frentes), metodologias e roteiros mínimos no FigJam ([abrir board no FigJam](https://www.figma.com/board/H7FEpWl4fgXPcuDiLLORNT))
 - [ ] Fase 2: De-para Lib e inventário de skills/ferramentas de IA com o Curador
 
@@ -30,6 +29,7 @@ kanban-plugin: board
 
 ## Concluído
 
+- [x] Migração para a OpenBot aprovada ([openbot.md](90_SYSTEM/protocol/openbot.md))
 - [x] Testar Obsidian com plugin Kanban sobre o repo ([STATUS.md](STATUS.md))
 - [x] [0001 Formação Product Management](02_ITEMS/0001_formacao-product-management/ITEM.md) (entregue em Portfólio e Lib)
 - [x] Crítica estratégica independente e plano de 5 fases (Estrategista Codex)

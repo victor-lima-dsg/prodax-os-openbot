@@ -30,7 +30,7 @@ atualizado: 2026-12-06
 Mudanças de etapa e handoffs.
 
 ## Entrega
-STATUS.md atualizado, alerta de gargalo, nota de retrospectiva no LOG.md do item.
+Alerta de gargalo, sugestão de atualização do STATUS.md e nota de retrospectiva (a rotina é somente leitura; quem edita STATUS.md e LOG.md é o Orquestrador).
 
 ## Gates que cuida
 Nenhum.

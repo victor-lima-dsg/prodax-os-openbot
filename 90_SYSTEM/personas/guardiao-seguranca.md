@@ -2,7 +2,7 @@
 id: persona-guardiao-seguranca
 tipo: persona
 status: aprovado
-agente_openbot: Guardiao de Seguranca
+agente_openbot: Guardião
 provedor: codex
 modelo: gpt-6.2-sol
 esforco: high

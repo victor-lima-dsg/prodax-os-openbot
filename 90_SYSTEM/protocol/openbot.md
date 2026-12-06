@@ -1,7 +1,7 @@
 ---
 id: protocolo-openbot
 tipo: protocolo
-status: em-revisao
+status: aprovado
 atualizado: 2026-12-06
 ---
 
