@@ -3,7 +3,7 @@ id: plano-extracao-lib
 tipo: plano
 status: aprovado
 persona: curador
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 ---
 
 # Plano de extração da Lib
@@ -51,6 +51,8 @@ Fontes com acesso limitado no tempo: PM3 (plataforma.cursospm3.com.br) e Stack (
 ## Onda 3: apoio
 
 PM3: Formação Product Analytics; Gestão de resultados com OKR; Introdução à métricas digitais; Fundamentos e Estratégias avançadas em Product Operations; Metodologias Ágeis; Estratégia de portfólio; Visualização de Dados e Design de Dashboards; Problem Solving; Tecnologia para Product Managers; Apresentações de Slides Profissionais; Oratória para apresentações de impacto; Formações AI Product Specialist e AI Product Builder; RAG para Produtos de IA.
+
+**Status do RAG para Produtos de IA (PM3):** os 56 vídeos foram resumidos e marcados como assistidos em 2026-12-11. Também foram auditados os materiais dos 11 módulos: 11 decks PDF, 7 templates e 2 guias Notion públicos lidos integralmente. As cópias brutas ficam em `_bruto/materiais/`, e o inventário está em `01_ingest/pm3-rag-para-produtos-de-ia/MATERIAIS.md`. A plataforma mostra 75% de progresso. Testes e Capstone ficaram fora do pedido; o Capstone está como candidato no backlog para avaliação futura.
 Stack: AI Growth Builder (Replit); Gravações de conteúdos ao vivo; Palestras Builders Camp.
 
 ## Sobreposição com a Formação Product Management

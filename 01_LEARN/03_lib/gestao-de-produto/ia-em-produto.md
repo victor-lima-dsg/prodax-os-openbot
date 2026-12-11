@@ -2,9 +2,9 @@
 id: lib-gp-ia-em-produto
 tipo: lib
 disciplina: gestao-de-produto
-fontes: [pm3-fpm-m03-nota, pm3-fpm-m04-nota, pm3-fpm-m06-nota]
+fontes: [pm3-fpm-m03-nota, pm3-fpm-m04-nota, pm3-fpm-m06-nota, pm3-rag-para-produtos-de-ia-materiais]
 status: aprovado
-atualizado: 2026-12-04
+atualizado: 2026-12-11
 confidencialidade: amarelo
 ---
 
@@ -60,6 +60,36 @@ Indicador único para um programa de digitalização (AutoOps na Tempo, criado p
 
 Outras aplicações citadas: benchmark de mercado (preço de concorrentes), discovery sobre notas de entrevistas e próximos passos com multiagentes.
 
+**Decisões de retrieval e chunking (PM3: RAG para Produtos de IA).** A indexação seleciona as fontes, segmenta o conteúdo, gera embeddings e armazena os vetores. A recuperação ocorre a cada consulta. O corte deve preservar a unidade de conhecimento: trechos curtos demais perdem contexto; trechos longos demais elevam ruído, custo e latência. O tamanho adequado depende do documento e da pergunta, não existe um valor universal.
+
+Escolha a busca pelo perfil da consulta. A lexical localiza termos exatos, como códigos; a semântica lida melhor com sinônimos e paráfrases, mas similaridade não equivale à relevância para a pergunta; a híbrida combina as duas e exige uma regra de conciliação. O fluxo produtivo pode interpretar intenção, reescrever ou decompor perguntas, consultar índices diferentes, filtrar e reordenar candidatos, compor evidências e medir satisfação. Estratégias avançadas como hierarquia, grafo e agente de retrieval podem ajudar em documentos longos, relações entre fontes ou consultas multietapas, com custo adicional, latência e maior exigência de avaliação. Uma janela de contexto maior não elimina a necessidade de recuperar o trecho certo. Antes de escolher a arquitetura, o guia de prática da PM3 sugere comparar prompt, RAG, fine-tuning, ferramentas e APIs pelo tipo de problema e pelos sinais a favor e contra cada alternativa; a escolha deve ser justificada no contexto do produto, sem presumir que RAG seja sempre necessário.
+
+**Contexto e diagnóstico da recuperação (PM3: RAG para Produtos de IA).** Chunks podem perder origem, seção e condição de aplicação; títulos, metadados e contexto adjacente ajudam na busca e na depuração. Preserve a estrutura de tabelas, inclusive a relação entre cabeçalhos e valores. Para combinar rankings lexical e semântico, o curso apresenta RRF, que favorece candidatos bem colocados em ambas as listas; um reranker pode reduzir a lista final, adicionando custo e latência. Ele só reorganiza os candidatos recebidos, portanto não corrige uma falha de cobertura quando o trecho relevante não entrou na lista. Ao investigar uma resposta ruim, confira em ordem se a evidência correta foi recuperada, se ficou bem ranqueada e se o contexto/prompt/geração a usou corretamente. Fonte e conteúdo devem ser avaliados juntos: ampliar um trecho não resolve quando a informação decisiva está em outra fonte. O workbook de retrieval propõe revisar a decisão pela evidência da consulta e do trecho, distinguindo justificativa sem evidência, parcial e consistente; a justificativa forte compara trade-offs e sugere avaliação com consultas representativas.
+
+**Governança e experiência de resposta (PM3: RAG para Produtos de IA).** O RAG começa na curadoria. Para cada fonte, identificar proprietária, confiabilidade, versão, atualização, sensibilidade e público autorizado. Dados voláteis podem exigir consulta atualizada por outro componente; fontes conflitantes precisam de precedência ou resolução antes da indexação. Prompt injection e conteúdo sensível também precisam ser tratados no processo de entrada, além das regras de resposta.
+
+Antes de indexar, verifique seis riscos: ausência de responsável; conteúdo desatualizado; dados sensíveis; permissões incompatíveis com a fonte; fontes contraditórias; conteúdo malicioso ou prompt injection. Na política de resposta, diferencie evidência suficiente (responder com fonte, versão e data), parcial (responder com ressalva), ambígua (pedir esclarecimento), ausente ou fora do escopo (dizer que não sabe), situação crítica (encaminhar a pessoa) e pedido inseguro (recusar ou bloquear). Avalie a fundamentação da resposta na evidência, não apenas a presença de uma citação.
+
+O checklist de auditoria de fontes acrescenta uma decisão registrável por fonte: identificar proprietário e confiabilidade; verificar conflitos, atualização e validade; avaliar volatilidade e se uma API seria mais adequada que ingestão estática; classificar sensibilidade e tratamento; conferir permissões herdadas; procurar instruções maliciosas; e concluir entrada ou recusa com pendências e responsável. A referência é a [auditoria de materiais do curso](../../01_ingest/pm3-rag-para-produtos-de-ia/MATERIAIS.md), que resume o checklist sem replicá-lo integralmente.
+
+O material de UX de confiança detalha sinais de interface para calibrar a confiança: fonte usada, trecho destacado, data, indicação de confiança, acesso ao documento original, comparação entre fontes conflitantes e opções para avaliar a resposta ou reportar erro. A meta é ajudar a pessoa a verificar a evidência, sem sugerir certeza maior do que o conteúdo permite.
+
+O template de política organiza cada caso como condição, comportamento esperado e forma de comunicar. Cobre evidência clara ou parcial, ausência de informação, conflito, ambiguidade, pedido fora de escopo ou não permitido e necessidade de atendimento humano. O modelo de system prompt leva essas decisões a cinco blocos: papel; fontes e escopo; regras de resposta; formato; recusa e escalonamento.
+
+**Avaliação de RAG (PM3: RAG para Produtos de IA).** Mantenha um conjunto de referência com casos fáceis, difíceis, sem resposta, conflitantes, exatos, adversariais e de alto risco. Avalie recuperação, geração e resultado de produto separadamente, comparando alterações com uma linha de base. Use avaliação automática como apoio e revise casos manualmente, pois a LLM avaliadora também pode errar. Relacione custo à resolução correta da necessidade, não apenas a cada resposta gerada.
+
+Uma citação não prova que a resposta esteja sustentada pela fonte. Verificar a fundamentação e definir uma política para responder com evidência e origem/versionamento, responder com ressalvas, pedir contexto, dizer “não sei”, encaminhar para uma pessoa ou bloquear. Testar perguntas ambíguas, sem evidência e adversariais. Para dados internos, separar o acesso por público e não incluir dados pessoais sem necessidade e autorização.
+
+**Avaliação e operação de RAG (PM3: RAG para Produtos de IA).** Medir três camadas: recuperação (por exemplo, fonte correta, precisão, cobertura e respeito às permissões), geração (correção, completude e fundamentação) e produto (resolução, satisfação, custo por resposta, latência e fallback). Definir golden dataset, baseline e limiar mínimo antes de comparar alterações. A avaliação automatizada por LLM ajuda, mas não substitui critérios e conferência. Monitorar custo e latência junto da qualidade, pois ampliar trechos, consultas e chamadas pode melhorar uma métrica e piorar a viabilidade.
+
+O template de avaliação acrescenta um ciclo operacional: registrar contexto, riscos, versão do agente, prompt e corpus; escolher métricas e limites mínimos por camada; definir método, frequência, responsável pela revisão e amostra manual; e, quando uma métrica ficar abaixo do limite, documentar causa provável, investigação, ação e nova medição. O exemplo de cobertura com dez casos combina perguntas fáceis e difíceis, sem resposta, conflitos entre fontes, termo exato, ataque adversarial e pedido de alto risco. A proporção é um exercício do curso, não um padrão universal.
+
+Para tornar o conjunto reproduzível, a planilha-modelo registra ID, pergunta, intenção, resposta esperada, fonte e trecho esperado, além de uma aba de cobertura por cenário. Ela separa conteúdo de referência de uma lista de verificação para localizar lacunas no conjunto.
+
+**Agent Harness (PM3: RAG para Produtos de IA).** O modelo fornece capacidade de linguagem; o RAG fornece conhecimento recuperado; o harness reúne ferramentas, memória, estado, permissões, verificações e orquestração para o agente executar trabalho. Trocar o modelo sozinho pode não corrigir limitações dessas outras peças.
+
+A ficha de especificação do harness ajuda a transformar a experiência desejada em requisitos verificáveis: objetivo e limite de escopo; fontes autorizadas e resolução de conflito; ferramentas, dados de entrada e erros esperados; memória, retenção e controle; autonomia por tipo de ação; confirmação e autorização; verificações antes e depois de agir; regras de resposta; escalonamento e cenários de teste. Para cada ação, deixar explícito se o agente pode executar, precisa de confirmação ou não pode executar.
+
 ### 4. Ferramentas de IA para discovery e análise
 Listas comentadas por uso estão nas notas dos módulos 3 (seção 6) e 4 (seção 5) e no tema 9. Antes de adotar algo novo, conferir com o que o OS já usa. Recado das duas listas: a IA não faz o discovery nem a análise sozinha.
 
@@ -103,4 +133,6 @@ Ideias de melhoria ligadas a este tema (já guardadas para o fim da formação, 
 - [Módulo 3: Discovery](../../01_ingest/pm3-formacao-product-management/03_Modulo_03_discovery.md), seção 2 (protótipos, ContaMais.ai), seção 3 (práticas com Lovable) e seção 6 (ferramentas de IA para discovery).
 - [Módulo 4: Dados e Analytics](../../01_ingest/pm3-formacao-product-management/04_Modulo_04_dados-e-analytics.md), seção 3 (case Tempo) e seção 5 (ferramentas de analytics). Números da Zoe conferidos na transcrição `M04_S03_A05`.
 - [Módulo 6: Dia a dia de Produto](../../01_ingest/pm3-formacao-product-management/06_Modulo_06_dia-a-dia-de-produto.md), seção 4 (case Logbit; números conferidos em `M06_S04_A02`) e seção 8 (case RAG).
+- [PM3: RAG para Produtos de IA](../../01_ingest/pm3-rag-para-produtos-de-ia/01_guia-mestre.md), resumos dos 56 vídeos e de-para dos materiais auxiliares; testes e Capstone fora do escopo.
+- [Materiais auxiliares da PM3: RAG para Produtos de IA](../../01_ingest/pm3-rag-para-produtos-de-ia/MATERIAIS.md), inventário dos decks e templates consultados nos módulos 1 a 11; inclui os formatos e limites de disponibilidade.
 - Riscos novos da IA e IA em cada risco vêm do módulo 2, seção 7, e ficam em `fits-riscos-e-experimentos.md`.

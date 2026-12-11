@@ -2,7 +2,7 @@
 id: prodax-os-status
 tipo: status
 status: aprovado
-atualizado: 2026-12-06
+atualizado: 2026-12-11
 ---
 
 # STATUS
@@ -17,7 +17,7 @@ atualizado: 2026-12-06
 | 0004 Roadmap do Prodax OS por temas | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista (piloto da OpenBot) | 2026-12-06 |
 | 0005 Diagnóstico de maturidade de produto | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista | 2026-12-06 |
 | 0006 Kit de kickoff para clientes | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista | 2026-12-06 |
-| 0007 Assistente RAG sobre a Lib do Prodax OS | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista | 2026-12-06 |
+| 0007 Assistente RAG sobre a Lib do Prodax OS | Entrada | Orquestrador | Briefing (Gate 0) na ordem aprovada; vídeos e materiais auxiliares da PM3 extraídos; 56 vídeos marcados como assistidos; capstone candidato no backlog | 2026-12-11 |
 | 0008 Landing de validação de ideia própria | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista | 2026-12-06 |
 | 0009 Protótipo com IA de uma oportunidade real | Entrada | Orquestrador | Briefing (Gate 0) delegado ao Estrategista | 2026-12-06 |
 

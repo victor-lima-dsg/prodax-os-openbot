@@ -2,7 +2,7 @@
 id: prodax-os-kanban
 tipo: kanban
 status: aprovado
-atualizado: 2026-12-06
+atualizado: 2026-12-11
 kanban-plugin: board
 ---
 
@@ -15,6 +15,7 @@ kanban-plugin: board
 - [ ] [0008 Landing de validação de ideia própria](02_ITEMS/0008_landing-validacao-ideia/ITEM.md)
 - [ ] [0009 Protótipo com IA de uma oportunidade real](02_ITEMS/0009_prototipo-com-ia/ITEM.md)
 - [ ] [0007 Assistente RAG sobre a Lib do Prodax OS](02_ITEMS/0007_assistente-rag-lib/ITEM.md)
+- [ ] Candidato de backlog: PM3 “O blueprint em 7 seções” (avaliar execução futura; ver [guia mestre](01_LEARN/01_ingest/pm3-rag-para-produtos-de-ia/01_guia-mestre.md))
 - [ ] Piloto Prodax OS Hub (avaliar recorte no Roadmap 0004, focado no que o Obsidian não resolve sozinho)
 
 ## Agora (Em andamento)
