@@ -2,7 +2,7 @@
 id: prodax-os-novidades
 tipo: novidades
 status: aprovado
-atualizado: 2026-12-06
+atualizado: 2026-12-11
 ---
 
 # NOVIDADES
@@ -78,3 +78,7 @@ Registro datado de mudanças em regras, estrutura e decisões gerais. Ao começa
 - **Agilista:** vira a rotina "Agilista: checagem do fluxo" do Orquestrador (dias úteis, 09:00), somente leitura, que só avisa quando há problema.
 - **Migração para a OpenBot aprovada pelo Victor:** `90_SYSTEM/protocol/openbot.md` aprovado, ajustes aplicados em `guardiao-seguranca.md`, `agilista.md`, `STATUS.md` e `KANBAN.md`; próximos passos imediatos são conectar o Figma no Marketplace da OpenBot e vincular o novo repositório remoto (`prodax-os-openbot`).
 - **Remote e Figma MCP configurados:** estúdio vinculado ao remote `https://github.com/victor-lima-dsg/prodax-os-openbot.git` (branch `openbot`, aguardando primeiro push do Victor) e servidor MCP `figma-desktop` validado no Orquestrador e no Designer.
+
+## 2026-12-11
+
+- **Fase 2, checagem das fontes da Lib:** o de-para deve registrar, para cada fonte relevante, responsável, atualização/validade, confiabilidade, sensibilidade, público/permissões e conflitos. O rascunho operacional em `01_LEARN/03_lib/rascunho-checagem-fontes-fase-2.md` orienta a aplicação sem criar auditoria ampla nem política geral. Fontes com dados desconhecidos ficam pendentes; conflitos sem resolução bloqueiam a recomendação dependente. Responsável por validar fontes sem proprietário, categorias de sensibilidade/públicos e autoridade para decidir precedência continuam pendentes antes de aplicar em escala.
